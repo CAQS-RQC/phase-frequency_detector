@@ -479,9 +479,9 @@
       "endpoint_off_grid": "warning",
       "extra_units": "error",
       "field_name_whitespace": "warning",
-      "footprint_filter": "ignore",
+      "footprint_filter": "warning",
       "footprint_link_issues": "warning",
-      "four_way_junction": "ignore",
+      "four_way_junction": "warning",
       "global_label_dangling": "warning",
       "ground_pin_not_ground": "warning",
       "hier_label_mismatch": "error",
@@ -500,7 +500,7 @@
       "no_connect_dangling": "warning",
       "pin_not_connected": "error",
       "pin_not_driven": "error",
-      "pin_to_pin": "warning",
+      "pin_to_pin": "error",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
       "same_local_global_power": "warning",
@@ -508,7 +508,7 @@
       "similar_labels": "warning",
       "similar_power": "warning",
       "simulation_model_issue": "ignore",
-      "single_global_label": "ignore",
+      "single_global_label": "warning",
       "stacked_pin_name": "warning",
       "unannotated": "error",
       "unconnected_wire_endpoint": "warning",
@@ -713,7 +713,7 @@
         "uuid": "cdfb07af-801b-44ba-8c30-d021a6ad3039"
       }
     ],
-    "used_designators": "#PWR120,#PWR127-129,C40-43,JP3-4,R27,U10",
+    "used_designators": "#FLG101-103,#PWR1,#PWR15,#PWR101,#PWR114-115,#PWR120,#PWR127-131,C3-4,C7-8,C11-12,C21,C29-32,C40-43,D1-4,J4,JP3-4,R1-2,R27,U2-3,U7,U10",
     "variants": []
   },
   "sheets": [
@@ -724,6 +724,10 @@
     [
       "00000000-0000-0000-0000-0000620090fe",
       "Fast PD regulator"
+    ],
+    [
+      "620a92a1-e6f0-4371-bbc4-c376b9f69725",
+      "Power delivery"
     ]
   ],
   "text_variables": {},

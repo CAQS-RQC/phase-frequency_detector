@@ -172,7 +172,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -207,8 +207,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/00000000-0000-0000-0000-00005c6b19b9")
+		(sheetname "/")
 		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -392,7 +400,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -427,8 +435,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/00000000-0000-0000-0000-00005c66ab98")
+		(sheetname "/")
 		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -612,7 +628,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" ""
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -647,8 +663,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/00000000-0000-0000-0000-00005c6b05ee")
+		(sheetname "/")
 		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -832,7 +856,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -867,8 +891,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/00000000-0000-0000-0000-00005c6b1629")
+		(sheetname "/")
 		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1052,7 +1084,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" ""
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -1087,8 +1119,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/00000000-0000-0000-0000-00005c6b1adb")
+		(sheetname "/")
 		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1272,7 +1312,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" ""
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -1307,8 +1347,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/00000000-0000-0000-0000-00005c66abfd")
+		(sheetname "/")
 		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1492,7 +1540,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" ""
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -1527,8 +1575,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/00000000-0000-0000-0000-00005c6b05f4")
+		(sheetname "/")
 		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1712,7 +1768,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -1747,8 +1803,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/00000000-0000-0000-0000-00005c6b1b12")
+		(sheetname "/")
 		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1932,7 +1996,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" ""
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -1967,8 +2031,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/00000000-0000-0000-0000-00005c6b4a3d")
+		(sheetname "/")
 		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2152,7 +2224,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" ""
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -2187,8 +2259,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/00000000-0000-0000-0000-00005c66ad10")
+		(sheetname "/")
 		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2372,7 +2452,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" ""
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -2407,8 +2487,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/00000000-0000-0000-0000-00005c6b1c27")
+		(sheetname "/")
 		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2592,7 +2680,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" ""
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -2627,8 +2715,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/00000000-0000-0000-0000-00005c6b1c64")
+		(sheetname "/")
 		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2812,7 +2908,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" ""
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -2847,8 +2943,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/00000000-0000-0000-0000-00005c6b9b70")
+		(sheetname "/")
 		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3032,7 +3136,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -3067,8 +3171,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/00000000-0000-0000-0000-00005c6b9a89")
+		(sheetname "/")
 		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3252,7 +3364,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -3287,8 +3399,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/00000000-0000-0000-0000-00005c6b7839")
+		(sheetname "/")
 		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3472,7 +3592,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" ""
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -3507,8 +3627,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/00000000-0000-0000-0000-00005c6b78d4")
+		(sheetname "/")
 		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3692,7 +3820,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -3727,8 +3855,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/00000000-0000-0000-0000-00005c6c1d01")
+		(sheetname "/")
 		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3912,7 +4048,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -3947,8 +4083,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/00000000-0000-0000-0000-00005fd0c38b")
+		(sheetname "/")
 		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4132,7 +4276,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4167,9 +4311,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/00000000-0000-0000-0000-0000620090fe/00000000-0000-0000-0000-000062036fa0")
-		(sheetname "Fast PD regulator")
+		(sheetname "/Fast PD regulator/")
 		(sheetfile "PD_regulator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4353,7 +4504,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4388,9 +4539,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/00000000-0000-0000-0000-0000620090fe/00000000-0000-0000-0000-000062036f93")
-		(sheetname "Fast PD regulator")
+		(sheetname "/Fast PD regulator/")
 		(sheetfile "PD_regulator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4574,7 +4732,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" ""
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -4609,9 +4767,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/00000000-0000-0000-0000-0000620090fe/00000000-0000-0000-0000-000062036f13")
-		(sheetname "Fast PD regulator")
+		(sheetname "/Fast PD regulator/")
 		(sheetfile "PD_regulator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4794,7 +4959,7 @@
 				)
 			)
 		)
-		(property "Description" "Atoms - Photons - Quanta"
+		(property "Description" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4854,8 +5019,15 @@
 			)
 		)
 		(path "/00000000-0000-0000-0000-00005fcf22f6")
+		(sheetname "/")
 		(sheetfile "phase-frequency_detector.kicad_sch")
-		(attr exclude_from_pos_files exclude_from_bom)
+		(units
+			(unit
+				(name "A")
+				(pins)
+			)
+		)
+		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0.25 0.5)
@@ -5008,7 +5180,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" ""
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -5043,8 +5215,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/00000000-0000-0000-0000-00005c66ad3d")
+		(sheetname "/")
 		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5228,7 +5408,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5263,8 +5443,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/00000000-0000-0000-0000-00005c6b0600")
+		(sheetname "/")
 		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5448,7 +5636,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -5483,8 +5671,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/00000000-0000-0000-0000-00005c6b1cab")
+		(sheetname "/")
 		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5668,7 +5864,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" ""
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -5703,8 +5899,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/00000000-0000-0000-0000-00005c6b1d40")
+		(sheetname "/")
 		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5888,7 +6092,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -5923,8 +6127,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/00000000-0000-0000-0000-00005c6b1de4")
+		(sheetname "/")
 		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6108,7 +6320,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" ""
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -6143,8 +6355,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/00000000-0000-0000-0000-00005c6b1e25")
+		(sheetname "/")
 		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6328,7 +6548,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6363,8 +6583,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/00000000-0000-0000-0000-00005c6b1ebd")
+		(sheetname "/")
 		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6548,7 +6776,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6583,8 +6811,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/00000000-0000-0000-0000-00005c6b871c")
+		(sheetname "/")
 		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6768,7 +7004,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6803,8 +7039,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/00000000-0000-0000-0000-00005c6b8785")
+		(sheetname "/")
 		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6988,7 +7232,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" ""
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -7023,8 +7267,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/00000000-0000-0000-0000-00005c6b8856")
+		(sheetname "/")
 		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7208,7 +7460,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -7243,8 +7495,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/00000000-0000-0000-0000-00005c6b88b3")
+		(sheetname "/")
 		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7428,7 +7688,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -7463,8 +7723,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/00000000-0000-0000-0000-00005c6b983d")
+		(sheetname "/")
 		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7648,7 +7916,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -7683,8 +7951,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/00000000-0000-0000-0000-00005c6b99ee")
+		(sheetname "/")
 		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7868,7 +8144,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" ""
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -7903,8 +8179,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/00000000-0000-0000-0000-00005c6b9944")
+		(sheetname "/")
 		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8088,7 +8372,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" ""
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -8123,8 +8407,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/00000000-0000-0000-0000-00005c6c38b9")
+		(sheetname "/")
 		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8308,7 +8600,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -8343,9 +8635,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/00000000-0000-0000-0000-0000620090fe/00000000-0000-0000-0000-000062097b1e")
-		(sheetname "Fast PD regulator")
+		(sheetname "/Fast PD regulator/")
 		(sheetfile "PD_regulator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8529,7 +8828,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" ""
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -8564,8 +8863,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/00000000-0000-0000-0000-0000606f85cf")
+		(sheetname "/")
 		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8749,7 +9056,7 @@
 				)
 			)
 		)
-		(property "Description" "Trim-potentiometer"
+		(property "Description" ""
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -8784,9 +9091,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "Potentiometer*")
 		(path "/00000000-0000-0000-0000-0000620090fe/00000000-0000-0000-0000-000062097b24")
-		(sheetname "Fast PD regulator")
+		(sheetname "/Fast PD regulator/")
 		(sheetfile "PD_regulator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9027,7 +9341,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(R16-Pad2)")
-			(pinfunction "1")
+			(pinfunction "1_1")
 			(pintype "passive")
 			(uuid "35e30891-9ea1-48a5-8e30-9abd927639b7")
 		)
@@ -9038,7 +9352,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(U5A-+)")
-			(pinfunction "2")
+			(pinfunction "2_2")
 			(pintype "passive")
 			(uuid "f81124e3-dffa-459e-9314-c9c557ccdc3e")
 		)
@@ -9049,7 +9363,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/Fast PD regulator/error_sig")
-			(pinfunction "3")
+			(pinfunction "3_3")
 			(pintype "passive")
 			(uuid "fa893861-bfae-4b66-81cd-c7c129fbd563")
 		)
@@ -9094,7 +9408,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.analog.com/media/en/technical-documentation/data-sheets/3045fa.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -9105,7 +9419,7 @@
 				)
 			)
 		)
-		(property "Description" "500mA, Adjustable, Ultralow Noise, Ultrahigh PSRR Linear Regulator, MSOP-12"
+		(property "Description" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -9140,8 +9454,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "MSOP*1EP*3x4mm*P0.65mm*")
 		(path "/00000000-0000-0000-0000-00005c669751")
+		(sheetname "/")
 		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "6" "8" "9" "13" "11" "12" "10" "7" "5")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9319,7 +9641,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+8V")
-			(pinfunction "IN")
+			(pinfunction "IN_1")
 			(pintype "power_in")
 			(uuid "33abc3a8-a1b8-4ba0-bf3b-fb6feda7bdd5")
 		)
@@ -9329,7 +9651,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+8V")
-			(pinfunction "IN")
+			(pinfunction "IN_2")
 			(pintype "passive")
 			(uuid "97ea56aa-5b10-4204-bcc5-bcf51147cdaf")
 		)
@@ -9339,7 +9661,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+8V")
-			(pinfunction "IN")
+			(pinfunction "IN_3")
 			(pintype "passive")
 			(uuid "1888e971-e6fa-4300-b273-bf18d28d0a24")
 		)
@@ -9349,7 +9671,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+8V")
-			(pinfunction "EN/UV")
+			(pinfunction "EN/UV_4")
 			(pintype "input")
 			(uuid "c94c3480-46dd-4364-99bc-b0d550b767a6")
 		)
@@ -9359,7 +9681,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U2-PG-Pad5)")
-			(pinfunction "PG")
+			(pinfunction "PG_5")
 			(pintype "open_collector+no_connect")
 			(uuid "9683888e-d351-4e51-8ffb-feeb2c33911b")
 		)
@@ -9369,7 +9691,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
-			(pinfunction "ILIM")
+			(pinfunction "ILIM_6")
 			(pintype "passive")
 			(uuid "71c6e8d0-7e45-4385-b76c-b05557d4bb07")
 		)
@@ -9379,7 +9701,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+8V")
-			(pinfunction "PGFB")
+			(pinfunction "PGFB_7")
 			(pintype "input")
 			(uuid "24dd7203-087a-4291-b8e0-be80174241a1")
 		)
@@ -9389,7 +9711,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(U2-SET)")
-			(pinfunction "SET")
+			(pinfunction "SET_8")
 			(pintype "passive")
 			(uuid "d6d13144-c641-4150-b3f7-7d7d05e4022b")
 		)
@@ -9399,7 +9721,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
-			(pinfunction "GND")
+			(pinfunction "GND_9")
 			(pintype "power_in")
 			(uuid "62f91b08-28d2-4a98-92a4-95fc328263a2")
 		)
@@ -9409,7 +9731,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+5V")
-			(pinfunction "OUTS")
+			(pinfunction "OUTS_10")
 			(pintype "input")
 			(uuid "995b3061-69f3-4958-8fdc-de387ac73845")
 		)
@@ -9419,7 +9741,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+5V")
-			(pinfunction "OUT")
+			(pinfunction "OUT_11")
 			(pintype "power_out")
 			(uuid "d86c8a27-9902-445f-8792-541f005edc76")
 		)
@@ -9429,7 +9751,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+5V")
-			(pinfunction "OUT")
+			(pinfunction "OUT_12")
 			(pintype "passive")
 			(uuid "66b43adc-305d-4fa4-8357-4d1ae2e85e68")
 		)
@@ -9438,7 +9760,7 @@
 			(size 1.65 2.85)
 			(layers "F.Cu" "F.Mask")
 			(net "GND")
-			(pinfunction "GND")
+			(pinfunction "GND_13")
 			(pintype "passive")
 			(uuid "cfa7151a-b683-4f59-9b97-37071b8d4770")
 		)
@@ -9483,7 +9805,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.analog.com/media/en/technical-documentation/data-sheets/LT3094.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -9494,7 +9816,7 @@
 				)
 			)
 		)
-		(property "Description" "-500mA, Adjustable, Ultralow Noise, Ultrahigh PSRR RF Negative Linear Regulator, MSOP-12"
+		(property "Description" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -9529,8 +9851,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "MSOP*1EP*3x4mm*P0.65mm*")
 		(path "/00000000-0000-0000-0000-00005c6c53f6")
+		(sheetname "/")
 		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "13" "1" "2" "3" "4" "7" "8" "9" "12" "11" "10" "5" "6")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9708,7 +10038,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(D2-A2)")
-			(pinfunction "IN")
+			(pinfunction "IN_1")
 			(pintype "power_in")
 			(uuid "0cbac985-397d-4d61-b667-1f13085381d8")
 		)
@@ -9718,7 +10048,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(D2-A2)")
-			(pinfunction "IN")
+			(pinfunction "IN_2")
 			(pintype "passive")
 			(uuid "bd4cdeda-acef-4ef3-a743-1b613a271706")
 		)
@@ -9728,7 +10058,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(D2-A2)")
-			(pinfunction "EN/UV")
+			(pinfunction "EN/UV_3")
 			(pintype "input")
 			(uuid "dc647bed-9a38-4241-96ad-4284ffb69f94")
 		)
@@ -9738,7 +10068,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U3-PG-Pad4)")
-			(pinfunction "PG")
+			(pinfunction "PG_4")
 			(pintype "open_collector+no_connect")
 			(uuid "be101791-c539-40f5-b864-d2a01216d282")
 		)
@@ -9748,7 +10078,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(D2-A2)")
-			(pinfunction "PGFB")
+			(pinfunction "PGFB_5")
 			(pintype "input")
 			(uuid "252b91b5-621e-4af2-89a1-0600b6e44a96")
 		)
@@ -9758,7 +10088,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
-			(pinfunction "ILIM")
+			(pinfunction "ILIM_6")
 			(pintype "passive")
 			(uuid "7a710835-93d6-44e7-ac41-1d13dfd3d291")
 		)
@@ -9768,7 +10098,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U3-VIOC-Pad7)")
-			(pinfunction "VIOC")
+			(pinfunction "VIOC_7")
 			(pintype "passive+no_connect")
 			(uuid "f44ea1d4-694c-4c3d-a1ae-91db1865f626")
 		)
@@ -9778,7 +10108,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(U3-SET)")
-			(pinfunction "SET")
+			(pinfunction "SET_8")
 			(pintype "passive")
 			(uuid "ade2844e-c403-4b51-a08b-d05008422acd")
 		)
@@ -9788,7 +10118,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
-			(pinfunction "GND")
+			(pinfunction "GND_9")
 			(pintype "power_in")
 			(uuid "744b4587-9418-4c49-a81f-ecf4f7f03803")
 		)
@@ -9798,7 +10128,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "-5V")
-			(pinfunction "OUTS")
+			(pinfunction "OUTS_10")
 			(pintype "input")
 			(uuid "9a547ffb-4c56-43e0-8186-8267addcbadd")
 		)
@@ -9808,7 +10138,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "-5V")
-			(pinfunction "OUT")
+			(pinfunction "OUT_11")
 			(pintype "power_out")
 			(uuid "a47194a0-ea71-492f-8046-25b3cc0c7021")
 		)
@@ -9818,7 +10148,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "-5V")
-			(pinfunction "OUT")
+			(pinfunction "OUT_12")
 			(pintype "passive")
 			(uuid "f5f98185-55d6-4cca-8fbd-c2a1f2d72507")
 		)
@@ -9827,7 +10157,7 @@
 			(size 1.65 2.85)
 			(layers "F.Cu" "F.Mask")
 			(net "Net-(D2-A2)")
-			(pinfunction "IN")
+			(pinfunction "IN_13")
 			(pintype "passive")
 			(uuid "341a1d61-6180-4b46-a906-eaeb99caa854")
 		)
@@ -9931,7 +10261,16 @@
 			)
 		)
 		(path "/00000000-0000-0000-0000-00005c6b12de")
+		(sheetname "/")
 		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "3" "4" "6" "7" "2" "5" "8" "9" "11" "16" "17" "1" "14" "12" "15"
+					"13" "10"
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10061,7 +10400,7 @@
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.25)
 			(net "+5V")
-			(pinfunction "VCC")
+			(pinfunction "VCC_1")
 			(pintype "passive")
 			(uuid "6156074a-af4c-451d-853e-ed6def1b07e6")
 		)
@@ -10071,7 +10410,7 @@
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.25)
 			(net "GND")
-			(pinfunction "GND")
+			(pinfunction "GND_2")
 			(pintype "passive")
 			(uuid "695e89e2-60e6-4139-90b3-33765c14e47e")
 		)
@@ -10081,7 +10420,7 @@
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.25)
 			(net "Net-(U1-R)")
-			(pinfunction "R")
+			(pinfunction "R_3")
 			(pintype "passive")
 			(uuid "4627d142-1d03-483c-bb37-aa51375aba05")
 		)
@@ -10091,7 +10430,7 @@
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.25)
 			(net "Net-(U1-NR)")
-			(pinfunction "NR")
+			(pinfunction "NR_4")
 			(pintype "passive")
 			(uuid "4cf22e06-e322-4ee3-8f15-3bcb029e11c7")
 		)
@@ -10101,7 +10440,7 @@
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.25)
 			(net "GND")
-			(pinfunction "GND")
+			(pinfunction "GND_5")
 			(pintype "passive")
 			(uuid "892cbdd8-a506-4f6d-9c04-8700af861aff")
 		)
@@ -10111,7 +10450,7 @@
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.25)
 			(net "Net-(U1-V)")
-			(pinfunction "V")
+			(pinfunction "V_6")
 			(pintype "passive")
 			(uuid "3d3c344e-e5e1-446d-8fae-29b33df00f26")
 		)
@@ -10121,7 +10460,7 @@
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.25)
 			(net "Net-(U1-NV)")
-			(pinfunction "NV")
+			(pinfunction "NV_7")
 			(pintype "passive")
 			(uuid "59bcdc63-5c37-47ae-be76-d435718e8bea")
 		)
@@ -10131,7 +10470,7 @@
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.25)
 			(net "GND")
-			(pinfunction "GND")
+			(pinfunction "GND_8")
 			(pintype "passive")
 			(uuid "7a8565a0-6a94-4f0a-ae73-53a367ef383a")
 		)
@@ -10141,7 +10480,7 @@
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.25)
 			(net "GND")
-			(pinfunction "GND")
+			(pinfunction "GND_9")
 			(pintype "passive")
 			(uuid "55ee5fb6-fe56-4b7d-815c-3050f5eed112")
 		)
@@ -10151,7 +10490,7 @@
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.25)
 			(net "Net-(U1-VCC3V)")
-			(pinfunction "VCC3V")
+			(pinfunction "VCC3V_10")
 			(pintype "passive")
 			(uuid "e05dabb4-f69c-4849-ba7e-11c06268d084")
 		)
@@ -10161,7 +10500,7 @@
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.25)
 			(net "GND")
-			(pinfunction "GND")
+			(pinfunction "GND_11")
 			(pintype "passive")
 			(uuid "a255c824-fd98-4c08-999a-1c614279b6da")
 		)
@@ -10171,7 +10510,7 @@
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.25)
 			(net "Net-(U1-ND)")
-			(pinfunction "ND")
+			(pinfunction "ND_12")
 			(pintype "passive")
 			(uuid "0b997929-80f2-4cee-9ba0-273d96aa7a61")
 		)
@@ -10181,7 +10520,7 @@
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.25)
 			(net "Net-(U1-D)")
-			(pinfunction "D")
+			(pinfunction "D_13")
 			(pintype "passive")
 			(uuid "e2d481b0-5f53-49b1-85e2-dfdde4531271")
 		)
@@ -10191,7 +10530,7 @@
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.25)
 			(net "Net-(U1-NU)")
-			(pinfunction "NU")
+			(pinfunction "NU_14")
 			(pintype "passive")
 			(uuid "c00e9d83-5c8c-4898-a794-52c15d544140")
 		)
@@ -10201,7 +10540,7 @@
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.25)
 			(net "Net-(U1-U)")
-			(pinfunction "U")
+			(pinfunction "U_15")
 			(pintype "passive")
 			(uuid "18717ed9-aeeb-4980-b0be-ade9ae32f767")
 		)
@@ -10211,7 +10550,7 @@
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.25)
 			(net "GND")
-			(pinfunction "GND")
+			(pinfunction "GND_16")
 			(pintype "passive")
 			(uuid "b538b31c-8a1e-4226-bff3-7c2dfc5b709a")
 		)
@@ -10221,7 +10560,7 @@
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.25)
 			(net "GND")
-			(pinfunction "GND")
+			(pinfunction "GND_17")
 			(pintype "passive")
 			(uuid "90239704-8b83-49ef-a2fb-eca8196ef8eb")
 		)
@@ -10277,7 +10616,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -10312,8 +10651,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/00000000-0000-0000-0000-00005c6b15ac")
+		(sheetname "/")
 		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10497,7 +10844,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -10532,8 +10879,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/00000000-0000-0000-0000-00005c6b05fa")
+		(sheetname "/")
 		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10717,7 +11072,7 @@
 				)
 			)
 		)
-		(property "Description" "1 nV/√Hz, Low Power,Rail-to-Rail Output Amplifier"
+		(property "Description" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -10752,8 +11107,20 @@
 				)
 			)
 		)
+		(property ki_fp_filters "Housings_SSOP:MSOP-8_3x3mm_Pitch0.65mm")
 		(path "/00000000-0000-0000-0000-00005c6d2489")
+		(sheetname "/")
 		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "3" "2" "8" "4" "1")
+			)
+			(unit
+				(name "B")
+				(pins "5" "6" "7")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10912,7 +11279,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(U4A--)")
-			(pinfunction "-")
+			(pinfunction "-_2")
 			(pintype "input")
 			(uuid "fd29cce5-2d5d-4676-956a-df49a3c13d23")
 		)
@@ -10922,7 +11289,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
-			(pinfunction "+")
+			(pinfunction "+_3")
 			(pintype "input")
 			(uuid "9640e044-e4b2-4c33-9e1c-1d9894a69337")
 		)
@@ -10932,7 +11299,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "-5V")
-			(pinfunction "V-")
+			(pinfunction "V-_4")
 			(pintype "power_in")
 			(uuid "3335d379-08d8-4469-9fa1-495ed5a43fba")
 		)
@@ -10942,7 +11309,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(U4B-+)")
-			(pinfunction "+")
+			(pinfunction "+_5")
 			(pintype "input")
 			(uuid "f220d6a7-3170-4e04-8de6-2df0c3962fe0")
 		)
@@ -10952,7 +11319,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(U4B--)")
-			(pinfunction "-")
+			(pinfunction "-_6")
 			(pintype "input")
 			(uuid "4d2fd49e-2cb2-44d4-8935-68488970d97b")
 		)
@@ -10971,7 +11338,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+5V")
-			(pinfunction "V+")
+			(pinfunction "V+_8")
 			(pintype "power_in")
 			(uuid "cfdef906-c924-4492-999d-4de066c0bce1")
 		)
@@ -11027,7 +11394,7 @@
 				)
 			)
 		)
-		(property "Description" "1 nV/√Hz, Low Power,Rail-to-Rail Output Amplifier"
+		(property "Description" ""
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -11062,9 +11429,20 @@
 				)
 			)
 		)
+		(property ki_fp_filters "Housings_SSOP:MSOP-8_3x3mm_Pitch0.65mm")
 		(path "/00000000-0000-0000-0000-0000620090fe/00000000-0000-0000-0000-000062036f70")
-		(sheetname "Fast PD regulator")
+		(sheetname "/Fast PD regulator/")
 		(sheetfile "PD_regulator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "3" "2" "8" "4" "1")
+			)
+			(unit
+				(name "B")
+				(pins "5" "6" "7")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11223,7 +11601,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(U5A--)")
-			(pinfunction "-")
+			(pinfunction "-_2")
 			(pintype "input")
 			(uuid "d035bb7a-e806-42f2-ba95-a390d279aef1")
 		)
@@ -11233,7 +11611,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(U5A-+)")
-			(pinfunction "+")
+			(pinfunction "+_3")
 			(pintype "input")
 			(uuid "6b6d35dc-fa1d-46c5-87c0-b0652011059d")
 		)
@@ -11243,7 +11621,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "-5V")
-			(pinfunction "V-")
+			(pinfunction "V-_4")
 			(pintype "power_in")
 			(uuid "6b8c153e-62fe-42fb-aa7f-caef740ef6fd")
 		)
@@ -11253,7 +11631,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
-			(pinfunction "+")
+			(pinfunction "+_5")
 			(pintype "input")
 			(uuid "2681e64d-bedc-4e1f-87d2-754aaa485bbd")
 		)
@@ -11263,7 +11641,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(U5B--)")
-			(pinfunction "-")
+			(pinfunction "-_6")
 			(pintype "input")
 			(uuid "c811ed5f-f509-4605-b7d3-da6f79935a1e")
 		)
@@ -11282,7 +11660,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+5V")
-			(pinfunction "V+")
+			(pinfunction "V+_8")
 			(pintype "power_in")
 			(uuid "765684c2-53b3-4ef7-bd1b-7a4a73d87b76")
 		)
@@ -11338,7 +11716,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" ""
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -11373,8 +11751,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/00000000-0000-0000-0000-0000605dbb01")
+		(sheetname "/")
 		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11558,7 +11944,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -11593,8 +11979,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/00000000-0000-0000-0000-0000605abf87")
+		(sheetname "/")
 		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11778,7 +12172,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -11813,8 +12207,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/00000000-0000-0000-0000-0000606f5d57")
+		(sheetname "/")
 		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11998,7 +12400,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" ""
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -12033,8 +12435,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/00000000-0000-0000-0000-000060639204")
+		(sheetname "/")
 		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12218,7 +12628,7 @@
 				)
 			)
 		)
-		(property "Description" "Polarized capacitor, small symbol"
+		(property "Description" ""
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -12253,8 +12663,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "CP_*")
 		(path "/00000000-0000-0000-0000-00006072eeae")
+		(sheetname "/")
 		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13593,7 +14011,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -13628,8 +14046,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/00000000-0000-0000-0000-00006072def0")
+		(sheetname "/")
 		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13813,7 +14239,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -13848,8 +14274,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/00000000-0000-0000-0000-00006072e42f")
+		(sheetname "/")
 		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14033,7 +14467,7 @@
 				)
 			)
 		)
-		(property "Description" "Polarized capacitor, small symbol"
+		(property "Description" ""
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -14068,8 +14502,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "CP_*")
 		(path "/00000000-0000-0000-0000-00006080f299")
+		(sheetname "/")
 		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15409,7 +15851,7 @@
 				)
 			)
 		)
-		(property "Description" "DIN41612 connector, double row (AC), 02x32, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" ""
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -15444,8 +15886,22 @@
 				)
 			)
 		)
+		(property ki_fp_filters "DIN41612*2x*")
 		(path "/00000000-0000-0000-0000-000060829589")
+		(sheetname "/")
 		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "a1" "a2" "a3" "a4" "a5" "a6" "a7" "a8" "a9" "a10" "a11" "a12"
+					"a13" "a14" "a15" "a16" "a17" "a18" "a19" "a20" "a21" "a22" "a23" "a24"
+					"a25" "a26" "a27" "a28" "a29" "a30" "a31" "a32" "c1" "c2" "c3" "c4"
+					"c5" "c6" "c7" "c8" "c9" "c10" "c11" "c12" "c13" "c14" "c15" "c16" "c17"
+					"c18" "c19" "c20" "c21" "c22" "c23" "c24" "c25" "c26" "c27" "c28" "c29"
+					"c30" "c31" "c32"
+				)
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16182,7 +16638,7 @@
 			(remove_unused_layers no)
 			(roundrect_rratio 0.16129)
 			(net "+15V")
-			(pinfunction "Pin_a1")
+			(pinfunction "Pin_a1_a1")
 			(pintype "passive")
 			(uuid "a7659acd-c814-4ee8-bfb1-b329c8a8f4e6")
 		)
@@ -16193,7 +16649,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "+15V")
-			(pinfunction "Pin_a2")
+			(pinfunction "Pin_a2_a2")
 			(pintype "passive")
 			(uuid "5ba2f6b3-77df-44af-9ae4-e58f91264e29")
 		)
@@ -16204,7 +16660,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "+15V")
-			(pinfunction "Pin_a3")
+			(pinfunction "Pin_a3_a3")
 			(pintype "passive")
 			(uuid "47f1a832-eab7-4fd9-b8a2-b5bc34a69391")
 		)
@@ -16215,7 +16671,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J4-Pin_a4-Pada4)")
-			(pinfunction "Pin_a4")
+			(pinfunction "Pin_a4_a4")
 			(pintype "passive+no_connect")
 			(uuid "6e92c4b9-0df0-4bb0-9d06-2be0295ad1b1")
 		)
@@ -16226,7 +16682,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J4-Pin_a5-Pada5)")
-			(pinfunction "Pin_a5")
+			(pinfunction "Pin_a5_a5")
 			(pintype "passive+no_connect")
 			(uuid "0df994ad-68cb-45e4-b7fa-9f91e0985fe7")
 		)
@@ -16237,7 +16693,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J4-Pin_a6-Pada6)")
-			(pinfunction "Pin_a6")
+			(pinfunction "Pin_a6_a6")
 			(pintype "passive+no_connect")
 			(uuid "344e6b03-795f-43d5-b5c0-11203d4ddc67")
 		)
@@ -16248,7 +16704,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J4-Pin_a7-Pada7)")
-			(pinfunction "Pin_a7")
+			(pinfunction "Pin_a7_a7")
 			(pintype "passive+no_connect")
 			(uuid "f77f1125-a516-40b0-b31b-f85379629348")
 		)
@@ -16259,7 +16715,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J4-Pin_a8-Pada8)")
-			(pinfunction "Pin_a8")
+			(pinfunction "Pin_a8_a8")
 			(pintype "passive+no_connect")
 			(uuid "23cdb430-b8dd-4475-8a5b-0668487a0122")
 		)
@@ -16270,7 +16726,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J4-Pin_a9-Pada9)")
-			(pinfunction "Pin_a9")
+			(pinfunction "Pin_a9_a9")
 			(pintype "passive+no_connect")
 			(uuid "c0036569-aec5-428e-9a65-3dcb32d9de4f")
 		)
@@ -16281,7 +16737,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J4-Pin_a10-Pada10)")
-			(pinfunction "Pin_a10")
+			(pinfunction "Pin_a10_a10")
 			(pintype "passive+no_connect")
 			(uuid "a0b0cfc7-ab69-47d1-8610-7ffc26e103d3")
 		)
@@ -16292,7 +16748,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J4-Pin_a11-Pada11)")
-			(pinfunction "Pin_a11")
+			(pinfunction "Pin_a11_a11")
 			(pintype "passive+no_connect")
 			(uuid "4829d385-7741-42e8-bddd-fe59570649e8")
 		)
@@ -16303,7 +16759,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J4-Pin_a12-Pada12)")
-			(pinfunction "Pin_a12")
+			(pinfunction "Pin_a12_a12")
 			(pintype "passive+no_connect")
 			(uuid "aa590b62-dc08-4329-9bb9-53b8f7c8920c")
 		)
@@ -16314,7 +16770,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J4-Pin_a13-Pada13)")
-			(pinfunction "Pin_a13")
+			(pinfunction "Pin_a13_a13")
 			(pintype "passive+no_connect")
 			(uuid "2715a6a9-cf82-4ffb-ae3b-a232a1ce09c9")
 		)
@@ -16325,7 +16781,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J4-Pin_a14-Pada14)")
-			(pinfunction "Pin_a14")
+			(pinfunction "Pin_a14_a14")
 			(pintype "passive+no_connect")
 			(uuid "b10dba30-f6c8-465b-abb8-da0f8f1f95ce")
 		)
@@ -16336,7 +16792,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
-			(pinfunction "Pin_a15")
+			(pinfunction "Pin_a15_a15")
 			(pintype "passive")
 			(uuid "b756b33c-8ecb-4948-b4bf-9e10e61c80ea")
 		)
@@ -16347,7 +16803,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
-			(pinfunction "Pin_a16")
+			(pinfunction "Pin_a16_a16")
 			(pintype "passive")
 			(uuid "037abdf2-0317-419e-827e-f306189ea355")
 		)
@@ -16358,7 +16814,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
-			(pinfunction "Pin_a17")
+			(pinfunction "Pin_a17_a17")
 			(pintype "passive")
 			(uuid "59b3fae0-b508-403e-8bda-43e7ce0efb2b")
 		)
@@ -16369,7 +16825,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
-			(pinfunction "Pin_a18")
+			(pinfunction "Pin_a18_a18")
 			(pintype "passive")
 			(uuid "3bdba4a8-43ec-44e5-9ed6-4946579cb3a1")
 		)
@@ -16380,7 +16836,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J4-Pin_a19-Pada19)")
-			(pinfunction "Pin_a19")
+			(pinfunction "Pin_a19_a19")
 			(pintype "passive+no_connect")
 			(uuid "1850e6eb-078c-45cf-8581-a09067185f20")
 		)
@@ -16391,7 +16847,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J4-Pin_a20-Pada20)")
-			(pinfunction "Pin_a20")
+			(pinfunction "Pin_a20_a20")
 			(pintype "passive+no_connect")
 			(uuid "686a30cb-3adf-4696-9a05-1cd50873c2f8")
 		)
@@ -16402,7 +16858,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J4-Pin_a21-Pada21)")
-			(pinfunction "Pin_a21")
+			(pinfunction "Pin_a21_a21")
 			(pintype "passive+no_connect")
 			(uuid "67707849-3532-42f5-812d-a5aa8ee4f089")
 		)
@@ -16413,7 +16869,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J4-Pin_a22-Pada22)")
-			(pinfunction "Pin_a22")
+			(pinfunction "Pin_a22_a22")
 			(pintype "passive+no_connect")
 			(uuid "3c519cb2-f394-40e5-9a08-d75e230a9395")
 		)
@@ -16424,7 +16880,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J4-Pin_a23-Pada23)")
-			(pinfunction "Pin_a23")
+			(pinfunction "Pin_a23_a23")
 			(pintype "passive+no_connect")
 			(uuid "ba79bdda-eb18-4ad8-9f6b-d5cfaee7c1b9")
 		)
@@ -16435,7 +16891,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J4-Pin_a24-Pada24)")
-			(pinfunction "Pin_a24")
+			(pinfunction "Pin_a24_a24")
 			(pintype "passive+no_connect")
 			(uuid "0eae0440-b93f-448b-9208-03183b99d0ae")
 		)
@@ -16446,7 +16902,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J4-Pin_a25-Pada25)")
-			(pinfunction "Pin_a25")
+			(pinfunction "Pin_a25_a25")
 			(pintype "passive+no_connect")
 			(uuid "012b29b2-98b2-4720-9cd0-e2c5a187cff1")
 		)
@@ -16457,7 +16913,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J4-Pin_a26-Pada26)")
-			(pinfunction "Pin_a26")
+			(pinfunction "Pin_a26_a26")
 			(pintype "passive+no_connect")
 			(uuid "7b89651e-5a3d-4e11-80ef-ed3380eb45ba")
 		)
@@ -16468,7 +16924,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J4-Pin_a27-Pada27)")
-			(pinfunction "Pin_a27")
+			(pinfunction "Pin_a27_a27")
 			(pintype "passive+no_connect")
 			(uuid "75b5f6b5-5f86-458e-b7fb-997d4a08d785")
 		)
@@ -16479,7 +16935,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J4-Pin_a28-Pada28)")
-			(pinfunction "Pin_a28")
+			(pinfunction "Pin_a28_a28")
 			(pintype "passive+no_connect")
 			(uuid "8645817f-764c-4e56-b40f-11f17929c7ff")
 		)
@@ -16490,7 +16946,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J4-Pin_a29-Pada29)")
-			(pinfunction "Pin_a29")
+			(pinfunction "Pin_a29_a29")
 			(pintype "passive+no_connect")
 			(uuid "2fea5e42-0d4e-4286-867f-7037aed982eb")
 		)
@@ -16501,7 +16957,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(D2-A2)")
-			(pinfunction "Pin_a30")
+			(pinfunction "Pin_a30_a30")
 			(pintype "passive")
 			(uuid "fa2b2d0f-4010-422b-b57f-f6e15ae4f411")
 		)
@@ -16512,7 +16968,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(D2-A2)")
-			(pinfunction "Pin_a31")
+			(pinfunction "Pin_a31_a31")
 			(pintype "passive")
 			(uuid "4e624dfc-4a81-447f-8db2-c08e3d14e30d")
 		)
@@ -16523,7 +16979,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(D2-A2)")
-			(pinfunction "Pin_a32")
+			(pinfunction "Pin_a32_a32")
 			(pintype "passive")
 			(uuid "f867788f-32f0-4fc6-8c7b-2afa6d541704")
 		)
@@ -16534,7 +16990,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "+15V")
-			(pinfunction "Pin_c1")
+			(pinfunction "Pin_c1_c1")
 			(pintype "passive")
 			(uuid "fe3cea00-99f8-4e52-9057-d049223e9848")
 		)
@@ -16545,7 +17001,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "+15V")
-			(pinfunction "Pin_c2")
+			(pinfunction "Pin_c2_c2")
 			(pintype "passive")
 			(uuid "075f5fd1-f6b9-45c0-9e8f-24373358e19f")
 		)
@@ -16556,7 +17012,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "+15V")
-			(pinfunction "Pin_c3")
+			(pinfunction "Pin_c3_c3")
 			(pintype "passive")
 			(uuid "42846182-ea79-4b8b-ad3b-69e20608b75d")
 		)
@@ -16567,7 +17023,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J4-Pin_c4-Padc4)")
-			(pinfunction "Pin_c4")
+			(pinfunction "Pin_c4_c4")
 			(pintype "passive+no_connect")
 			(uuid "6cdca0cc-8dbd-44a8-988b-45436116665b")
 		)
@@ -16578,7 +17034,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J4-Pin_c5-Padc5)")
-			(pinfunction "Pin_c5")
+			(pinfunction "Pin_c5_c5")
 			(pintype "passive+no_connect")
 			(uuid "94d8bda1-06ed-4c09-8a6d-e968e3f896d6")
 		)
@@ -16589,7 +17045,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J4-Pin_c6-Padc6)")
-			(pinfunction "Pin_c6")
+			(pinfunction "Pin_c6_c6")
 			(pintype "passive+no_connect")
 			(uuid "99513942-65a4-4279-bae1-eaf895c75abc")
 		)
@@ -16600,7 +17056,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J4-Pin_c7-Padc7)")
-			(pinfunction "Pin_c7")
+			(pinfunction "Pin_c7_c7")
 			(pintype "passive+no_connect")
 			(uuid "7eb1c4f9-b858-49c5-9d88-57ec69522579")
 		)
@@ -16611,7 +17067,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J4-Pin_c8-Padc8)")
-			(pinfunction "Pin_c8")
+			(pinfunction "Pin_c8_c8")
 			(pintype "passive+no_connect")
 			(uuid "269489b6-8a95-423b-b39b-714a50296c36")
 		)
@@ -16622,7 +17078,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J4-Pin_c9-Padc9)")
-			(pinfunction "Pin_c9")
+			(pinfunction "Pin_c9_c9")
 			(pintype "passive+no_connect")
 			(uuid "75e17acc-3aad-44f8-899c-c954eadb741b")
 		)
@@ -16633,7 +17089,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J4-Pin_c10-Padc10)")
-			(pinfunction "Pin_c10")
+			(pinfunction "Pin_c10_c10")
 			(pintype "passive+no_connect")
 			(uuid "82c69b79-1369-4ca9-812e-870632aa372f")
 		)
@@ -16644,7 +17100,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J4-Pin_c11-Padc11)")
-			(pinfunction "Pin_c11")
+			(pinfunction "Pin_c11_c11")
 			(pintype "passive+no_connect")
 			(uuid "392f498b-875c-49a4-affe-5ffa9120c1ed")
 		)
@@ -16655,7 +17111,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J4-Pin_c12-Padc12)")
-			(pinfunction "Pin_c12")
+			(pinfunction "Pin_c12_c12")
 			(pintype "passive+no_connect")
 			(uuid "75ea0416-d609-4590-a7c1-95798e7a662f")
 		)
@@ -16666,7 +17122,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J4-Pin_c13-Padc13)")
-			(pinfunction "Pin_c13")
+			(pinfunction "Pin_c13_c13")
 			(pintype "passive+no_connect")
 			(uuid "567b671e-496b-421c-8734-aae5733c64ca")
 		)
@@ -16677,7 +17133,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J4-Pin_c14-Padc14)")
-			(pinfunction "Pin_c14")
+			(pinfunction "Pin_c14_c14")
 			(pintype "passive+no_connect")
 			(uuid "7303af7b-33a8-4a60-867a-d91a80a6e6ac")
 		)
@@ -16688,7 +17144,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
-			(pinfunction "Pin_c15")
+			(pinfunction "Pin_c15_c15")
 			(pintype "passive")
 			(uuid "6f24c29e-2d66-4f79-8ccd-c78ef189dc41")
 		)
@@ -16699,7 +17155,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
-			(pinfunction "Pin_c16")
+			(pinfunction "Pin_c16_c16")
 			(pintype "passive")
 			(uuid "ac9d9158-84ca-4ab9-98d1-ab4f90dde249")
 		)
@@ -16710,7 +17166,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
-			(pinfunction "Pin_c17")
+			(pinfunction "Pin_c17_c17")
 			(pintype "passive")
 			(uuid "451a931e-edbc-405d-8e97-c7ecaf1b53be")
 		)
@@ -16721,7 +17177,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
-			(pinfunction "Pin_c18")
+			(pinfunction "Pin_c18_c18")
 			(pintype "passive")
 			(uuid "f495f315-397e-4f66-892e-ab06de06cebd")
 		)
@@ -16732,7 +17188,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J4-Pin_c19-Padc19)")
-			(pinfunction "Pin_c19")
+			(pinfunction "Pin_c19_c19")
 			(pintype "passive+no_connect")
 			(uuid "b7da20f4-0ac3-4cca-b178-c97878f2d342")
 		)
@@ -16743,7 +17199,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J4-Pin_c20-Padc20)")
-			(pinfunction "Pin_c20")
+			(pinfunction "Pin_c20_c20")
 			(pintype "passive+no_connect")
 			(uuid "cdab2a5d-572b-4475-aad7-3c0ffe62de3e")
 		)
@@ -16754,7 +17210,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J4-Pin_c21-Padc21)")
-			(pinfunction "Pin_c21")
+			(pinfunction "Pin_c21_c21")
 			(pintype "passive+no_connect")
 			(uuid "b72a32d7-1043-45ad-9dac-649b5fd020ee")
 		)
@@ -16765,7 +17221,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J4-Pin_c22-Padc22)")
-			(pinfunction "Pin_c22")
+			(pinfunction "Pin_c22_c22")
 			(pintype "passive+no_connect")
 			(uuid "0e6db391-3e23-486e-a331-3f55e3aef1d9")
 		)
@@ -16776,7 +17232,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J4-Pin_c23-Padc23)")
-			(pinfunction "Pin_c23")
+			(pinfunction "Pin_c23_c23")
 			(pintype "passive+no_connect")
 			(uuid "26ee1abd-1bae-4f61-96a7-d0ca2de65303")
 		)
@@ -16787,7 +17243,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J4-Pin_c24-Padc24)")
-			(pinfunction "Pin_c24")
+			(pinfunction "Pin_c24_c24")
 			(pintype "passive+no_connect")
 			(uuid "11a4bea1-2ac5-4f4a-ba95-3afe3af51197")
 		)
@@ -16798,7 +17254,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J4-Pin_c25-Padc25)")
-			(pinfunction "Pin_c25")
+			(pinfunction "Pin_c25_c25")
 			(pintype "passive+no_connect")
 			(uuid "177412b2-8a42-43c0-ac84-f84fc321bd08")
 		)
@@ -16809,7 +17265,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J4-Pin_c26-Padc26)")
-			(pinfunction "Pin_c26")
+			(pinfunction "Pin_c26_c26")
 			(pintype "passive+no_connect")
 			(uuid "0944c89f-3fd5-4778-a945-769346534da0")
 		)
@@ -16820,7 +17276,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J4-Pin_c27-Padc27)")
-			(pinfunction "Pin_c27")
+			(pinfunction "Pin_c27_c27")
 			(pintype "passive+no_connect")
 			(uuid "06309f0a-4260-48d1-b2bc-a6ceab61a2db")
 		)
@@ -16831,7 +17287,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J4-Pin_c28-Padc28)")
-			(pinfunction "Pin_c28")
+			(pinfunction "Pin_c28_c28")
 			(pintype "passive+no_connect")
 			(uuid "4b640b01-7548-4679-8065-0c75b62af919")
 		)
@@ -16842,7 +17298,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J4-Pin_c29-Padc29)")
-			(pinfunction "Pin_c29")
+			(pinfunction "Pin_c29_c29")
 			(pintype "passive+no_connect")
 			(uuid "aa352a44-6ed1-463c-8f0a-ac1b1eeb0c8c")
 		)
@@ -16853,7 +17309,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(D2-A2)")
-			(pinfunction "Pin_c30")
+			(pinfunction "Pin_c30_c30")
 			(pintype "passive")
 			(uuid "57626b34-b558-422c-8c56-4346323b644f")
 		)
@@ -16864,7 +17320,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(D2-A2)")
-			(pinfunction "Pin_c31")
+			(pinfunction "Pin_c31_c31")
 			(pintype "passive")
 			(uuid "07dd4346-e7c1-4012-b3e5-718cfa144b3a")
 		)
@@ -16875,7 +17331,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(D2-A2)")
-			(pinfunction "Pin_c32")
+			(pinfunction "Pin_c32_c32")
 			(pintype "passive")
 			(uuid "34f07d86-5d3e-40c5-99d4-755f13c45119")
 		)
@@ -16921,7 +17377,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "http://www.st.com/content/ccc/resource/technical/document/datasheet/41/4f/b3/b0/12/d4/47/88/CD00000444.pdf/files/CD00000444.pdf/jcr:content/translations/en.CD00000444.pdf"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -16932,7 +17388,7 @@
 				)
 			)
 		)
-		(property "Description" "Positive 1.5A 35V Linear Regulator, Fixed Output 8V, TO-220/TO-263/TO-252"
+		(property "Description" ""
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -16967,8 +17423,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "TO?252* TO?263* TO?220*")
 		(path "/00000000-0000-0000-0000-00006072aebc")
+		(sheetname "/")
 		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17169,7 +17633,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "+15V")
-			(pinfunction "IN")
+			(pinfunction "IN_1")
 			(pintype "power_in")
 			(uuid "2fd67b84-e3af-46b7-9281-16db7322ce83")
 		)
@@ -17180,7 +17644,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
-			(pinfunction "GND")
+			(pinfunction "GND_2")
 			(pintype "power_in")
 			(uuid "2e35a935-c89f-48f6-b80b-57562ba1b462")
 		)
@@ -17191,7 +17655,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "+8V")
-			(pinfunction "OUT")
+			(pinfunction "OUT_3")
 			(pintype "power_out")
 			(uuid "3289248d-01db-46a2-a9ef-a472c1e5c20a")
 		)
@@ -17236,7 +17700,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.analog.com/media/en/technical-documentation/data-sheets/HMC365S8G.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -17247,7 +17711,7 @@
 				)
 			)
 		)
-		(property "Description" "DIVIDE-BY-4, DC - 13 GHz"
+		(property "Description" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -17295,7 +17759,14 @@
 			)
 		)
 		(path "/00000000-0000-0000-0000-00006058f7be")
+		(sheetname "/")
 		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "5" "7" "8" "9" "2" "6" "4" "3" "1")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17473,7 +17944,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(U6-~{OUT})")
-			(pinfunction "~{OUT}")
+			(pinfunction "~{OUT}_1")
 			(pintype "output")
 			(uuid "45501b7e-79a7-45ad-b4b2-e65a42372a50")
 		)
@@ -17483,7 +17954,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U6-NC-Pad2)")
-			(pinfunction "NC")
+			(pinfunction "NC_2")
 			(pintype "no_connect")
 			(uuid "1868049b-d799-4192-92eb-4e3f9983655a")
 		)
@@ -17492,8 +17963,8 @@
 			(size 1.95 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Div_out")
-			(pinfunction "OUT")
+			(net "Net-(JP2-B)")
+			(pinfunction "OUT_3")
 			(pintype "output")
 			(uuid "ed1ff05a-bfb3-4187-9b50-ad7079593602")
 		)
@@ -17503,7 +17974,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+5V")
-			(pinfunction "VCC")
+			(pinfunction "VCC_4")
 			(pintype "power_in")
 			(uuid "81a41338-ff70-4032-bd40-b6585b21edb6")
 		)
@@ -17513,7 +17984,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(U6-IN)")
-			(pinfunction "IN")
+			(pinfunction "IN_5")
 			(pintype "input")
 			(uuid "cbbe8fee-1e84-4271-adf4-990284cb3396")
 		)
@@ -17523,7 +17994,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U6-NC-Pad6)")
-			(pinfunction "NC")
+			(pinfunction "NC_6")
 			(pintype "no_connect")
 			(uuid "997cd0d0-5706-4d92-99cf-0104b499881d")
 		)
@@ -17533,7 +18004,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(U6-~{IN})")
-			(pinfunction "~{IN}")
+			(pinfunction "~{IN}_7")
 			(pintype "input")
 			(uuid "47d985bd-be94-4a32-99eb-f9bb331dc748")
 		)
@@ -17543,7 +18014,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
-			(pinfunction "GND")
+			(pinfunction "GND_8")
 			(pintype "passive")
 			(uuid "0e0a1e8d-1b8f-481a-97ab-3a2c2be0cd5d")
 		)
@@ -17552,7 +18023,7 @@
 			(size 2.41 3.81)
 			(layers "F.Cu" "F.Mask")
 			(net "GND")
-			(pinfunction "GND")
+			(pinfunction "GND_9")
 			(pintype "passive")
 			(uuid "9f10a132-ebc6-4b7f-842f-f48f78650254")
 		)
@@ -17619,7 +18090,7 @@
 				)
 			)
 		)
-		(property "Description" "Polarized capacitor, small symbol"
+		(property "Description" ""
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -17654,8 +18125,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "CP_*")
 		(path "/00000000-0000-0000-0000-000061d644e8")
+		(sheetname "/")
 		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18994,7 +19473,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" ""
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -19029,9 +19508,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/00000000-0000-0000-0000-0000620090fe/00000000-0000-0000-0000-000061fd1c7e")
-		(sheetname "Fast PD regulator")
+		(sheetname "/Fast PD regulator/")
 		(sheetfile "PD_regulator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19215,7 +19701,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" ""
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -19250,9 +19736,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/00000000-0000-0000-0000-0000620090fe/00000000-0000-0000-0000-000061fe9f4c")
-		(sheetname "Fast PD regulator")
+		(sheetname "/Fast PD regulator/")
 		(sheetfile "PD_regulator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19436,7 +19929,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -19471,9 +19964,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/00000000-0000-0000-0000-0000620090fe/00000000-0000-0000-0000-000061e504ec")
-		(sheetname "Fast PD regulator")
+		(sheetname "/Fast PD regulator/")
 		(sheetfile "PD_regulator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19657,7 +20157,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -19692,9 +20192,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/00000000-0000-0000-0000-0000620090fe/00000000-0000-0000-0000-000061e8a046")
-		(sheetname "Fast PD regulator")
+		(sheetname "/Fast PD regulator/")
 		(sheetfile "PD_regulator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19878,7 +20385,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" ""
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -19913,9 +20420,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/00000000-0000-0000-0000-0000620090fe/00000000-0000-0000-0000-000061e81602")
-		(sheetname "Fast PD regulator")
+		(sheetname "/Fast PD regulator/")
 		(sheetfile "PD_regulator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20099,7 +20613,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -20122,9 +20636,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/00000000-0000-0000-0000-0000620090fe/00000000-0000-0000-0000-000062036f58")
-		(sheetname "Fast PD regulator")
+		(sheetname "/Fast PD regulator/")
 		(sheetfile "PD_regulator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20308,7 +20829,7 @@
 				)
 			)
 		)
-		(property "Description" "Bidirectional transient-voltage-suppression diode"
+		(property "Description" ""
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -20343,8 +20864,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/00000000-0000-0000-0000-000061dc579f")
+		(sheetname "/")
 		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20534,7 +21063,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1086956522)
 			(net "+15V")
-			(pinfunction "A1")
+			(pinfunction "A1_1")
 			(pintype "passive")
 			(uuid "09946190-73d3-47e0-a81b-42810abbf86c")
 		)
@@ -20544,7 +21073,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1086956522)
 			(net "GND")
-			(pinfunction "A2")
+			(pinfunction "A2_2")
 			(pintype "passive")
 			(uuid "d663dff4-4295-4a47-99aa-cefad57999e2")
 		)
@@ -20600,7 +21129,7 @@
 				)
 			)
 		)
-		(property "Description" "Bidirectional transient-voltage-suppression diode"
+		(property "Description" ""
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -20635,8 +21164,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/00000000-0000-0000-0000-000061db65da")
+		(sheetname "/")
 		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20826,7 +21363,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1086956522)
 			(net "GND")
-			(pinfunction "A1")
+			(pinfunction "A1_1")
 			(pintype "passive")
 			(uuid "8b012127-8505-42d2-a822-9ddaa58030e6")
 		)
@@ -20836,7 +21373,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1086956522)
 			(net "Net-(D2-A2)")
-			(pinfunction "A2")
+			(pinfunction "A2_2")
 			(pintype "passive")
 			(uuid "791d957b-a346-458d-96c4-ad84cfad178e")
 		)
@@ -20892,7 +21429,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -20927,9 +21464,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/00000000-0000-0000-0000-0000620090fe/00000000-0000-0000-0000-000062036ef8")
-		(sheetname "Fast PD regulator")
+		(sheetname "/Fast PD regulator/")
 		(sheetfile "PD_regulator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -21113,7 +21657,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" ""
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -21148,9 +21692,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/00000000-0000-0000-0000-0000620090fe/00000000-0000-0000-0000-000062036efe")
-		(sheetname "Fast PD regulator")
+		(sheetname "/Fast PD regulator/")
 		(sheetfile "PD_regulator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -21334,7 +21885,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" ""
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -21369,9 +21920,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/00000000-0000-0000-0000-0000620090fe/00000000-0000-0000-0000-000062036f39")
-		(sheetname "Fast PD regulator")
+		(sheetname "/Fast PD regulator/")
 		(sheetfile "PD_regulator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -21555,7 +22113,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -21590,9 +22148,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/00000000-0000-0000-0000-0000620090fe/00000000-0000-0000-0000-000061fa9c4c")
-		(sheetname "Fast PD regulator")
+		(sheetname "/Fast PD regulator/")
 		(sheetfile "PD_regulator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -21776,7 +22341,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -21811,9 +22376,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/00000000-0000-0000-0000-0000620090fe/00000000-0000-0000-0000-000062036f3f")
-		(sheetname "Fast PD regulator")
+		(sheetname "/Fast PD regulator/")
 		(sheetfile "PD_regulator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -21997,7 +22569,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" ""
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -22032,9 +22604,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/00000000-0000-0000-0000-0000620090fe/00000000-0000-0000-0000-000061e56f38")
-		(sheetname "Fast PD regulator")
+		(sheetname "/Fast PD regulator/")
 		(sheetfile "PD_regulator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -22218,7 +22797,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" ""
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -22253,9 +22832,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/00000000-0000-0000-0000-0000620090fe/00000000-0000-0000-0000-000061e56b9a")
-		(sheetname "Fast PD regulator")
+		(sheetname "/Fast PD regulator/")
 		(sheetfile "PD_regulator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -22439,7 +23025,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" ""
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -22474,9 +23060,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/00000000-0000-0000-0000-0000620090fe/00000000-0000-0000-0000-000061e5750e")
-		(sheetname "Fast PD regulator")
+		(sheetname "/Fast PD regulator/")
 		(sheetfile "PD_regulator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -22660,7 +23253,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -22695,9 +23288,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/00000000-0000-0000-0000-0000620090fe/00000000-0000-0000-0000-000062036f68")
-		(sheetname "Fast PD regulator")
+		(sheetname "/Fast PD regulator/")
 		(sheetfile "PD_regulator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -22881,7 +23481,7 @@
 				)
 			)
 		)
-		(property "Description" "1.5 Ω On Resistance, ±15 V/+12 V/±5 V, iCMOS, Quad SPST Switches"
+		(property "Description" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -22916,9 +23516,18 @@
 				)
 			)
 		)
+		(property ki_fp_filters "Package_SO:TSSOP-16_4.4x5mm_P0.65mm")
 		(path "/00000000-0000-0000-0000-0000620090fe/00000000-0000-0000-0000-000061fb0f2a")
-		(sheetname "Fast PD regulator")
+		(sheetname "/Fast PD regulator/")
 		(sheetfile "PD_regulator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "16" "9" "8" "13" "12" "5" "4" "3" "2" "14" "15" "11" "10"
+					"6" "7"
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -23068,7 +23677,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(J5-Pin_2)")
-			(pinfunction "In1")
+			(pinfunction "In1_1")
 			(pintype "input")
 			(uuid "a2b99fae-9b89-4ff3-80d6-44b31b2b71d9")
 		)
@@ -23078,7 +23687,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "D1D2")
-			(pinfunction "D1")
+			(pinfunction "D1_2")
 			(pintype "passive")
 			(uuid "9dc6f1ee-ffef-4d0b-a612-083e563466a1")
 		)
@@ -23088,7 +23697,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "S1")
-			(pinfunction "S1")
+			(pinfunction "S1_3")
 			(pintype "passive")
 			(uuid "95c12868-21fa-460a-8d5f-8dd978caf8a9")
 		)
@@ -23098,7 +23707,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "-5V")
-			(pinfunction "Vss")
+			(pinfunction "Vss_4")
 			(pintype "power_in")
 			(uuid "0070892c-ccfe-40e0-b3f4-6662b2c88096")
 		)
@@ -23108,7 +23717,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
-			(pinfunction "GND")
+			(pinfunction "GND_5")
 			(pintype "power_in")
 			(uuid "b47f0861-13c1-4e48-a74b-e85fa45b1649")
 		)
@@ -23118,7 +23727,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "S4")
-			(pinfunction "S4")
+			(pinfunction "S4_6")
 			(pintype "passive")
 			(uuid "6c60cd3a-1db8-4952-945c-101f57d82c44")
 		)
@@ -23128,7 +23737,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "D4")
-			(pinfunction "D4")
+			(pinfunction "D4_7")
 			(pintype "passive")
 			(uuid "bc73a9b2-f27b-485e-b6df-4678eb1876c4")
 		)
@@ -23138,7 +23747,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(J5-Pin_1)")
-			(pinfunction "In4")
+			(pinfunction "In4_8")
 			(pintype "input")
 			(uuid "d60b29b6-ba38-464f-8419-844b081b46ce")
 		)
@@ -23148,7 +23757,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(J5-Pin_1)")
-			(pinfunction "In3")
+			(pinfunction "In3_9")
 			(pintype "input")
 			(uuid "ebee3635-0b9f-48b7-84f9-06d16b99d28b")
 		)
@@ -23158,7 +23767,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "D4")
-			(pinfunction "D3")
+			(pinfunction "D3_10")
 			(pintype "passive")
 			(uuid "4c202f02-2df1-45d3-9502-e9de966d22d4")
 		)
@@ -23168,7 +23777,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
-			(pinfunction "S3")
+			(pinfunction "S3_11")
 			(pintype "passive")
 			(uuid "7e914800-62cc-450a-8ea0-0d65839b5329")
 		)
@@ -23178,7 +23787,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U8-NC-Pad12)")
-			(pinfunction "NC")
+			(pinfunction "NC_12")
 			(pintype "no_connect")
 			(uuid "9d1abff3-1d01-43d5-a140-b076d88b41ad")
 		)
@@ -23188,7 +23797,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+5V")
-			(pinfunction "Vdd")
+			(pinfunction "Vdd_13")
 			(pintype "power_in")
 			(uuid "d488d021-3e72-4556-88a7-d3b069753630")
 		)
@@ -23198,7 +23807,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "S2")
-			(pinfunction "S2")
+			(pinfunction "S2_14")
 			(pintype "passive")
 			(uuid "7bfd3863-ebeb-46fd-a56d-8cfaf882e3ed")
 		)
@@ -23208,7 +23817,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "D1D2")
-			(pinfunction "D2")
+			(pinfunction "D2_15")
 			(pintype "passive")
 			(uuid "056a37ec-7dbc-4035-b90f-21208b9031ef")
 		)
@@ -23218,7 +23827,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(J5-Pin_2)")
-			(pinfunction "In2")
+			(pinfunction "In2_16")
 			(pintype "input")
 			(uuid "60873922-080b-40e1-8889-9c754c58dca5")
 		)
@@ -23263,7 +23872,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.analog.com/media/en/technical-documentation/data-sheets/LTC6228-6229.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -23274,7 +23883,7 @@
 				)
 			)
 		)
-		(property "Description" "Low Distortion Rail-to-Rail Output Op Amp with Shutdown, SO-8"
+		(property "Description" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -23309,9 +23918,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "SO*3.9x4.9mm*P1.27mm*")
 		(path "/00000000-0000-0000-0000-0000620090fe/00000000-0000-0000-0000-000061eb46ba")
-		(sheetname "Fast PD regulator")
+		(sheetname "/Fast PD regulator/")
 		(sheetfile "PD_regulator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "3" "2" "7" "4" "5" "8" "1" "6")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -23461,7 +24077,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(U9-FB)")
-			(pinfunction "FB")
+			(pinfunction "FB_1")
 			(pintype "output")
 			(uuid "0505d048-b254-4c8f-9d4c-eb41001fed51")
 		)
@@ -23471,7 +24087,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(U9--)")
-			(pinfunction "-")
+			(pinfunction "-_2")
 			(pintype "input")
 			(uuid "eebad841-cd66-42c7-bc5b-1a87efc76d81")
 		)
@@ -23481,7 +24097,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
-			(pinfunction "+")
+			(pinfunction "+_3")
 			(pintype "input")
 			(uuid "1d98ef9f-d571-4b4c-849e-eb4b5b07032f")
 		)
@@ -23491,7 +24107,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "-5V")
-			(pinfunction "V-")
+			(pinfunction "V-_4")
 			(pintype "power_in")
 			(uuid "6764a7d1-0811-4dcf-8a3e-0246bd17cdac")
 		)
@@ -23501,7 +24117,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "-5V")
-			(pinfunction "V-")
+			(pinfunction "V-_5")
 			(pintype "passive")
 			(uuid "88732ba8-0561-46b5-af51-6b8181d3124f")
 		)
@@ -23520,7 +24136,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+5V")
-			(pinfunction "V+")
+			(pinfunction "V+_7")
 			(pintype "power_in")
 			(uuid "c25a632f-aa3c-4115-81f6-d119ee54834a")
 		)
@@ -23530,7 +24146,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U9-~{SHDN}-Pad8)")
-			(pinfunction "~{SHDN}")
+			(pinfunction "~{SHDN}_8")
 			(pintype "input+no_connect")
 			(uuid "89a19f2d-b286-431e-9009-b0daa4df6be8")
 		)
@@ -23576,7 +24192,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.mouser.de/datasheet/2/238/conrevsma006.062-g-1544686.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -23587,7 +24203,7 @@
 				)
 			)
 		)
-		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
+		(property "Description" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -23622,8 +24238,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "*BNC* *SMA* *SMB* *SMC* *Cinch* *LEMO*")
 		(path "/00000000-0000-0000-0000-00005c6b146b")
+		(sheetname "/")
 		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -23892,7 +24516,7 @@
 			(size 1.5 5.08)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(J1-In)")
-			(pinfunction "In")
+			(pinfunction "In_1")
 			(pintype "passive")
 			(uuid "c2792c88-e45d-4dbc-ab94-85e81e92709d")
 		)
@@ -23901,7 +24525,7 @@
 			(size 1.5 5.08)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
-			(pinfunction "Ext")
+			(pinfunction "Ext_2")
 			(pintype "passive")
 			(uuid "045a3d3b-6f72-416d-a3ff-60b3d281c8f5")
 		)
@@ -23910,7 +24534,7 @@
 			(size 1.5 5.08)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "GND")
-			(pinfunction "Ext")
+			(pinfunction "Ext_2")
 			(pintype "passive")
 			(uuid "dbc07d88-b830-47a0-ab96-9fde89f1c89d")
 		)
@@ -23919,7 +24543,7 @@
 			(size 1.5 5.08)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
-			(pinfunction "Ext")
+			(pinfunction "Ext_2")
 			(pintype "passive")
 			(uuid "f8493520-f2f9-471e-8420-b18072cf0816")
 		)
@@ -23928,7 +24552,7 @@
 			(size 1.5 5.08)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "GND")
-			(pinfunction "Ext")
+			(pinfunction "Ext_2")
 			(pintype "passive")
 			(uuid "11f20833-3177-4c8c-8e0a-85ca4364eb87")
 		)
@@ -23974,7 +24598,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.mouser.de/datasheet/2/238/conrevsma006.062-g-1544686.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -23985,7 +24609,7 @@
 				)
 			)
 		)
-		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
+		(property "Description" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -24020,8 +24644,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "*BNC* *SMA* *SMB* *SMC* *Cinch* *LEMO*")
 		(path "/00000000-0000-0000-0000-00005c6b26f6")
+		(sheetname "/")
 		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -24290,7 +24922,7 @@
 			(size 1.5 5.08)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(J2-In)")
-			(pinfunction "In")
+			(pinfunction "In_1")
 			(pintype "passive")
 			(uuid "d1354a01-7bf4-4375-9d22-c6864a54f6a0")
 		)
@@ -24299,7 +24931,7 @@
 			(size 1.5 5.08)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
-			(pinfunction "Ext")
+			(pinfunction "Ext_2")
 			(pintype "passive")
 			(uuid "f390d220-c23e-4adc-8f7a-2adffc18151d")
 		)
@@ -24308,7 +24940,7 @@
 			(size 1.5 5.08)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "GND")
-			(pinfunction "Ext")
+			(pinfunction "Ext_2")
 			(pintype "passive")
 			(uuid "9edd1ad8-348d-46a8-bf9e-56f9585c60cb")
 		)
@@ -24317,7 +24949,7 @@
 			(size 1.5 5.08)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
-			(pinfunction "Ext")
+			(pinfunction "Ext_2")
 			(pintype "passive")
 			(uuid "5cad577c-a51c-4416-b61a-a8a84f9527d2")
 		)
@@ -24326,7 +24958,7 @@
 			(size 1.5 5.08)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "GND")
-			(pinfunction "Ext")
+			(pinfunction "Ext_2")
 			(pintype "passive")
 			(uuid "26f2faa7-66fe-44a8-8c82-8d56c44c2ef0")
 		)
@@ -24373,7 +25005,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://linxtechnologies.com/wp/wp-content/uploads/conbnc002-ds.pdf"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -24384,7 +25016,7 @@
 				)
 			)
 		)
-		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
+		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -24419,8 +25051,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "*BNC* *SMA* *SMB* *SMC* *Cinch* *LEMO*")
 		(path "/00000000-0000-0000-0000-00005c6baee2")
+		(sheetname "/")
 		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -24722,7 +25362,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(J3-In)")
-			(pinfunction "In")
+			(pinfunction "In_1")
 			(pintype "passive")
 			(uuid "a019731a-db70-4986-951b-d4d0fa267743")
 		)
@@ -24733,7 +25373,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
-			(pinfunction "Ext")
+			(pinfunction "Ext_2")
 			(pintype "passive")
 			(uuid "c8120ddf-b65b-4785-bc4f-a4fd07592549")
 		)
@@ -24744,7 +25384,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
-			(pinfunction "Ext")
+			(pinfunction "Ext_2")
 			(pintype "passive")
 			(uuid "d7e53cdc-0cc0-4307-80cf-f5fde150997f")
 		)
@@ -24755,7 +25395,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
-			(pinfunction "Ext")
+			(pinfunction "Ext_2")
 			(pintype "passive")
 			(uuid "c660dab2-e964-4152-80d6-d2215b191d58")
 		)
@@ -24813,7 +25453,7 @@
 				)
 			)
 		)
-		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
+		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -24848,9 +25488,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "*BNC* *SMA* *SMB* *SMC* *Cinch* *LEMO*")
 		(path "/00000000-0000-0000-0000-0000620090fe/00000000-0000-0000-0000-000062036f7c")
-		(sheetname "Fast PD regulator")
+		(sheetname "/Fast PD regulator/")
 		(sheetfile "PD_regulator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -25152,7 +25799,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(J6-In)")
-			(pinfunction "In")
+			(pinfunction "In_1")
 			(pintype "passive")
 			(uuid "86181297-876a-4558-9665-c210f5e1860d")
 		)
@@ -25163,7 +25810,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
-			(pinfunction "Ext")
+			(pinfunction "Ext_2")
 			(pintype "passive")
 			(uuid "13fbc8a8-e11c-44a7-a86d-7b524e783aba")
 		)
@@ -25174,7 +25821,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
-			(pinfunction "Ext")
+			(pinfunction "Ext_2")
 			(pintype "passive")
 			(uuid "05fe72ee-304e-4e84-a2fc-9d1cb190e117")
 		)
@@ -25185,7 +25832,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
-			(pinfunction "Ext")
+			(pinfunction "Ext_2")
 			(pintype "passive")
 			(uuid "a5859a3b-3f28-4158-9d43-1e5465be4d18")
 		)
@@ -25241,7 +25888,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -25276,9 +25923,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/00000000-0000-0000-0000-0000620090fe/00000000-0000-0000-0000-0000620a028c")
-		(sheetname "Fast PD regulator")
+		(sheetname "/Fast PD regulator/")
 		(sheetfile "PD_regulator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -25730,7 +26384,7 @@
 			(remove_unused_layers no)
 			(roundrect_rratio 0.208333)
 			(net "Net-(J5-Pin_1)")
-			(pinfunction "Pin_1")
+			(pinfunction "Pin_1_1")
 			(pintype "passive")
 			(uuid "143d420d-cc00-4ec9-9f1f-a83beb51ca22")
 		)
@@ -25741,7 +26395,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(J5-Pin_2)")
-			(pinfunction "Pin_2")
+			(pinfunction "Pin_2_2")
 			(pintype "passive")
 			(uuid "05ae329e-d02a-4430-bfdd-bf90a5ab4cf1")
 		)
@@ -25752,7 +26406,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "+5V")
-			(pinfunction "Pin_3")
+			(pinfunction "Pin_3_3")
 			(pintype "passive")
 			(uuid "5dfe0f60-d493-4fb7-9445-b6d3113ed7fd")
 		)
@@ -25763,7 +26417,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
-			(pinfunction "Pin_4")
+			(pinfunction "Pin_4_4")
 			(pintype "passive")
 			(uuid "4a7c5b31-4bdb-400d-80c9-1eabf37f2eb6")
 		)
@@ -25819,7 +26473,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -25854,9 +26508,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/00000000-0000-0000-0000-0000620090fe/00000000-0000-0000-0000-000061e8ecdd")
-		(sheetname "Fast PD regulator")
+		(sheetname "/Fast PD regulator/")
 		(sheetfile "PD_regulator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -26040,7 +26701,7 @@
 				)
 			)
 		)
-		(property "Description" "Schottky diode, cathode on pins 2 and 3"
+		(property "Description" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -26075,8 +26736,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/925d29ce-a24c-4d86-9913-d9399402f06f")
+		(sheetname "/")
 		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "2" "3" "1")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -26226,7 +26895,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
-			(pinfunction "A")
+			(pinfunction "A_1")
 			(pintype "passive")
 			(uuid "1b0f80ce-3556-4b76-9706-d607659b7b6f")
 		)
@@ -26236,7 +26905,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+5V")
-			(pinfunction "K")
+			(pinfunction "K_2")
 			(pintype "input")
 			(uuid "2365ae3b-870b-40e4-82f6-71e88bdd85e2")
 		)
@@ -26246,7 +26915,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+5V")
-			(pinfunction "K")
+			(pinfunction "K_3")
 			(pintype "passive")
 			(uuid "41c54ed7-fbbc-4268-a080-dfd4a891b2be")
 		)
@@ -26302,7 +26971,7 @@
 				)
 			)
 		)
-		(property "Description" "Solder Jumper, 2-pole, open"
+		(property "Description" ""
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -26325,9 +26994,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "SolderJumper*Open*")
 		(path "/b272e86b-ee65-4e62-b78e-f736d3089385")
+		(sheetname "/")
 		(sheetfile "phase-frequency_detector.kicad_sch")
-		(attr exclude_from_pos_files)
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.7 -1)
@@ -26458,7 +27134,7 @@
 			(size 1 0.5)
 			(layers "F.Cu" "F.Mask")
 			(net "Net-(JP1-B)")
-			(pinfunction "A")
+			(pinfunction "A_1")
 			(pintype "passive")
 			(zone_connect 2)
 			(options
@@ -26492,8 +27168,8 @@
 			(at 0.65 0 90)
 			(size 1 0.5)
 			(layers "F.Cu" "F.Mask")
-			(net "Div_out")
-			(pinfunction "B")
+			(net "Net-(JP2-B)")
+			(pinfunction "B_2")
 			(pintype "passive")
 			(zone_connect 2)
 			(options
@@ -26524,6 +27200,833 @@
 			(uuid "c640e4b1-bb17-4399-82af-8b1905c9f7e3")
 		)
 		(embedded_fonts no)
+	)
+	(footprint "Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.81mm"
+		(layer "F.Cu")
+		(uuid "43a3fd30-3b0b-44a2-85c7-787a4f71b703")
+		(at 210.235 30.06)
+		(descr "SOIC, 8 Pin (https://www.analog.com/media/en/technical-documentation/data-sheets/ada4898-1_4898-2.pdf#page=29)")
+		(tags "SOIC SO")
+		(property "Reference" "U10"
+			(at 0 -3.4 0)
+			(layer "F.SilkS")
+			(uuid "25a75143-2f07-4883-a6c2-b5c2d0d7714d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "HMC365S8G"
+			(at 0 3.4 0)
+			(layer "F.Fab")
+			(uuid "0159cd18-d5ed-4349-859c-6819dc7f58c8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.analog.com/media/en/technical-documentation/data-sheets/HMC365S8G.pdf"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f9e1a3fe-6e93-44ac-b6d4-3cd566b7bcc3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "768cf8d9-35ad-4e21-a67a-dc4e7407cf25")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "package/gullwing"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "678f9d78-f6b0-4a2a-9afc-d7e17b878e96")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFN" "Analog Devices"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d8dd3be7-05c4-424b-8470-7ea2f21b00ea")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PN" "HMC365S8GETR"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d6dadbca-8ed1-4f4f-8af5-b7ec8eb17b1b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Config" "DNF"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0884d0b1-bae3-4981-b802-0ad4693e42a3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/335d18e3-1218-420e-ab8a-0994241ea825")
+		(sheetname "/")
+		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "5" "7" "8" "9" "2" "6" "4" "3" "1")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -2.06 -2.56)
+			(end 2.06 -2.56)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "61abb30d-ec25-4309-922e-a811db7e1f53")
+		)
+		(fp_line
+			(start -2.06 -2.465)
+			(end -2.06 -2.56)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "8c461370-f4e0-4ad4-873b-16308e5fdb3d")
+		)
+		(fp_line
+			(start -2.06 2.56)
+			(end -2.06 2.465)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "4e080325-0b99-4024-b4ef-6535729aa924")
+		)
+		(fp_line
+			(start 2.06 -2.56)
+			(end 2.06 -2.465)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "fff50222-926f-4019-a5b5-ad1b387fc9b9")
+		)
+		(fp_line
+			(start 2.06 2.465)
+			(end 2.06 2.56)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "5dcab33c-4b99-432c-b2ad-62161f63079b")
+		)
+		(fp_line
+			(start 2.06 2.56)
+			(end -2.06 2.56)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "94d1c0d3-f619-426c-927b-df2eda570575")
+		)
+		(fp_poly
+			(pts
+				(xy -2.6 -2.47) (xy -2.84 -2.8) (xy -2.36 -2.8)
+			)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill yes)
+			(layer "F.SilkS")
+			(uuid "c2c5c9a9-5274-46de-81d7-452cf56e63a1")
+		)
+		(fp_line
+			(start -3.7 -2.46)
+			(end -2.2 -2.46)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "93f56664-c62c-4a7e-8294-0aa22420e66a")
+		)
+		(fp_line
+			(start -3.7 2.46)
+			(end -3.7 -2.46)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "6dd92034-5923-4f55-83bd-bbd916b4af6c")
+		)
+		(fp_line
+			(start -2.2 -2.7)
+			(end 2.2 -2.7)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "806e14c5-6797-41fa-b32e-8063232872f3")
+		)
+		(fp_line
+			(start -2.2 -2.46)
+			(end -2.2 -2.7)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "067bf843-8b04-4b5b-89fd-66949a1a6262")
+		)
+		(fp_line
+			(start -2.2 2.46)
+			(end -3.7 2.46)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "5f134b01-c446-4a3c-9003-97836eafcec5")
+		)
+		(fp_line
+			(start -2.2 2.7)
+			(end -2.2 2.46)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "4f2d5965-047b-4d95-a262-5e24f5b53f11")
+		)
+		(fp_line
+			(start 2.2 -2.7)
+			(end 2.2 -2.46)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "e8674310-9022-422f-8d09-45137ffd3322")
+		)
+		(fp_line
+			(start 2.2 -2.46)
+			(end 3.7 -2.46)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "f75882f8-bff7-4f72-8da4-40d0a67b8cfb")
+		)
+		(fp_line
+			(start 2.2 2.46)
+			(end 2.2 2.7)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "78bdb680-f719-4a6d-a070-96c138d781e7")
+		)
+		(fp_line
+			(start 2.2 2.7)
+			(end -2.2 2.7)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "1cc9b3df-8ec3-43c1-9104-ca40bec321a8")
+		)
+		(fp_line
+			(start 3.7 -2.46)
+			(end 3.7 2.46)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "8b6bd8bc-06ae-42f7-b504-3842a316b13f")
+		)
+		(fp_line
+			(start 3.7 2.46)
+			(end 2.2 2.46)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "a75be904-c79b-4508-be4b-6c7e34c54497")
+		)
+		(fp_poly
+			(pts
+				(xy -0.975 -2.45) (xy 1.95 -2.45) (xy 1.95 2.45) (xy -1.95 2.45) (xy -1.95 -1.475)
+			)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "41485576-2d10-413d-804d-8267475678ce")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(uuid "4e5251fc-0445-4890-b1db-33e363250d69")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" smd roundrect
+			(at -0.6 -0.95)
+			(size 0.97 1.54)
+			(layers "F.Paste")
+			(roundrect_rratio 0.25)
+			(uuid "e4faa81c-6c2a-4609-8325-3e73bc1393f1")
+		)
+		(pad "" smd roundrect
+			(at -0.6 0.95)
+			(size 0.97 1.54)
+			(layers "F.Paste")
+			(roundrect_rratio 0.25)
+			(uuid "556d5c79-802a-4c37-b63e-ac4fe7ca69a4")
+		)
+		(pad "" smd roundrect
+			(at 0.6 -0.95)
+			(size 0.97 1.54)
+			(layers "F.Paste")
+			(roundrect_rratio 0.25)
+			(uuid "7bfe3e65-822c-45ee-8e27-84e9cfd3c726")
+		)
+		(pad "" smd roundrect
+			(at 0.6 0.95)
+			(size 0.97 1.54)
+			(layers "F.Paste")
+			(roundrect_rratio 0.25)
+			(uuid "fc1b8399-a8c9-4819-8aea-4f3f8e9bd485")
+		)
+		(pad "1" smd roundrect
+			(at -2.475 -1.905)
+			(size 1.95 0.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "Net-(U10-~{OUT})")
+			(pinfunction "~{OUT}_1")
+			(pintype "output")
+			(uuid "f1c1ea56-2b4a-4a69-a5e7-f3ba5b02e68f")
+		)
+		(pad "2" smd roundrect
+			(at -2.475 -0.635)
+			(size 1.95 0.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "unconnected-(U10-NC-Pad2)")
+			(pinfunction "NC_2")
+			(pintype "no_connect")
+			(uuid "f8b618ea-6510-4e9f-b032-76ec3fdd3259")
+		)
+		(pad "3" smd roundrect
+			(at -2.475 0.635)
+			(size 1.95 0.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "Div_out")
+			(pinfunction "OUT_3")
+			(pintype "output")
+			(uuid "66ed0036-730f-4b67-908c-a7e68a4551d7")
+		)
+		(pad "4" smd roundrect
+			(at -2.475 1.905)
+			(size 1.95 0.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "+5V")
+			(pinfunction "VCC_4")
+			(pintype "power_in")
+			(uuid "ddb227ad-9e08-4c0a-a3aa-fd1dfcdbbaf1")
+		)
+		(pad "5" smd roundrect
+			(at 2.475 1.905)
+			(size 1.95 0.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "Net-(U10-IN)")
+			(pinfunction "IN_5")
+			(pintype "input")
+			(uuid "c053a92b-84d2-438e-a657-7fdb3e28c256")
+		)
+		(pad "6" smd roundrect
+			(at 2.475 0.635)
+			(size 1.95 0.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "unconnected-(U10-NC-Pad6)")
+			(pinfunction "NC_6")
+			(pintype "no_connect")
+			(uuid "8723b26e-c784-4ab1-a14d-6be7d064f649")
+		)
+		(pad "7" smd roundrect
+			(at 2.475 -0.635)
+			(size 1.95 0.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "Net-(U10-~{IN})")
+			(pinfunction "~{IN}_7")
+			(pintype "input")
+			(uuid "e0eb4aac-1311-4689-9c83-a63da0b92cc4")
+		)
+		(pad "8" smd roundrect
+			(at 2.475 -1.905)
+			(size 1.95 0.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "GND")
+			(pinfunction "GND_8")
+			(pintype "passive")
+			(uuid "b04caad3-23bc-4046-90b9-fcb943f678bc")
+		)
+		(pad "9" smd rect
+			(at 0 0)
+			(size 2.41 3.81)
+			(property pad_prop_heatsink)
+			(layers "F.Cu" "F.Mask")
+			(net "GND")
+			(pinfunction "GND_9")
+			(pintype "passive")
+			(zone_connect 2)
+			(uuid "5a5b9c0f-84e4-441e-bd35-c62c6fd5fc99")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.81mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "Capacitor_SMD:C_0603_1608Metric"
+		(layer "F.Cu")
+		(uuid "4a2a3ff2-6544-401a-a26d-c37374be98c9")
+		(at 204.005 30.465)
+		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
+		(tags "capacitor")
+		(property "Reference" "C41"
+			(at 0 -1.43 0)
+			(layer "F.SilkS")
+			(uuid "20b7d320-da7a-4421-8c83-3a20400cad6b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "100p"
+			(at 0 1.43 0)
+			(layer "F.Fab")
+			(uuid "aa2682dc-e1c3-478a-8657-c526d8299bba")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7dccef32-ea1c-45a5-af2e-06a92ce4cfdb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9158ea93-6ea8-4978-a536-370e08d8f376")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "68736d45-a457-4a25-9762-1c6593fea676")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFN" "TDK"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "338fb215-62dc-4cfb-b828-53a22ff13829")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PN" "CGJ3E2C0G2A101J080AA"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c9dd13c1-0276-4390-9ae7-e2fe791d8972")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "C_*")
+		(path "/9e607723-2794-4c48-9efb-19c700f6dc32")
+		(sheetname "/")
+		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.14058 -0.51)
+			(end 0.14058 -0.51)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "0f4cb4c8-40f9-467d-81d9-870f6dc8884e")
+		)
+		(fp_line
+			(start -0.14058 0.51)
+			(end 0.14058 0.51)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "ebcd185d-9f71-498a-98b4-aa0fb020fc66")
+		)
+		(fp_rect
+			(start -1.48 -0.73)
+			(end 1.48 0.73)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "ba70bd51-c8b9-45c4-8eee-7a096233575d")
+		)
+		(fp_rect
+			(start -0.8 -0.4)
+			(end 0.8 0.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "6b452482-1175-4057-b829-0f308e5d427a")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "301294fa-9467-43c9-a76a-b3dbe7b8fb9a")
+			(effects
+				(font
+					(size 0.4 0.4)
+					(thickness 0.06)
+				)
+			)
+		)
+		(pad "1" smd roundrect
+			(at -0.775 0)
+			(size 0.9 0.95)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "Net-(U10-IN)")
+			(pintype "passive")
+			(uuid "999010c2-96c8-4b19-904c-20fa6e6f4b3e")
+		)
+		(pad "2" smd roundrect
+			(at 0.775 0)
+			(size 0.9 0.95)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "Net-(JP2-B)")
+			(pintype "passive")
+			(uuid "f2645026-214d-42e9-84c8-8a21c9eeae1c")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "Capacitor_SMD:C_0603_1608Metric"
+		(layer "F.Cu")
+		(uuid "6198141c-37b1-4a61-9f1c-684d8cf1ffb7")
+		(at 204.005 27.955)
+		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
+		(tags "capacitor")
+		(property "Reference" "C40"
+			(at 0 -1.43 0)
+			(layer "F.SilkS")
+			(uuid "83daab22-7731-460b-a1a3-120a5990ddb8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "100p"
+			(at 0 1.43 0)
+			(layer "F.Fab")
+			(uuid "db145357-f672-4865-af9e-ffe8afd3768f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0954cf5c-f256-4593-bad3-6fc26419538b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "78d1ad0e-b959-4fe1-8604-a3c448eb11a0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "b0858ca7-c8b1-49de-b19e-f9d5695de466")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFN" "TDK"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7e5250e8-d801-4602-814e-ad750d07e7d9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PN" "CGJ3E2C0G2A101J080AA"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "81bb573a-e284-47eb-9607-e74882b66146")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "C_*")
+		(path "/f886127f-4f5d-4b90-90db-4624205dc829")
+		(sheetname "/")
+		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.14058 -0.51)
+			(end 0.14058 -0.51)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "57f1896d-7987-4842-8ea7-574c7d9a97b6")
+		)
+		(fp_line
+			(start -0.14058 0.51)
+			(end 0.14058 0.51)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "56fa7deb-472f-4e27-8d7f-2871388b83ad")
+		)
+		(fp_rect
+			(start -1.48 -0.73)
+			(end 1.48 0.73)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "abfcc922-a5ca-4278-9c37-50823f1b412b")
+		)
+		(fp_rect
+			(start -0.8 -0.4)
+			(end 0.8 0.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "f0066600-d9d2-45d8-a3a2-4530695f6082")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "6dc9d202-0773-4dc7-ad38-e7b7a875bc0e")
+			(effects
+				(font
+					(size 0.4 0.4)
+					(thickness 0.06)
+				)
+			)
+		)
+		(pad "1" smd roundrect
+			(at -0.775 0)
+			(size 0.9 0.95)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "GND")
+			(pintype "passive")
+			(uuid "c9760a6e-af8b-4b4f-872a-305fba85dc18")
+		)
+		(pad "2" smd roundrect
+			(at 0.775 0)
+			(size 0.9 0.95)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "Net-(U10-~{IN})")
+			(pintype "passive")
+			(uuid "7d30904c-b1f3-44f3-889a-767c781a90ca")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
 		(layer "F.Cu")
@@ -26564,7 +28067,7 @@
 				)
 			)
 		)
-		(property "Description" "Solder Jumper, 2-pole, open"
+		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -26587,9 +28090,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "SolderJumper*Open*")
 		(path "/c67c3e8b-caa9-468b-bd91-6831124712be")
+		(sheetname "/")
 		(sheetfile "phase-frequency_detector.kicad_sch")
-		(attr exclude_from_pos_files)
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.7 1)
@@ -26720,7 +28230,7 @@
 			(size 1 0.5)
 			(layers "F.Cu" "F.Mask")
 			(net "Net-(J2-In)")
-			(pinfunction "A")
+			(pinfunction "A_1")
 			(pintype "passive")
 			(zone_connect 2)
 			(options
@@ -26755,7 +28265,7 @@
 			(size 1 0.5)
 			(layers "F.Cu" "F.Mask")
 			(net "Net-(JP1-B)")
-			(pinfunction "B")
+			(pinfunction "B_2")
 			(pintype "passive")
 			(zone_connect 2)
 			(options
@@ -26786,6 +28296,1136 @@
 			(uuid "31e6564d-4aff-48b2-9b3c-7cfd15cfb7dc")
 		)
 		(embedded_fonts no)
+	)
+	(footprint "Capacitor_SMD:C_0603_1608Metric"
+		(layer "F.Cu")
+		(uuid "92e2da88-b2e8-41a7-b275-50d47da138c0")
+		(at 204.005 32.975)
+		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
+		(tags "capacitor")
+		(property "Reference" "C42"
+			(at 0 -1.43 0)
+			(layer "F.SilkS")
+			(uuid "51c7d879-b210-4e9e-86d1-263346bbeef2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "1n"
+			(at 0 1.43 0)
+			(layer "F.Fab")
+			(uuid "2a2278f5-4a51-48aa-b460-e0368f12b98e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7cc9a768-8960-42ed-baba-27f9e33111da")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ffe04efa-65ee-4cdd-9444-61da4f132166")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "325e1fc6-dc45-43e1-9d41-38a9bdcf548a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFN" "KEMET"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "607c1b4c-4023-4d56-aa47-41b35f1a3d75")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PN" "C0603X102K4RACAUTO"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "26ddb7b1-7c2e-48a2-8da3-c0708a33a352")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "C_*")
+		(path "/95245425-781e-4e86-83f0-897146ffe71a")
+		(sheetname "/")
+		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.14058 -0.51)
+			(end 0.14058 -0.51)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "a120c697-65fe-4f7d-af9b-69b15618ec4c")
+		)
+		(fp_line
+			(start -0.14058 0.51)
+			(end 0.14058 0.51)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "799f5c07-052d-4568-b5da-21f6701b9269")
+		)
+		(fp_rect
+			(start -1.48 -0.73)
+			(end 1.48 0.73)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "12d78e6a-3e81-4246-a30f-63cf5b8f94a6")
+		)
+		(fp_rect
+			(start -0.8 -0.4)
+			(end 0.8 0.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "7f442e12-560b-4e3c-98a2-3b2f5cc7447c")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "2fa49e3a-44a3-49b3-9bb2-76dd2cf11944")
+			(effects
+				(font
+					(size 0.4 0.4)
+					(thickness 0.06)
+				)
+			)
+		)
+		(pad "1" smd roundrect
+			(at -0.775 0)
+			(size 0.9 0.95)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "Net-(C42-Pad1)")
+			(pintype "passive")
+			(uuid "bfbf9c66-169f-4be0-8485-6980f58d80cc")
+		)
+		(pad "2" smd roundrect
+			(at 0.775 0)
+			(size 0.9 0.95)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "Net-(U10-~{OUT})")
+			(pintype "passive")
+			(uuid "8a45a30c-384e-4173-ad6a-267b2d34076c")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
+		(layer "F.Cu")
+		(uuid "93bd10a9-6f5c-4164-90b1-042955893550")
+		(at 208.185 35.055)
+		(descr "SMD Solder Jumper, 1x1.5mm, rounded Pads, 0.3mm gap, open")
+		(tags "solder jumper open")
+		(property "Reference" "JP3"
+			(at 0 -1.8 0)
+			(layer "F.SilkS")
+			(uuid "ff9c87ab-ffe3-4bf2-95e0-5a41b54dc7e8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "no_divider"
+			(at 0 1.9 0)
+			(layer "F.Fab")
+			(uuid "3b97d91a-1fb8-4fe1-a0d0-b3a1ed3256a0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "64dfe2f3-e94f-4cd2-8323-773795afb518")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bf0c56b3-c779-45db-bf23-6442b89c548b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Config" "DNF"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cd622d87-4c4e-4094-8a8d-2b7d86096bbe")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "SolderJumper*Open*")
+		(path "/85108ff2-c10e-455a-9954-f0f87046d35a")
+		(sheetname "/")
+		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(zone_connect 1)
+		(attr allow_soldermask_bridges)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_rect
+			(start -0.15 -0.75)
+			(end 0.15 0.75)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Mask")
+			(uuid "534867bc-0b7c-4adb-93d3-dcabd51cea47")
+		)
+		(fp_line
+			(start -1.4 0.3)
+			(end -1.4 -0.3)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "c866d914-1d94-43ec-8411-61e64c4d5ba0")
+		)
+		(fp_line
+			(start -0.7 -1)
+			(end 0.7 -1)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "1cef058e-fbb7-441c-9d83-409c56bc1863")
+		)
+		(fp_line
+			(start 0.7 1)
+			(end -0.7 1)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "8f4ae5f5-0604-444b-bfd9-63f56efd6b98")
+		)
+		(fp_line
+			(start 1.4 -0.3)
+			(end 1.4 0.3)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "2bf763f9-2f14-4ef9-b811-2843b2937171")
+		)
+		(fp_arc
+			(start -1.4 -0.3)
+			(mid -1.194975 -0.794975)
+			(end -0.7 -1)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "a9ae6e52-db4a-476b-ba89-0026bf7f1cc1")
+		)
+		(fp_arc
+			(start -0.7 1)
+			(mid -1.194975 0.794975)
+			(end -1.4 0.3)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "d8c48664-a088-4531-9f60-05a34da89895")
+		)
+		(fp_arc
+			(start 0.7 -1)
+			(mid 1.194975 -0.794975)
+			(end 1.4 -0.3)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "b81cf4b6-3c82-49cb-bdc9-5fb943dfc311")
+		)
+		(fp_arc
+			(start 1.4 0.3)
+			(mid 1.194975 0.794975)
+			(end 0.7 1)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "fba441c7-371f-4252-a15c-4e598df7784d")
+		)
+		(fp_line
+			(start -1.65 -1.25)
+			(end -1.65 1.25)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "76397276-6912-4371-9c66-49ee71c14ebd")
+		)
+		(fp_line
+			(start -1.65 -1.25)
+			(end 1.65 -1.25)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "322d9088-9ad6-4c53-a643-66ff9c3e89b0")
+		)
+		(fp_line
+			(start 1.65 1.25)
+			(end -1.65 1.25)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "005135a9-11f6-4d97-9023-6be30ead40e8")
+		)
+		(fp_line
+			(start 1.65 1.25)
+			(end 1.65 -1.25)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "e28febae-32c0-44fc-907e-b2fa4bf807ff")
+		)
+		(pad "1" smd custom
+			(at -0.65 0)
+			(size 1 0.5)
+			(layers "F.Cu" "F.Mask")
+			(net "Net-(JP2-B)")
+			(pinfunction "A_1")
+			(pintype "passive")
+			(zone_connect 2)
+			(thermal_bridge_angle 45)
+			(options
+				(clearance outline)
+				(anchor rect)
+			)
+			(primitives
+				(gr_circle
+					(center 0 0.25)
+					(end 0.5 0.25)
+					(width 0)
+					(fill yes)
+				)
+				(gr_circle
+					(center 0 -0.25)
+					(end 0.5 -0.25)
+					(width 0)
+					(fill yes)
+				)
+				(gr_poly
+					(pts
+						(xy 0.5 0.75) (xy 0 0.75) (xy 0 -0.75) (xy 0.5 -0.75)
+					)
+					(width 0)
+					(fill yes)
+				)
+			)
+			(uuid "13c7e18e-5d39-4e32-83da-c217af060f17")
+		)
+		(pad "2" smd custom
+			(at 0.65 0)
+			(size 1 0.5)
+			(layers "F.Cu" "F.Mask")
+			(net "Net-(JP3-B)")
+			(pinfunction "B_2")
+			(pintype "passive")
+			(zone_connect 2)
+			(thermal_bridge_angle 45)
+			(options
+				(clearance outline)
+				(anchor rect)
+			)
+			(primitives
+				(gr_circle
+					(center 0 0.25)
+					(end 0.5 0.25)
+					(width 0)
+					(fill yes)
+				)
+				(gr_circle
+					(center 0 -0.25)
+					(end 0.5 -0.25)
+					(width 0)
+					(fill yes)
+				)
+				(gr_poly
+					(pts
+						(xy 0 0.75) (xy -0.5 0.75) (xy -0.5 -0.75) (xy 0 -0.75)
+					)
+					(width 0)
+					(fill yes)
+				)
+			)
+			(uuid "c0710de5-3ecb-464b-b1de-24875beffa15")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "Capacitor_SMD:C_0603_1608Metric"
+		(layer "F.Cu")
+		(uuid "b7727be2-77b5-448a-bfd5-7c68b36a2550")
+		(at 204.005 35.485)
+		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
+		(tags "capacitor")
+		(property "Reference" "C43"
+			(at 0 -1.43 0)
+			(layer "F.SilkS")
+			(uuid "28786436-2323-4723-a779-953b3ab974c9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "100n"
+			(at 0 1.43 0)
+			(layer "F.Fab")
+			(uuid "5f02e902-bd72-496f-8e03-39b8c49d4dbd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a816ed11-2782-4b92-804a-87ab853d731e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6d79278b-dc5b-4c80-9ba8-eccf5202c003")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "2d3348ec-471b-4b5e-a4ad-c45343d3923b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFN" "KEMET"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fd0a45a4-9184-4c79-a731-a26c452a70bf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PN" "C0603C104K5RAC3121"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ec9e460b-91c6-400b-8fbd-bf302e996774")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "C_*")
+		(path "/e734cc56-5f03-4de4-848e-1813794fc3f9")
+		(sheetname "/")
+		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.14058 -0.51)
+			(end 0.14058 -0.51)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "3e338ac8-4fd5-42a6-813d-ba19b5a04a5f")
+		)
+		(fp_line
+			(start -0.14058 0.51)
+			(end 0.14058 0.51)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "dcbec38c-daa7-4942-9b83-e03befc94ff5")
+		)
+		(fp_rect
+			(start -1.48 -0.73)
+			(end 1.48 0.73)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "c22eb495-f7f4-4c0b-8a09-93dc40f3d005")
+		)
+		(fp_rect
+			(start -0.8 -0.4)
+			(end 0.8 0.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "48904fea-2258-4d3e-90c7-bd017e447894")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "7d1f75c0-d1c7-4ef0-b7af-67c32f4e7bfa")
+			(effects
+				(font
+					(size 0.4 0.4)
+					(thickness 0.06)
+				)
+			)
+		)
+		(pad "1" smd roundrect
+			(at -0.775 0)
+			(size 0.9 0.95)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "GND")
+			(pintype "passive")
+			(uuid "f04840bc-7862-49cc-b5b8-addc2b346809")
+		)
+		(pad "2" smd roundrect
+			(at 0.775 0)
+			(size 0.9 0.95)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "+5V")
+			(pintype "passive")
+			(uuid "59d611fb-e97e-49f5-822e-96eb47a9f7b6")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
+		(layer "F.Cu")
+		(uuid "eef4a39e-dcf8-4f40-b4ad-4a69f3cb3be1")
+		(at 208.185 38.605)
+		(descr "SMD Solder Jumper, 1x1.5mm, rounded Pads, 0.3mm gap, open")
+		(tags "solder jumper open")
+		(property "Reference" "JP4"
+			(at 0 -1.8 0)
+			(layer "F.SilkS")
+			(uuid "96b3ef6c-ae90-4821-bab1-da4cc6314e2f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "no_divider"
+			(at 0 1.9 0)
+			(layer "F.Fab")
+			(uuid "d8990a2f-ea30-448b-b850-0e60c1be5f6a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "aa87623c-6062-4803-90b8-47bffbfdb6d5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "af5f2f03-cdf4-4c95-9da6-091dae365ce7")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Config" "DNF"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "68dcdff0-b765-4d23-9592-fb9a67017414")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "SolderJumper*Open*")
+		(path "/6bae3863-5ad9-4b59-ae1f-14c7cc5456b6")
+		(sheetname "/")
+		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(zone_connect 1)
+		(attr allow_soldermask_bridges)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_rect
+			(start -0.15 -0.75)
+			(end 0.15 0.75)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Mask")
+			(uuid "e2d16f22-c608-4979-97ec-5632939af354")
+		)
+		(fp_line
+			(start -1.4 0.3)
+			(end -1.4 -0.3)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "e3d651a6-0fab-4895-acb1-cafc44e1204d")
+		)
+		(fp_line
+			(start -0.7 -1)
+			(end 0.7 -1)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "5e9484f5-63e8-4df8-ad3d-19011aada6fc")
+		)
+		(fp_line
+			(start 0.7 1)
+			(end -0.7 1)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "f5468b02-5d7e-4615-8df2-d47d5edf2568")
+		)
+		(fp_line
+			(start 1.4 -0.3)
+			(end 1.4 0.3)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "5cda50bf-1a11-4fbc-85e9-753b3a6c5276")
+		)
+		(fp_arc
+			(start -1.4 -0.3)
+			(mid -1.194975 -0.794975)
+			(end -0.7 -1)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "052cc436-fae7-4616-85b3-970e49b0bd86")
+		)
+		(fp_arc
+			(start -0.7 1)
+			(mid -1.194975 0.794975)
+			(end -1.4 0.3)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "88e74980-3d9e-4df6-9de9-041b1112cb65")
+		)
+		(fp_arc
+			(start 0.7 -1)
+			(mid 1.194975 -0.794975)
+			(end 1.4 -0.3)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "f8e32384-40d2-4a65-aa80-71b30beba166")
+		)
+		(fp_arc
+			(start 1.4 0.3)
+			(mid 1.194975 0.794975)
+			(end 0.7 1)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "f3fdae72-578d-41ad-b1c6-999f4f4328b3")
+		)
+		(fp_line
+			(start -1.65 -1.25)
+			(end -1.65 1.25)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "37253d37-ca10-4fa9-85e6-e647ca6dc716")
+		)
+		(fp_line
+			(start -1.65 -1.25)
+			(end 1.65 -1.25)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "ff692d7e-77b6-4abf-ba0a-3ac2fd40452b")
+		)
+		(fp_line
+			(start 1.65 1.25)
+			(end -1.65 1.25)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "7f29588a-5672-41cc-ade9-8369ad9b53c6")
+		)
+		(fp_line
+			(start 1.65 1.25)
+			(end 1.65 -1.25)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "0f0dd0ba-9274-4554-990e-aad79db281b6")
+		)
+		(pad "1" smd custom
+			(at -0.65 0)
+			(size 1 0.5)
+			(layers "F.Cu" "F.Mask")
+			(net "Net-(JP3-B)")
+			(pinfunction "A_1")
+			(pintype "passive")
+			(zone_connect 2)
+			(thermal_bridge_angle 45)
+			(options
+				(clearance outline)
+				(anchor rect)
+			)
+			(primitives
+				(gr_circle
+					(center 0 0.25)
+					(end 0.5 0.25)
+					(width 0)
+					(fill yes)
+				)
+				(gr_circle
+					(center 0 -0.25)
+					(end 0.5 -0.25)
+					(width 0)
+					(fill yes)
+				)
+				(gr_poly
+					(pts
+						(xy 0.5 0.75) (xy 0 0.75) (xy 0 -0.75) (xy 0.5 -0.75)
+					)
+					(width 0)
+					(fill yes)
+				)
+			)
+			(uuid "b0d1cc29-97c1-43af-83c8-01ab458b4947")
+		)
+		(pad "2" smd custom
+			(at 0.65 0)
+			(size 1 0.5)
+			(layers "F.Cu" "F.Mask")
+			(net "Div_out")
+			(pinfunction "B_2")
+			(pintype "passive")
+			(zone_connect 2)
+			(thermal_bridge_angle 45)
+			(options
+				(clearance outline)
+				(anchor rect)
+			)
+			(primitives
+				(gr_circle
+					(center 0 0.25)
+					(end 0.5 0.25)
+					(width 0)
+					(fill yes)
+				)
+				(gr_circle
+					(center 0 -0.25)
+					(end 0.5 -0.25)
+					(width 0)
+					(fill yes)
+				)
+				(gr_poly
+					(pts
+						(xy 0 0.75) (xy -0.5 0.75) (xy -0.5 -0.75) (xy 0 -0.75)
+					)
+					(width 0)
+					(fill yes)
+				)
+			)
+			(uuid "4afefda2-2733-42d9-9078-fb96371e53c5")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "Resistor_SMD:R_0603_1608Metric"
+		(layer "F.Cu")
+		(uuid "f280b66b-3de3-4b0c-b4c8-83f9068530e9")
+		(at 204.005 37.995)
+		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
+		(tags "resistor")
+		(property "Reference" "R27"
+			(at 0 -1.43 0)
+			(layer "F.SilkS")
+			(uuid "d7d7c379-204d-4b4d-beeb-f03c11257379")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "49.9"
+			(at 0 1.43 0)
+			(layer "F.Fab")
+			(uuid "26fc014c-623c-46ba-bad3-0ae56bbbdeed")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e76ce456-758f-4ebb-8a9d-7c202ca1b4ef")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "56e15b74-52de-4f2d-a67d-e1333f066eeb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "ec82aae6-b2d6-4c29-94b1-0115fc724757")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFN" "Panasonic"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "45518923-76a6-46b6-8755-bba2561fc7f9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PN" "ERJ-UP3F49R9V"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ac53e587-9c25-4bf2-a87e-39f5125abc1a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
+		(path "/0ab5a2ae-ced8-4be0-9570-c473b78b310e")
+		(sheetname "/")
+		(sheetfile "phase-frequency_detector.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.237258 -0.5225)
+			(end 0.237258 -0.5225)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "5e43b743-4a42-447f-8f96-adab17ba4a65")
+		)
+		(fp_line
+			(start -0.237258 0.5225)
+			(end 0.237258 0.5225)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "8f4a1891-3723-4d8e-aff9-b7d5d9bf2e8b")
+		)
+		(fp_rect
+			(start -1.48 -0.73)
+			(end 1.48 0.73)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "1390f749-652c-454c-a57b-90fdedd1faab")
+		)
+		(fp_rect
+			(start -0.8 -0.4125)
+			(end 0.8 0.4125)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "f65dbba7-f7f1-42ca-87e2-6fba88d72239")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "caa81567-2050-48f5-a205-2a9333f75f8a")
+			(effects
+				(font
+					(size 0.4 0.4)
+					(thickness 0.06)
+				)
+			)
+		)
+		(pad "1" smd roundrect
+			(at -0.825 0)
+			(size 0.8 0.95)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "Net-(C42-Pad1)")
+			(pintype "passive")
+			(uuid "5a3e4927-052a-4b81-a410-953027ba1a95")
+		)
+		(pad "2" smd roundrect
+			(at 0.825 0)
+			(size 0.8 0.95)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "GND")
+			(pintype "passive")
+			(uuid "272e4ce8-f369-445d-a83d-0b88e4983164")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Symbol:OSHW-Logo_5.7x6mm_SilkScreen"
 		(layer "B.Cu")
@@ -26830,7 +29470,7 @@
 				)
 			)
 		)
-		(property "Description" "Open Hardware logo, small"
+		(property "Description" ""
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -26894,8 +29534,15 @@
 			)
 		)
 		(path "/00000000-0000-0000-0000-00005fcf2ea0")
+		(sheetname "/")
 		(sheetfile "phase-frequency_detector.kicad_sch")
-		(attr exclude_from_pos_files exclude_from_bom)
+		(units
+			(unit
+				(name "A")
+				(pins)
+			)
+		)
+		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
 			(pts
@@ -27454,7 +30101,7 @@
 				)
 			)
 		)
-		(property "Description" "RoHS logo, small"
+		(property "Description" ""
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -27518,8 +30165,15 @@
 			)
 		)
 		(path "/00000000-0000-0000-0000-00005fcf35f8")
+		(sheetname "/")
 		(sheetfile "phase-frequency_detector.kicad_sch")
-		(attr exclude_from_pos_files exclude_from_bom)
+		(units
+			(unit
+				(name "A")
+				(pins)
+			)
+		)
+		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
 			(pts
