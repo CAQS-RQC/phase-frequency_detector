@@ -2206,7 +2206,7 @@
 				)
 			)
 			(property "Description" "Unpolarized capacitor, small symbol"
-				(at 0 0 0)
+				(at 0 -10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -2256,7 +2256,7 @@
 						(xy -1.524 -0.508) (xy 1.524 -0.508)
 					)
 					(stroke
-						(width 0.3302)
+						(width 0.3048)
 						(type default)
 					)
 					(fill
@@ -2457,7 +2457,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin passive line
 					(at -6.35 2.54 0)
 					(length 2.54)
 					(name "K"
@@ -2676,25 +2676,23 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "R"
-				(at 0.762 0.508 0)
+				(at 0 0 90)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
-						(size 1.27 1.27)
+						(size 1.016 1.016)
 					)
-					(justify left)
 				)
 			)
 			(property "Value" "R_Small"
-				(at 0.762 -1.016 0)
+				(at 1.778 0 90)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
 				)
 			)
 			(property "Footprint" ""
@@ -2990,7 +2988,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "Package_SO:MSOP-12-1EP_3x4mm_P0.65mm_EP1.65x2.85mm"
+			(property "Footprint" "Package_SO:MSOP-12-1EP_3x4.039mm_P0.65mm_EP1.651x2.845mm"
 				(at 0 8.255 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3034,7 +3032,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "MSOP*1EP*3x4mm*P0.65mm*"
+			(property "ki_fp_filters" "MSOP*1EP*3x4.039mm*P0.65mm*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3327,7 +3325,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "Package_SO:MSOP-12-1EP_3x4mm_P0.65mm_EP1.65x2.85mm"
+			(property "Footprint" "Package_SO:MSOP-12-1EP_3x4.039mm_P0.65mm_EP1.651x2.845mm"
 				(at 0 10.795 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3371,7 +3369,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "MSOP*1EP*3x4mm*P0.65mm*"
+			(property "ki_fp_filters" "MSOP*1EP*3x4.039mm*P0.65mm*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3640,8 +3638,12 @@
 		)
 		(symbol "power:GND"
 			(power global)
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
 				(offset 0)
+				(hide yes)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -3731,8 +3733,7 @@
 				(pin power_in line
 					(at 0 0 270)
 					(length 0)
-					(hide yes)
-					(name "GND"
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3833,7 +3834,7 @@
 				(pin power_out line
 					(at 0 0 90)
 					(length 0)
-					(name "pwr"
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3993,12 +3994,6 @@
 		(uuid "5b46dfa6-cbcd-425c-ac52-efe2d5b01b3c")
 	)
 	(junction
-		(at 240.03 83.82)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5d6ab4f5-c70a-41cc-84d1-4e6615912629")
-	)
-	(junction
 		(at 213.36 72.39)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4077,6 +4072,12 @@
 		(uuid "8c2212a7-2979-43d0-b971-77b3f77ffb2f")
 	)
 	(junction
+		(at 240.03 77.47)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8e3e7c48-845b-45c5-b8eb-07182a1e597e")
+	)
+	(junction
 		(at 200.66 72.39)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4131,12 +4132,6 @@
 		(uuid "a95818c2-33e1-4e24-875e-052e8be178bf")
 	)
 	(junction
-		(at 213.36 77.47)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ac492a7d-369c-4642-8547-32397a5b0993")
-	)
-	(junction
 		(at 44.45 114.3)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4155,22 +4150,10 @@
 		(uuid "b41f1519-39b9-4ddf-82ac-d039446feab9")
 	)
 	(junction
-		(at 213.36 83.82)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bc9ad8e6-12a0-49b4-9dbd-058bc38953e7")
-	)
-	(junction
 		(at 53.34 35.56)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cc9250e6-c4ef-4b61-9bc0-2a70915ba2c8")
-	)
-	(junction
-		(at 240.03 77.47)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "cf605f7c-03b4-4aec-87d1-12eff4fa4106")
 	)
 	(junction
 		(at 227.33 77.47)
@@ -4213,6 +4196,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e9615e14-866a-4265-a76f-45d023c3e91f")
+	)
+	(junction
+		(at 213.36 77.47)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e97d56e9-4038-457a-bf75-6b4386ca9cd6")
 	)
 	(junction
 		(at 240.03 50.8)
@@ -4436,6 +4425,16 @@
 	)
 	(wire
 		(pts
+			(xy 213.36 77.47) (xy 240.03 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02ee2671-0d3f-4aaa-bb26-b990ae333c53")
+	)
+	(wire
+		(pts
 			(xy 251.46 99.06) (xy 248.92 99.06)
 		)
 		(stroke
@@ -4626,16 +4625,6 @@
 	)
 	(wire
 		(pts
-			(xy 240.03 83.82) (xy 240.03 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1c37e384-c5de-4558-8f0a-5022f65f81ef")
-	)
-	(wire
-		(pts
 			(xy 31.75 114.3) (xy 44.45 114.3)
 		)
 		(stroke
@@ -4716,16 +4705,6 @@
 	)
 	(wire
 		(pts
-			(xy 213.36 77.47) (xy 240.03 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2b71d1be-4efc-4b06-91c2-ca48ee5f40d1")
-	)
-	(wire
-		(pts
 			(xy 200.66 50.8) (xy 203.2 50.8)
 		)
 		(stroke
@@ -4773,6 +4752,16 @@
 			(type default)
 		)
 		(uuid "35b91406-37d1-41a9-b821-47347fb4c756")
+	)
+	(wire
+		(pts
+			(xy 213.36 77.47) (xy 213.36 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "35bd2a70-3824-4441-9b32-34327af1e63f")
 	)
 	(wire
 		(pts
@@ -4906,6 +4895,16 @@
 	)
 	(wire
 		(pts
+			(xy 240.03 77.47) (xy 246.38 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c8efb77-43f4-4f2e-a44c-ff468d8ea90f")
+	)
+	(wire
+		(pts
 			(xy 200.66 77.47) (xy 207.01 77.47)
 		)
 		(stroke
@@ -4963,16 +4962,6 @@
 			(type default)
 		)
 		(uuid "596db617-7d88-4b81-b715-380d620af287")
-	)
-	(wire
-		(pts
-			(xy 213.36 86.36) (xy 213.36 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5a0688f1-8253-4a2a-967f-6a6002673ec4")
 	)
 	(wire
 		(pts
@@ -5336,13 +5325,13 @@
 	)
 	(wire
 		(pts
-			(xy 213.36 83.82) (xy 213.36 77.47)
+			(xy 240.03 77.47) (xy 240.03 83.82)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9e109926-750d-4682-9160-275dcac8a20c")
+		(uuid "9e957810-d105-49c2-b4e5-616055eacd8c")
 	)
 	(wire
 		(pts
@@ -5483,16 +5472,6 @@
 			(type default)
 		)
 		(uuid "b8995378-fc6a-42e7-9d4c-788c351f5cc2")
-	)
-	(wire
-		(pts
-			(xy 240.03 85.09) (xy 240.03 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b8e4d8a8-ccab-4e7b-b31e-01811d2569b3")
 	)
 	(wire
 		(pts
@@ -5786,16 +5765,6 @@
 	)
 	(wire
 		(pts
-			(xy 240.03 77.47) (xy 246.38 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eed8a6e3-bf23-40b9-a666-5fcf6be9c31b")
-	)
-	(wire
-		(pts
 			(xy 62.23 48.26) (xy 62.23 52.07)
 		)
 		(stroke
@@ -6050,6 +6019,7 @@
 		)
 		(property "Value" "10u"
 			(at 240.284 84.328 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7126,7 +7096,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:MSOP-12-1EP_3x4mm_P0.65mm_EP1.65x2.85mm"
+		(property "Footprint" "Package_SO:MSOP-12-1EP_3x4.039mm_P0.65mm_EP1.651x2.845mm"
 			(at 213.36 45.085 0)
 			(hide yes)
 			(show_name no)
@@ -7362,7 +7332,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:MSOP-12-1EP_3x4mm_P0.65mm_EP1.65x2.85mm"
+		(property "Footprint" "Package_SO:MSOP-12-1EP_3x4.039mm_P0.65mm_EP1.651x2.845mm"
 			(at 213.36 104.775 0)
 			(hide yes)
 			(show_name no)

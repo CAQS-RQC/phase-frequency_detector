@@ -55,7 +55,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "~"
+			(property "Datasheet" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -77,7 +77,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "BNC SMA SMB SMC LEMO coaxial connector CINCH RCA"
+			(property "ki_keywords" "BNC SMA SMB SMC LEMO coaxial connector CINCH RCA MCX MMCX U.FL UMRF"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -88,7 +88,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "*BNC* *SMA* *SMB* *SMC* *Cinch* *LEMO*"
+			(property "ki_fp_filters" "*BNC* *SMA* *SMB* *SMC* *Cinch* *LEMO* *UMRF* *MCX* *U.FL*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -113,9 +113,9 @@
 					)
 				)
 				(arc
-					(start -1.778 0.508)
-					(mid 0.222 1.8083)
-					(end 1.778 0)
+					(start 1.778 0)
+					(mid 0.222 -1.8079)
+					(end -1.778 -0.508)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -125,9 +125,9 @@
 					)
 				)
 				(arc
-					(start 1.778 0)
-					(mid 0.222 -1.808)
-					(end -1.778 -0.508)
+					(start -1.778 0.508)
+					(mid 0.2221 1.8084)
+					(end 1.778 0)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -559,7 +559,7 @@
 				)
 			)
 			(property "Description" "Unpolarized capacitor, small symbol"
-				(at 0 0 0)
+				(at 0 -10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -609,7 +609,7 @@
 						(xy -1.524 -0.508) (xy 1.524 -0.508)
 					)
 					(stroke
-						(width 0.3302)
+						(width 0.3048)
 						(type default)
 					)
 					(fill
@@ -671,25 +671,23 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "R"
-				(at 0.762 0.508 0)
+				(at 0 0 90)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
-						(size 1.27 1.27)
+						(size 1.016 1.016)
 					)
-					(justify left)
 				)
 			)
 			(property "Value" "R_Small"
-				(at 0.762 -1.016 0)
+				(at 1.778 0 90)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
 				)
 			)
 			(property "Footprint" ""
@@ -953,12 +951,15 @@
 			(embedded_fonts no)
 		)
 		(symbol "Jumper:SolderJumper_2_Open"
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
 				(offset 0)
 				(hide yes)
 			)
 			(exclude_from_sim no)
-			(in_bom yes)
+			(in_bom no)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
@@ -994,7 +995,7 @@
 				)
 			)
 			(property "Datasheet" ""
-				(at 0 0 0)
+				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1005,7 +1006,7 @@
 				)
 			)
 			(property "Description" "Solder Jumper, 2-pole, open"
-				(at 0 0 0)
+				(at 0 -5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1043,7 +1044,7 @@
 						(xy -0.254 1.016) (xy -0.254 -1.016)
 					)
 					(stroke
-						(width 0)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
@@ -1055,19 +1056,7 @@
 					(mid -1.2656 0)
 					(end -0.254 1.016)
 					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -0.254 -1.016)
-					(mid -1.2656 0)
-					(end -0.254 1.016)
-					(stroke
-						(width 0)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
@@ -1079,19 +1068,7 @@
 					(mid 1.2656 0)
 					(end 0.254 -1.016)
 					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0.254 1.016)
-					(mid 1.2656 0)
-					(end 0.254 -1.016)
-					(stroke
-						(width 0)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
@@ -1103,7 +1080,7 @@
 						(xy 0.254 1.016) (xy 0.254 -1.016)
 					)
 					(stroke
-						(width 0)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
@@ -1113,8 +1090,8 @@
 			)
 			(symbol "SolderJumper_2_Open_1_1"
 				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
+					(at -5.08 0 0)
+					(length 3.81)
 					(name "A"
 						(effects
 							(font
@@ -1131,8 +1108,8 @@
 					)
 				)
 				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
+					(at 5.08 0 180)
+					(length 3.81)
 					(name "B"
 						(effects
 							(font
@@ -2036,8 +2013,12 @@
 		)
 		(symbol "power:GND"
 			(power global)
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
 				(offset 0)
+				(hide yes)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -2127,8 +2108,7 @@
 				(pin power_in line
 					(at 0 0 270)
 					(length 0)
-					(hide yes)
-					(name "GND"
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2612,6 +2592,16 @@
 	)
 	(wire
 		(pts
+			(xy 38.1 27.94) (xy 55.88 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ceb4f1b-a92e-48cd-a724-cab559c20f52")
+	)
+	(wire
+		(pts
 			(xy 223.52 101.6) (xy 219.71 101.6)
 		)
 		(stroke
@@ -2662,7 +2652,7 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 40.64) (xy 38.1 40.64)
+			(xy 33.02 40.64) (xy 44.45 40.64)
 		)
 		(stroke
 			(width 0)
@@ -2819,6 +2809,16 @@
 			(type default)
 		)
 		(uuid "3f43d730-2a73-49fe-9672-32428e7f5b49")
+	)
+	(wire
+		(pts
+			(xy 114.3 27.94) (xy 132.08 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "40e1deaa-2f3f-40b4-9806-8ea6759fc20a")
 	)
 	(wire
 		(pts
@@ -3072,16 +3072,6 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 40.64) (xy 120.65 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6da92747-8fd8-4ab3-a520-b41b26faeaf4")
-	)
-	(wire
-		(pts
 			(xy 43.18 116.84) (xy 57.15 116.84)
 		)
 		(stroke
@@ -3142,16 +3132,6 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 27.94) (xy 160.02 27.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7c4eb807-b943-4cac-ad67-7e7f455cee34")
-	)
-	(wire
-		(pts
 			(xy 83.82 45.72) (xy 81.28 45.72)
 		)
 		(stroke
@@ -3169,16 +3149,6 @@
 			(type default)
 		)
 		(uuid "7d0dab95-9e7a-486e-a1d7-fc48860fd57d")
-	)
-	(wire
-		(pts
-			(xy 45.72 27.94) (xy 64.77 27.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7d572bc7-a964-4ca9-82ce-68e249b7789e")
 	)
 	(wire
 		(pts
@@ -3312,16 +3282,6 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 27.94) (xy 83.82 27.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9952d719-c5df-4f36-8ff1-300ad54fd264")
-	)
-	(wire
-		(pts
 			(xy 111.76 109.22) (xy 111.76 111.76)
 		)
 		(stroke
@@ -3339,6 +3299,16 @@
 			(type default)
 		)
 		(uuid "9aedbb9e-8340-4899-b813-05b23382a36b")
+	)
+	(wire
+		(pts
+			(xy 66.04 27.94) (xy 83.82 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b8eefc4-52ab-4212-be82-1bf9ec7a180f")
 	)
 	(wire
 		(pts
@@ -3422,16 +3392,6 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 27.94) (xy 140.97 27.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ae55a599-b89e-4626-853e-4b8fa7b591ea")
-	)
-	(wire
-		(pts
 			(xy 95.25 124.46) (xy 111.76 124.46)
 		)
 		(stroke
@@ -3509,16 +3469,6 @@
 			(type default)
 		)
 		(uuid "bdf40d30-88ff-4479-bad1-69529464b61b")
-	)
-	(wire
-		(pts
-			(xy 38.1 40.64) (xy 44.45 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "be866ce9-8cd2-4de9-bef4-3e70b319abeb")
 	)
 	(wire
 		(pts
@@ -3652,7 +3602,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 40.64) (xy 114.3 40.64)
+			(xy 109.22 40.64) (xy 120.65 40.64)
 		)
 		(stroke
 			(width 0)
@@ -3749,6 +3699,16 @@
 			(type default)
 		)
 		(uuid "e4e20505-1208-4100-a4aa-676f50844c06")
+	)
+	(wire
+		(pts
+			(xy 142.24 27.94) (xy 160.02 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e72f5037-433d-4ea3-81bc-a969e22abb37")
 	)
 	(wire
 		(pts
@@ -8618,7 +8578,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "footprints:MSOP-8_3x3mm_P0.65mm_mod"
+		(property "Footprint" "Package_SO:MSOP-8_3x3mm_P0.65mm"
 			(at 157.48 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -8739,7 +8699,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "footprints:MSOP-8_3x3mm_P0.65mm_mod"
+		(property "Footprint" "Package_SO:MSOP-8_3x3mm_P0.65mm"
 			(at 219.71 127 0)
 			(hide yes)
 			(show_name no)
@@ -8913,6 +8873,17 @@
 				)
 			)
 		)
+		(property "Sim.Enable" "0"
+			(at -64.77 -29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(instances
 			(project "phase-frequency_detector"
 				(path "/cdfb07af-801b-44ba-8c30-d021a6ad3039"
@@ -9009,6 +8980,17 @@
 				)
 			)
 		)
+		(property "Sim.Enable" "0"
+			(at -33.02 -29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(instances
 			(project "phase-frequency_detector"
 				(path "/cdfb07af-801b-44ba-8c30-d021a6ad3039"
@@ -9095,6 +9077,17 @@
 			)
 		)
 		(property "PN" ""
+			(at -48.26 -16.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Enable" "0"
 			(at -48.26 -16.51 0)
 			(hide yes)
 			(show_name no)
@@ -10705,8 +10698,7 @@
 	)
 	(symbol
 		(lib_id "Jumper:SolderJumper_2_Open")
-		(at 144.78 27.94 0)
-		(mirror x)
+		(at 137.16 27.94 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10714,9 +10706,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "6bae3863-5ad9-4b59-ae1f-14c7cc5456b6")
-		(property "Reference" "JP4"
-			(at 148.59 26.67 0)
+		(uuid "42ea854f-bfb0-4e48-9318-5ae652113e6c")
+		(property "Reference" "JP2"
+			(at 133.35 26.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10726,7 +10718,7 @@
 			)
 		)
 		(property "Value" "no_divider"
-			(at 146.05 30.48 0)
+			(at 135.89 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10736,7 +10728,7 @@
 			)
 		)
 		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
-			(at 144.78 27.94 0)
+			(at 137.16 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10747,7 +10739,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 144.78 27.94 0)
+			(at 137.16 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10758,7 +10750,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 144.78 27.94 0)
+			(at 137.16 27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10768,7 +10760,7 @@
 			)
 		)
 		(property "Config" "DNF"
-			(at 144.78 27.94 0)
+			(at 137.16 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10779,104 +10771,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "faf9952b-3725-4219-a008-0c16560262b4")
+			(uuid "8d6d7f78-59b1-448d-93af-1140f530cced")
 		)
 		(pin "2"
-			(uuid "32a4623a-eac6-4535-92b9-1706c01c6b6b")
+			(uuid "1726b3cb-b5f4-4659-ad05-9ccecd02134e")
 		)
 		(instances
 			(project "phase-frequency_detector"
 				(path "/cdfb07af-801b-44ba-8c30-d021a6ad3039"
-					(reference "JP4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Jumper:SolderJumper_2_Open")
-		(at 118.11 27.94 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "85108ff2-c10e-455a-9954-f0f87046d35a")
-		(property "Reference" "JP3"
-			(at 114.3 26.67 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "no_divider"
-			(at 116.84 30.48 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
-			(at 118.11 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 118.11 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 118.11 27.94 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Config" "DNF"
-			(at 118.11 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3d3719a0-8e7b-4c0c-8d6a-c33618880bfb")
-		)
-		(pin "2"
-			(uuid "7989d88e-b037-4d6c-afc9-3a5485ec6549")
-		)
-		(instances
-			(project "phase-frequency_detector"
-				(path "/cdfb07af-801b-44ba-8c30-d021a6ad3039"
-					(reference "JP3")
+					(reference "JP2")
 					(unit 1)
 				)
 			)
@@ -11089,97 +10992,7 @@
 	)
 	(symbol
 		(lib_id "Jumper:SolderJumper_2_Open")
-		(at 68.58 27.94 0)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b272e86b-ee65-4e62-b78e-f736d3089385")
-		(property "Reference" "JP2"
-			(at 72.39 26.67 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "no_divider"
-			(at 69.85 30.48 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
-			(at 68.58 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 68.58 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 68.58 27.94 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Config" "DNF"
-			(at 68.58 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "98524423-02aa-49ab-8bd2-c93895ebb038")
-		)
-		(pin "2"
-			(uuid "26ee726a-b0c3-4a0d-95c2-2ab78beef33b")
-		)
-		(instances
-			(project "phase-frequency_detector"
-				(path "/cdfb07af-801b-44ba-8c30-d021a6ad3039"
-					(reference "JP2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Jumper:SolderJumper_2_Open")
-		(at 41.91 27.94 0)
+		(at 60.96 27.94 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11189,7 +11002,7 @@
 		(dnp no)
 		(uuid "c67c3e8b-caa9-468b-bd91-6831124712be")
 		(property "Reference" "JP1"
-			(at 38.1 26.67 0)
+			(at 57.15 26.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11199,7 +11012,7 @@
 			)
 		)
 		(property "Value" "no_divider"
-			(at 40.64 30.48 0)
+			(at 59.69 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11209,7 +11022,7 @@
 			)
 		)
 		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
-			(at 41.91 27.94 0)
+			(at 60.96 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11220,7 +11033,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 41.91 27.94 0)
+			(at 60.96 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11231,7 +11044,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 41.91 27.94 0)
+			(at 60.96 27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11241,7 +11054,7 @@
 			)
 		)
 		(property "Config" "DNF"
-			(at 41.91 27.94 0)
+			(at 60.96 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
