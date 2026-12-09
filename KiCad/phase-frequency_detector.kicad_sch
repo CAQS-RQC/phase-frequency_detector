@@ -2207,7 +2207,7 @@
 				(size 1.524 1.524)
 				(thickness 0.3048)
 				(bold yes)
-				(color 132 0 0 1)
+				(color 0 132 132 1)
 			)
 			(justify left)
 		)
@@ -2221,7 +2221,7 @@
 				(size 1.524 1.524)
 				(thickness 0.3048)
 				(bold yes)
-				(color 132 0 0 1)
+				(color 0 132 132 1)
 			)
 		)
 		(uuid "5d559733-15ea-41f3-bab9-e65700bb5d26")
@@ -2269,7 +2269,13 @@
 		(uuid "25bc3602-3fb4-4a04-94e3-21ba22562c24")
 	)
 	(junction
-		(at 195.58 123.19)
+		(at 209.55 110.49)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2c16b919-3b2c-4be7-b2fc-8a932b1ceae3")
+	)
+	(junction
+		(at 196.85 123.19)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "30317bf0-88bb-49e7-bf8b-9f3883982225")
@@ -2315,6 +2321,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "88610282-a92d-4c3d-917a-ea95d59e0759")
+	)
+	(junction
+		(at 193.04 123.19)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8ae50713-9a25-4a2a-96b0-535a56d950e6")
 	)
 	(junction
 		(at 127 105.41)
@@ -2399,12 +2411,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e1b88aa4-d887-4eea-83ff-5c009f4390c4")
-	)
-	(junction
-		(at 209.55 110.49)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e5b328f6-dc69-4905-ae98-2dc3200a51d6")
 	)
 	(junction
 		(at 38.1 123.19)
@@ -2526,16 +2532,6 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 123.19) (xy 199.39 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1241b7f2-e266-4f5c-8a97-9f0f9d0eef37")
-	)
-	(wire
-		(pts
 			(xy 106.68 135.89) (xy 107.95 135.89)
 		)
 		(stroke
@@ -2626,7 +2622,7 @@
 	)
 	(wire
 		(pts
-			(xy 209.55 120.65) (xy 209.55 123.19)
+			(xy 209.55 119.38) (xy 209.55 123.19)
 		)
 		(stroke
 			(width 0)
@@ -2756,6 +2752,16 @@
 	)
 	(wire
 		(pts
+			(xy 193.04 110.49) (xy 193.04 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "38380ef4-723c-4488-9211-4acb20795f85")
+	)
+	(wire
+		(pts
 			(xy 209.55 101.6) (xy 212.09 101.6)
 		)
 		(stroke
@@ -2796,7 +2802,7 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 120.65) (xy 195.58 123.19)
+			(xy 193.04 119.38) (xy 193.04 123.19)
 		)
 		(stroke
 			(width 0)
@@ -3156,7 +3162,7 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 123.19) (xy 195.58 125.73)
+			(xy 196.85 123.19) (xy 196.85 125.73)
 		)
 		(stroke
 			(width 0)
@@ -3206,7 +3212,7 @@
 	)
 	(wire
 		(pts
-			(xy 209.55 115.57) (xy 209.55 110.49)
+			(xy 209.55 114.3) (xy 209.55 110.49)
 		)
 		(stroke
 			(width 0)
@@ -3366,6 +3372,16 @@
 	)
 	(wire
 		(pts
+			(xy 209.55 110.49) (xy 193.04 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5d8843b-af6e-4293-a8d2-ea8978d7ef2c")
+	)
+	(wire
+		(pts
 			(xy 151.13 125.73) (xy 148.59 125.73)
 		)
 		(stroke
@@ -3506,7 +3522,7 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 123.19) (xy 195.58 123.19)
+			(xy 190.5 123.19) (xy 201.93 123.19)
 		)
 		(stroke
 			(width 0)
@@ -3573,16 +3589,6 @@
 			(type default)
 		)
 		(uuid "cb20ce9f-6dc1-42f0-8b4d-5f3ac537de77")
-	)
-	(wire
-		(pts
-			(xy 195.58 110.49) (xy 209.55 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cb721686-5255-4788-a3b0-ce4312e32eb7")
 	)
 	(wire
 		(pts
@@ -3756,7 +3762,7 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 123.19) (xy 209.55 123.19)
+			(xy 207.01 123.19) (xy 209.55 123.19)
 		)
 		(stroke
 			(width 0)
@@ -3766,7 +3772,7 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 130.81) (xy 195.58 133.35)
+			(xy 196.85 130.81) (xy 196.85 133.35)
 		)
 		(stroke
 			(width 0)
@@ -3816,7 +3822,7 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 123.19) (xy 181.61 123.19)
+			(xy 185.42 123.19) (xy 181.61 123.19)
 		)
 		(stroke
 			(width 0)
@@ -3843,16 +3849,6 @@
 			(type default)
 		)
 		(uuid "f8f3a9fc-1e34-4573-a767-508104e8d242")
-	)
-	(wire
-		(pts
-			(xy 195.58 115.57) (xy 195.58 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f959907b-1cef-4760-b043-4260a660a2ae")
 	)
 	(wire
 		(pts
@@ -7468,7 +7464,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 189.23 123.19 270)
+		(at 187.96 123.19 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -7479,7 +7475,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005c6b983d")
 		(property "Reference" "R12"
-			(at 189.738 122.428 0)
+			(at 188.468 122.428 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7490,7 +7486,7 @@
 			)
 		)
 		(property "Value" "200"
-			(at 188.214 122.428 0)
+			(at 186.944 122.428 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7501,7 +7497,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 189.23 123.19 0)
+			(at 187.96 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7512,7 +7508,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 189.23 123.19 0)
+			(at 187.96 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7523,7 +7519,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 189.23 123.19 0)
+			(at 187.96 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7533,7 +7529,7 @@
 			)
 		)
 		(property "MFN" "Yageo"
-			(at 189.23 123.19 0)
+			(at 187.96 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7544,7 +7540,7 @@
 			)
 		)
 		(property "PN" "RC0603FR-13200RL"
-			(at 189.23 123.19 0)
+			(at 187.96 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7571,7 +7567,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 201.93 123.19 270)
+		(at 204.47 123.19 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -7582,7 +7578,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005c6b9944")
 		(property "Reference" "R14"
-			(at 202.438 122.428 0)
+			(at 204.978 122.428 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7593,7 +7589,7 @@
 			)
 		)
 		(property "Value" "100"
-			(at 200.914 122.428 0)
+			(at 203.454 122.428 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7604,7 +7600,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 201.93 123.19 0)
+			(at 204.47 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7615,7 +7611,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 201.93 123.19 0)
+			(at 204.47 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7626,7 +7622,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 201.93 123.19 0)
+			(at 204.47 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7636,7 +7632,7 @@
 			)
 		)
 		(property "MFN" "Yageo"
-			(at 201.93 123.19 0)
+			(at 204.47 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7647,7 +7643,7 @@
 			)
 		)
 		(property "PN" "RC0603FR-13100RL"
-			(at 201.93 123.19 0)
+			(at 204.47 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7674,7 +7670,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 195.58 118.11 0)
+		(at 193.04 116.84 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -7685,7 +7681,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005c6b99ee")
 		(property "Reference" "R13"
-			(at 196.342 118.618 0)
+			(at 193.802 117.348 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7696,7 +7692,7 @@
 			)
 		)
 		(property "Value" "200"
-			(at 196.342 117.094 0)
+			(at 193.802 115.824 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7707,7 +7703,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 195.58 118.11 0)
+			(at 193.04 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7718,7 +7714,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 195.58 118.11 0)
+			(at 193.04 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7729,7 +7725,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 195.58 118.11 0)
+			(at 193.04 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7739,7 +7735,7 @@
 			)
 		)
 		(property "MFN" "Yageo"
-			(at 195.58 118.11 0)
+			(at 193.04 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7750,7 +7746,7 @@
 			)
 		)
 		(property "PN" "RC0603FR-13200RL"
-			(at 195.58 118.11 0)
+			(at 193.04 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7777,7 +7773,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 209.55 118.11 0)
+		(at 209.55 116.84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7787,7 +7783,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005c6b9a89")
 		(property "Reference" "C16"
-			(at 209.804 116.332 0)
+			(at 209.804 115.062 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7798,7 +7794,7 @@
 			)
 		)
 		(property "Value" "150p"
-			(at 209.804 120.142 0)
+			(at 209.804 118.872 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7809,7 +7805,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 209.55 118.11 0)
+			(at 209.55 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7820,7 +7816,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 209.55 118.11 0)
+			(at 209.55 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7831,7 +7827,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 209.55 118.11 0)
+			(at 209.55 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7841,7 +7837,7 @@
 			)
 		)
 		(property "MFN" "Vishay / Vitramon"
-			(at 209.55 118.11 0)
+			(at 209.55 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7852,7 +7848,7 @@
 			)
 		)
 		(property "PN" "VJ0603A151JXBAC"
-			(at 209.55 118.11 0)
+			(at 209.55 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7879,7 +7875,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 195.58 128.27 0)
+		(at 196.85 128.27 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7889,7 +7885,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005c6b9b70")
 		(property "Reference" "C15"
-			(at 195.834 126.492 0)
+			(at 197.104 126.492 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7900,7 +7896,7 @@
 			)
 		)
 		(property "Value" "560p"
-			(at 195.834 130.302 0)
+			(at 197.104 130.302 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7911,7 +7907,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 195.58 128.27 0)
+			(at 196.85 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7922,7 +7918,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 195.58 128.27 0)
+			(at 196.85 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7933,7 +7929,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 195.58 128.27 0)
+			(at 196.85 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7943,7 +7939,7 @@
 			)
 		)
 		(property "MFN" "Vishay / Vitramon"
-			(at 195.58 128.27 0)
+			(at 196.85 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7954,7 +7950,7 @@
 			)
 		)
 		(property "PN" "VJ0603A561JXAAC"
-			(at 195.58 128.27 0)
+			(at 196.85 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7981,7 +7977,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 195.58 133.35 0)
+		(at 196.85 133.35 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7991,7 +7987,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005c6b9c00")
 		(property "Reference" "#PWR011"
-			(at 195.58 139.7 0)
+			(at 196.85 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8002,7 +7998,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 195.58 137.16 0)
+			(at 196.85 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8012,7 +8008,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 195.58 133.35 0)
+			(at 196.85 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8023,7 +8019,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 195.58 133.35 0)
+			(at 196.85 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8034,7 +8030,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 195.58 133.35 0)
+			(at 196.85 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11637,7 +11633,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(stroke
-			(width 0)
+			(width 0.508)
 			(type solid)
 		)
 		(fill
@@ -11651,6 +11647,8 @@
 			(effects
 				(font
 					(size 1.524 1.524)
+					(thickness 0.3048)
+					(bold yes)
 				)
 				(justify left bottom)
 			)
@@ -11707,6 +11705,8 @@
 			(effects
 				(font
 					(size 1.524 1.524)
+					(thickness 0.3048)
+					(bold yes)
 				)
 				(justify left bottom)
 			)
