@@ -3742,7 +3742,7 @@
 				)
 				(uuid "7d61a6f8-1fdd-49ec-8474-59da72033c40")
 			)
-			(table_cell "Mounting"
+			(table_cell "Mounting (jumper or chip)"
 				(exclude_from_sim no)
 				(at 212.09 20.32 0)
 				(size 24.13 5.08)
@@ -3794,7 +3794,7 @@
 				)
 				(uuid "2b3a229f-6657-4880-b4aa-6f29b3c1bcc6")
 			)
-			(table_cell "U6=jumpers, U10=jumpers\n"
+			(table_cell "JP1, JP2"
 				(exclude_from_sim no)
 				(at 212.09 25.4 0)
 				(size 24.13 5.715)
@@ -3842,7 +3842,7 @@
 				)
 				(uuid "0fc2b283-140c-48dc-ac02-fede25292013")
 			)
-			(table_cell "U6=HMC361S8g, U10=jumpers\n\n"
+			(table_cell "HMC361S8g, JP2\n\n"
 				(exclude_from_sim no)
 				(at 212.09 31.115 0)
 				(size 24.13 5.715)
@@ -3890,7 +3890,7 @@
 				)
 				(uuid "fb9547a1-11a0-4349-83b0-e9f778da12f1")
 			)
-			(table_cell "U6=HMC365s8g, U10=jumpers"
+			(table_cell "HMC365s8g, JP2"
 				(exclude_from_sim no)
 				(at 212.09 36.83 0)
 				(size 24.13 5.715)
@@ -3938,7 +3938,7 @@
 				)
 				(uuid "41ee1fc9-b038-4349-b44f-8963d2de7745")
 			)
-			(table_cell "U6=HMC363s8g, U10=jumpers"
+			(table_cell "HMC363s8g, JP2"
 				(exclude_from_sim no)
 				(at 212.09 42.545 0)
 				(size 24.13 5.715)
@@ -3986,7 +3986,7 @@
 				)
 				(uuid "056038b6-c0b5-4f15-8656-1c32defb46e8")
 			)
-			(table_cell "U6=HMC365s8g, U10=HMC365s8g"
+			(table_cell "HMC365s8g, HMC365s8g"
 				(exclude_from_sim no)
 				(at 212.09 48.26 0)
 				(size 24.13 6.985)

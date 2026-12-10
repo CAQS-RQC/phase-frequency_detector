@@ -3928,6 +3928,12 @@
 		(uuid "2acf15bb-238d-4bc1-8536-6a5657ce454a")
 	)
 	(junction
+		(at 246.38 77.47)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2ce16bb4-a321-4cc1-a343-92f4414b6945")
+	)
+	(junction
 		(at 44.45 38.1)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3968,12 +3974,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "46b4aec4-ce95-426b-9dfa-61eeb4b649d0")
-	)
-	(junction
-		(at 246.38 99.06)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "50590376-ea49-4107-b19b-22a381cf5530")
 	)
 	(junction
 		(at 248.92 50.8)
@@ -4495,7 +4495,7 @@
 	)
 	(wire
 		(pts
-			(xy 234.95 99.06) (xy 246.38 99.06)
+			(xy 234.95 99.06) (xy 248.92 99.06)
 		)
 		(stroke
 			(width 0)
@@ -4785,6 +4785,16 @@
 	)
 	(wire
 		(pts
+			(xy 246.38 77.47) (xy 248.92 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3c657b6e-5f1f-4eab-960b-42965d604024")
+	)
+	(wire
+		(pts
 			(xy 191.77 55.88) (xy 191.77 72.39)
 		)
 		(stroke
@@ -5055,13 +5065,13 @@
 	)
 	(wire
 		(pts
-			(xy 246.38 99.06) (xy 248.92 99.06)
+			(xy 246.38 77.47) (xy 246.38 86.36)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "73373a0f-68ac-4f3a-803f-1d4aedadc4bd")
+		(uuid "723a7545-15c5-4102-baa7-928c809b5c57")
 	)
 	(wire
 		(pts
@@ -5295,16 +5305,6 @@
 	)
 	(wire
 		(pts
-			(xy 246.38 97.79) (xy 246.38 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9b1c77a9-5609-4ed7-944c-1ab79a087d94")
-	)
-	(wire
-		(pts
 			(xy 200.66 85.09) (xy 207.01 85.09)
 		)
 		(stroke
@@ -5505,13 +5505,13 @@
 	)
 	(wire
 		(pts
-			(xy 246.38 86.36) (xy 246.38 77.47)
+			(xy 248.92 77.47) (xy 248.92 86.36)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c72d830c-d0bd-4ac8-86ed-e6a786e776c2")
+		(uuid "c4fdb434-af82-4900-930a-c2bf794428ff")
 	)
 	(wire
 		(pts
@@ -6019,7 +6019,6 @@
 		)
 		(property "Value" "10u"
 			(at 240.284 84.328 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8280,7 +8279,7 @@
 	)
 	(symbol
 		(lib_id "Device:D_Schottky_AKK")
-		(at 246.38 91.44 270)
+		(at 248.92 92.71 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -8291,7 +8290,7 @@
 		(dnp no)
 		(uuid "d880a5fa-70ac-49d4-af13-3c3ded9d49ce")
 		(property "Reference" "D4"
-			(at 250.0376 93.2434 90)
+			(at 245.2624 90.9066 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8302,7 +8301,7 @@
 			)
 		)
 		(property "Value" "PMEG2010"
-			(at 250.0376 90.932 90)
+			(at 245.2624 93.218 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8313,7 +8312,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 246.38 91.44 0)
+			(at 248.92 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8324,7 +8323,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 246.38 91.44 0)
+			(at 248.92 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8335,7 +8334,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 246.38 91.44 0)
+			(at 248.92 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8345,7 +8344,7 @@
 			)
 		)
 		(property "MFN" "Nexperia"
-			(at 246.38 91.44 90)
+			(at 248.92 92.71 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8356,7 +8355,7 @@
 			)
 		)
 		(property "PN" "PMEG2010AET,215"
-			(at 246.38 91.44 90)
+			(at 248.92 92.71 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

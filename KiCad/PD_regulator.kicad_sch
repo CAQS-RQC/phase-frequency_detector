@@ -2082,6 +2082,12 @@
 		(color 0 0 0 0)
 		(uuid "fb0b1440-18be-4b5f-b469-b4cfaf66fc53")
 	)
+	(junction
+		(at 97.79 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ffe196d1-0f2a-4cfa-8412-355cce1ab8b0")
+	)
 	(no_connect
 		(at 194.31 53.34)
 		(uuid "e8274862-c966-456a-98d5-9c42f72963c1")
@@ -2095,6 +2101,16 @@
 			(type default)
 		)
 		(uuid "01024d27-e392-4482-9e67-565b0c294fe8")
+	)
+	(wire
+		(pts
+			(xy 97.79 113.03) (xy 104.14 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0211ff14-ff3c-446d-bbd6-aed0145e6f44")
 	)
 	(wire
 		(pts
@@ -2115,6 +2131,16 @@
 			(type default)
 		)
 		(uuid "0554bea0-89b2-4e25-9ea3-4c73921c94cb")
+	)
+	(wire
+		(pts
+			(xy 97.79 121.92) (xy 97.79 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0674d5db-95fc-40b1-84f6-4188799441aa")
 	)
 	(wire
 		(pts
@@ -2348,7 +2374,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 113.03) (xy 104.14 113.03)
+			(xy 77.47 113.03) (xy 97.79 113.03)
 		)
 		(stroke
 			(width 0)
@@ -2915,6 +2941,16 @@
 			(type default)
 		)
 		(uuid "af76ce95-feca-41fb-bf31-edaa26d6766a")
+	)
+	(wire
+		(pts
+			(xy 97.79 113.03) (xy 97.79 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b4ad06ca-8580-43ad-a6ec-fdeb8be28ba3")
 	)
 	(wire
 		(pts
@@ -7962,6 +7998,185 @@
 			(project "phase-frequency_detector"
 				(path "/cdfb07af-801b-44ba-8c30-d021a6ad3039/00000000-0000-0000-0000-0000620090fe"
 					(reference "#PWR0126")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 97.79 121.92 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "22799497-623c-4a30-97ce-ad8a4928e8c9")
+		(property "Reference" "#PWR0133"
+			(at 97.79 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 97.663 126.3142 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 97.79 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 97.79 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 97.79 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "37697565-39c9-4520-8a9d-f9a01d2ca081")
+		)
+		(instances
+			(project "phase-frequency_detector"
+				(path "/cdfb07af-801b-44ba-8c30-d021a6ad3039/00000000-0000-0000-0000-0000620090fe"
+					(reference "#PWR0133")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 97.79 118.11 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a51ed46f-114d-46b2-ac56-a17d8051080c")
+		(property "Reference" "R28"
+			(at 98.552 117.602 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 98.552 119.126 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 97.79 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 97.79 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 97.79 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFN" "Panasonic"
+			(at 97.79 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "ERJ-3GEYJ103V"
+			(at 97.79 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b3b2907a-1d0c-4ec5-b7b7-4f9a435143e7")
+		)
+		(pin "2"
+			(uuid "9da75dc3-14b1-4c60-bf2d-eb202c1063da")
+		)
+		(instances
+			(project "phase-frequency_detector"
+				(path "/cdfb07af-801b-44ba-8c30-d021a6ad3039/00000000-0000-0000-0000-0000620090fe"
+					(reference "R28")
 					(unit 1)
 				)
 			)
