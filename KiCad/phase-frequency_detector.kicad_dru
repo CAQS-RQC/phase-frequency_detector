@@ -8,20 +8,30 @@
 # A.hasNetclass('RF_50R').
 
 (rule "RF 50R width"
-    (condition "A.Type == 'Track' && (A.NetName == 'Net-(J1-In)' || A.NetName == 'Net-(J2-In)' || A.NetName == 'Net-(JP1-B)' || A.NetName == 'Div_out' || A.NetName == 'Net-(U1-R)' || A.NetName == 'Net-(U1-V)' || A.NetName == 'Net-(U6-IN)' || A.NetName == 'Net-(U10-IN)')")
+    (condition "A.Type == 'Track' && (A.NetName == 'Net-(J1-In)' || A.NetName == 'Net-(J2-In)' || A.NetName == 'Net-(JP1-B)' || A.NetName == 'Div_out' || A.NetName == 'Net-(U1-R)' || A.NetName == 'Net-(U1-V)' || A.NetName == 'Net-(U6-IN)' || A.NetName == 'Net-(U10-IN)' || A.NetName == 'Net-(J3-In)' || A.NetName == 'Net-(J6-In)')")
     (constraint track_width (min 1.1mm) (opt 1.1mm) (max 1.1mm))
 )
 
 # Taper into fine-pitch pins: HMC439 QSOP at 0.635 mm pitch, HMC365 SOIC at
 # 1.27 mm. Keep the thin section as short as you can.
 (rule "RF 50R taper at footprints"
-    (condition "A.Type == 'Track' && (A.NetName == 'Net-(J1-In)' || A.NetName == 'Net-(J2-In)' || A.NetName == 'Net-(JP1-B)' || A.NetName == 'Div_out' || A.NetName == 'Net-(U1-R)' || A.NetName == 'Net-(U1-V)' || A.NetName == 'Net-(U6-IN)' || A.NetName == 'Net-(U10-IN)') && A.intersectsCourtyard('*')")
+    (condition "A.Type == 'Track' && (A.NetName == 'Net-(J1-In)' || A.NetName == 'Net-(J2-In)' || A.NetName == 'Net-(JP1-B)' || A.NetName == 'Div_out' || A.NetName == 'Net-(U1-R)' || A.NetName == 'Net-(U1-V)' || A.NetName == 'Net-(U6-IN)' || A.NetName == 'Net-(U10-IN)' || A.NetName == 'Net-(J3-In)' || A.NetName == 'Net-(J6-In)') && A.intersectsCourtyard('*')")
     (constraint track_width (min 0.25mm) (opt 1.1mm) (max 1.1mm))
 )
 
 # Coplanar gap: the GND pour comes in to 0.2 mm from RF copper (tracks and pads),
 # on both copper layers.
 (rule "RF 50R gap to GND pour"
-    (condition "(A.NetName == 'Net-(J1-In)' || A.NetName == 'Net-(J2-In)' || A.NetName == 'Net-(JP1-B)' || A.NetName == 'Div_out' || A.NetName == 'Net-(U1-R)' || A.NetName == 'Net-(U1-V)' || A.NetName == 'Net-(U6-IN)' || A.NetName == 'Net-(U10-IN)') && B.Type == 'Zone' && B.NetName == 'GND'")
+    (condition "(A.NetName == 'Net-(J1-In)' || A.NetName == 'Net-(J2-In)' || A.NetName == 'Net-(JP1-B)' || A.NetName == 'Div_out' || A.NetName == 'Net-(U1-R)' || A.NetName == 'Net-(U1-V)' || A.NetName == 'Net-(U6-IN)' || A.NetName == 'Net-(U10-IN)' || A.NetName == 'Net-(J3-In)' || A.NetName == 'Net-(J6-In)') && B.Type == 'Zone' && B.NetName == 'GND'")
     (constraint clearance (min 0.2mm))
+)
+
+# Solder mask opening on RF tracks: 0.6 mm expansion past each track edge. That
+# exposes the 0.2 mm gap, part of the GND pour and the fence vias. The rule only
+# sets the size of the opening. Each track still needs "Solder mask" ticked in
+# the Properties panel. The resulting "mask aperture bridges items with
+# different nets" errors (RF track and GND via) are expected: exclude them in DRC.
+(rule "RF 50R solder mask expansion"
+    (condition "A.Type == 'Track' && (A.NetName == 'Net-(J1-In)' || A.NetName == 'Net-(J2-In)' || A.NetName == 'Net-(JP1-B)' || A.NetName == 'Div_out' || A.NetName == 'Net-(U1-R)' || A.NetName == 'Net-(U1-V)' || A.NetName == 'Net-(U6-IN)' || A.NetName == 'Net-(U10-IN)' || A.NetName == 'Net-(J3-In)' || A.NetName == 'Net-(J6-In)')")
+    (constraint solder_mask_expansion (opt 0.6mm))
 )
