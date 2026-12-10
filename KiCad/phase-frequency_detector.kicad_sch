@@ -4267,7 +4267,7 @@
 				)
 			)
 		)
-		(property "Footprint" "footprints:QSOP-16_3.9x4.9mm_P0.635mm_EP_2.3mmx1.75mm_DNF"
+		(property "Footprint" "footprints:QSOP-16_3.9x4.9mm_P0.635mm_EP_2.3mmx1.75mm"
 			(at 82.55 152.4 0)
 			(hide yes)
 			(show_name no)
