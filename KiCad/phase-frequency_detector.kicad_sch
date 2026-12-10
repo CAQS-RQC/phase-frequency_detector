@@ -950,184 +950,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Jumper:SolderJumper_2_Open"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom no)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "JP"
-				(at 0 2.032 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "SolderJumper_2_Open"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 -7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Solder Jumper, 2-pole, open"
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "solder jumper SPST"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "SolderJumper*Open*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "SolderJumper_2_Open_0_1"
-				(polyline
-					(pts
-						(xy -0.254 1.016) (xy -0.254 -1.016)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -0.254 -1.016)
-					(mid -1.2656 0)
-					(end -0.254 1.016)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(arc
-					(start 0.254 1.016)
-					(mid 1.2656 0)
-					(end 0.254 -1.016)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.254 1.016) (xy 0.254 -1.016)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "SolderJumper_2_Open_1_1"
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 3.81)
-					(name "B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Linear-Technology:ADA4896-2ARMZ"
 			(pin_names
 				(offset 0.254)
@@ -2532,7 +2354,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 27.94) (xy 114.3 40.64)
+			(xy 114.3 30.48) (xy 114.3 40.64)
 		)
 		(stroke
 			(width 0)
@@ -2592,7 +2414,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 27.94) (xy 55.88 27.94)
+			(xy 38.1 30.48) (xy 59.69 30.48)
 		)
 		(stroke
 			(width 0)
@@ -2812,7 +2634,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 27.94) (xy 132.08 27.94)
+			(xy 114.3 30.48) (xy 133.35 30.48)
 		)
 		(stroke
 			(width 0)
@@ -3302,7 +3124,7 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 27.94) (xy 83.82 27.94)
+			(xy 64.77 30.48) (xy 83.82 30.48)
 		)
 		(stroke
 			(width 0)
@@ -3322,7 +3144,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 27.94) (xy 83.82 45.72)
+			(xy 83.82 30.48) (xy 83.82 45.72)
 		)
 		(stroke
 			(width 0)
@@ -3642,7 +3464,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 27.94) (xy 38.1 40.64)
+			(xy 38.1 30.48) (xy 38.1 40.64)
 		)
 		(stroke
 			(width 0)
@@ -3702,7 +3524,7 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 27.94) (xy 160.02 27.94)
+			(xy 138.43 30.48) (xy 160.02 30.48)
 		)
 		(stroke
 			(width 0)
@@ -3862,7 +3684,7 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 27.94) (xy 160.02 45.72)
+			(xy 160.02 30.48) (xy 160.02 45.72)
 		)
 		(stroke
 			(width 0)
@@ -8873,17 +8695,6 @@
 				)
 			)
 		)
-		(property "Sim.Enable" "0"
-			(at -64.77 -29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(instances
 			(project "phase-frequency_detector"
 				(path "/cdfb07af-801b-44ba-8c30-d021a6ad3039"
@@ -8980,17 +8791,6 @@
 				)
 			)
 		)
-		(property "Sim.Enable" "0"
-			(at -33.02 -29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(instances
 			(project "phase-frequency_detector"
 				(path "/cdfb07af-801b-44ba-8c30-d021a6ad3039"
@@ -9077,17 +8877,6 @@
 			)
 		)
 		(property "PN" ""
-			(at -48.26 -16.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Enable" "0"
 			(at -48.26 -16.51 0)
 			(hide yes)
 			(show_name no)
@@ -10697,95 +10486,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Jumper:SolderJumper_2_Open")
-		(at 137.16 27.94 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "42ea854f-bfb0-4e48-9318-5ae652113e6c")
-		(property "Reference" "JP2"
-			(at 133.35 26.67 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "no_divider"
-			(at 135.89 30.48 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
-			(at 137.16 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 137.16 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 137.16 27.94 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Config" "DNF"
-			(at 137.16 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8d6d7f78-59b1-448d-93af-1140f530cced")
-		)
-		(pin "2"
-			(uuid "1726b3cb-b5f4-4659-ad05-9ccecd02134e")
-		)
-		(instances
-			(project "phase-frequency_detector"
-				(path "/cdfb07af-801b-44ba-8c30-d021a6ad3039"
-					(reference "JP2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C_Small")
 		(at 167.64 55.88 180)
 		(unit 1)
@@ -10882,6 +10582,86 @@
 			(project "phase-frequency_detector"
 				(path "/cdfb07af-801b-44ba-8c30-d021a6ad3039"
 					(reference "C42")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 62.23 30.48 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "977b6fd6-8081-4900-bfbc-1eda0a5a3380")
+		(property "Reference" "JP1"
+			(at 62.23 25.4 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "0R"
+			(at 62.23 27.94 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 62.23 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 62.23 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 62.23 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "501d377c-6c68-4769-b64d-34d3ccc7d920")
+		)
+		(pin "1"
+			(uuid "39f43621-bf6c-48f5-88e2-3ea5689afd88")
+		)
+		(instances
+			(project "phase-frequency_detector"
+				(path "/cdfb07af-801b-44ba-8c30-d021a6ad3039"
+					(reference "JP1")
 					(unit 1)
 				)
 			)
@@ -10991,8 +10771,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Jumper:SolderJumper_2_Open")
-		(at 60.96 27.94 0)
+		(lib_id "Device:R_Small")
+		(at 135.89 30.48 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11000,9 +10780,20 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "c67c3e8b-caa9-468b-bd91-6831124712be")
-		(property "Reference" "JP1"
-			(at 57.15 26.67 0)
+		(fields_autoplaced yes)
+		(uuid "c988f39a-1adf-4b81-9158-29d6f811464c")
+		(property "Reference" "JP2"
+			(at 135.89 25.4 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "0R"
+			(at 135.89 27.94 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11011,18 +10802,8 @@
 				)
 			)
 		)
-		(property "Value" "no_divider"
-			(at 59.69 30.48 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
-			(at 60.96 27.94 0)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 135.89 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11033,7 +10814,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 60.96 27.94 0)
+			(at 135.89 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11043,18 +10824,8 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 60.96 27.94 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Config" "DNF"
-			(at 60.96 27.94 0)
+		(property "Description" "Resistor, small symbol"
+			(at 135.89 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11063,17 +10834,17 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "1"
-			(uuid "51904685-2713-4b02-9f71-6091a081f8e4")
 		)
 		(pin "2"
-			(uuid "e9e8b7d5-dad5-42b8-bbf2-56a2ce6d6e08")
+			(uuid "8ca7b7cd-b9b5-4e5a-ad0e-b9cd28d55854")
+		)
+		(pin "1"
+			(uuid "a24ae0eb-594a-432a-8b72-254b2148f219")
 		)
 		(instances
 			(project "phase-frequency_detector"
 				(path "/cdfb07af-801b-44ba-8c30-d021a6ad3039"
-					(reference "JP1")
+					(reference "JP2")
 					(unit 1)
 				)
 			)
