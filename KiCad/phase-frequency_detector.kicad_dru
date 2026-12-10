@@ -1,0 +1,27 @@
+(version 1)
+
+# --- RF 50 ohm lines (grounded coplanar waveguide) ----------------------------
+# W = 1.1 mm, S = 0.2 mm to the GND pour, over 1.51 mm FR4 with solid GND below.
+# RF nets to be added 1 by 1 by hand for now.
+###
+# If an RF_50R net class exists, these conditions can become
+# A.hasNetclass('RF_50R').
+
+(rule "RF 50R width"
+    (condition "A.Type == 'Track' && (A.NetName == 'Net-(J1-In)' || A.NetName == 'Net-(J2-In)' || A.NetName == 'Net-(JP1-B)' || A.NetName == 'Div_out' || A.NetName == 'Net-(U1-R)' || A.NetName == 'Net-(U1-V)' || A.NetName == 'Net-(U6-IN)' || A.NetName == 'Net-(U10-IN)')")
+    (constraint track_width (min 1.1mm) (opt 1.1mm) (max 1.1mm))
+)
+
+# Taper into fine-pitch pins: HMC439 QSOP at 0.635 mm pitch, HMC365 SOIC at
+# 1.27 mm. Keep the thin section as short as you can.
+(rule "RF 50R taper at footprints"
+    (condition "A.Type == 'Track' && (A.NetName == 'Net-(J1-In)' || A.NetName == 'Net-(J2-In)' || A.NetName == 'Net-(JP1-B)' || A.NetName == 'Div_out' || A.NetName == 'Net-(U1-R)' || A.NetName == 'Net-(U1-V)' || A.NetName == 'Net-(U6-IN)' || A.NetName == 'Net-(U10-IN)') && A.intersectsCourtyard('*')")
+    (constraint track_width (min 0.25mm) (opt 1.1mm) (max 1.1mm))
+)
+
+# Coplanar gap: the GND pour comes in to 0.2 mm from RF copper (tracks and pads),
+# on both copper layers.
+(rule "RF 50R gap to GND pour"
+    (condition "(A.NetName == 'Net-(J1-In)' || A.NetName == 'Net-(J2-In)' || A.NetName == 'Net-(JP1-B)' || A.NetName == 'Div_out' || A.NetName == 'Net-(U1-R)' || A.NetName == 'Net-(U1-V)' || A.NetName == 'Net-(U6-IN)' || A.NetName == 'Net-(U10-IN)') && B.Type == 'Zone' && B.NetName == 'GND'")
+    (constraint clearance (min 0.2mm))
+)
