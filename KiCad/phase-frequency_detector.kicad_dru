@@ -35,3 +35,11 @@
     (condition "A.Type == 'Track' && (A.NetName == 'Net-(J1-In)' || A.NetName == 'Net-(J2-In)' || A.NetName == 'Net-(U6-OUT)' || A.NetName == 'Div_out' || A.NetName == 'Net-(U1-R)' || A.NetName == 'Net-(U1-V)' || A.NetName == 'Net-(U6-IN)' || A.NetName == 'Net-(U10-IN)' || A.NetName == 'Net-(J3-In)' || A.NetName == 'Net-(J6-In)')")
     (constraint solder_mask_expansion (opt 0.6mm))
 )
+
+# RF connectors: J1 (REF), J2 (IN), J3 (Error_Out), J6 (Fast_Out).
+# Every pad (ground pegs and centre pin) joins the pours solid, with no thermal
+# spokes, so the return current has the shortest, lowest-inductance path.
+(rule "RF connectors solid to pours"
+    (condition "A.Type == 'Pad' && (A.memberOfFootprint('J1') || A.memberOfFootprint('J2') || A.memberOfFootprint('J3') || A.memberOfFootprint('J6'))")
+    (constraint zone_connection solid)
+)
