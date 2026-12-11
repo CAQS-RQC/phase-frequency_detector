@@ -15975,7 +15975,7 @@
 			(uuid "29789044-c717-4718-af32-0f3f7918b642")
 		)
 		(embedded_fonts no)
-		(model "${KISYS3DMOD}/Package_SO.3dshapes/QSOP-16_3.9x4.9mm_P0.635mm.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/QSOP-16_3.9x4.9mm_P0.635mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
