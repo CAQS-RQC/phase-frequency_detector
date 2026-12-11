@@ -3958,7 +3958,7 @@
 				)
 			)
 		)
-		(property "MFN" "KEMET"
+		(property "MFN" "Murata"
 			(at 153.67 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -3969,7 +3969,7 @@
 				)
 			)
 		)
-		(property "PN" "C0603X102K4RACAUTO"
+		(property "PN" "GCM1885C1H102JA16D"
 			(at 153.67 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -4061,7 +4061,7 @@
 				)
 			)
 		)
-		(property "MFN" "ROHM Semiconductor"
+		(property "MFN" "Yageo"
 			(at 162.56 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -4072,7 +4072,7 @@
 				)
 			)
 		)
-		(property "PN" "SDR03EZPF4R70"
+		(property "PN" "RC0603FR-074R7L"
 			(at 162.56 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -4175,7 +4175,7 @@
 				)
 			)
 		)
-		(property "PN" "RC0603FR-13200RL"
+		(property "PN" "RC0603FR-07200RL"
 			(at 157.48 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -4278,7 +4278,7 @@
 				)
 			)
 		)
-		(property "PN" "RC0603FR-13200RL"
+		(property "PN" "RC0603FR-07200RL"
 			(at 191.77 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -4524,7 +4524,7 @@
 				)
 			)
 		)
-		(property "MFN" "KEMET"
+		(property "MFN" "Murata"
 			(at 196.85 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -4535,7 +4535,7 @@
 				)
 			)
 		)
-		(property "PN" "C0603C104K5RAC3121"
+		(property "PN" "GCM188R71H104KA57D"
 			(at 196.85 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -4703,7 +4703,7 @@
 				)
 			)
 		)
-		(property "MFN" "KEMET"
+		(property "MFN" "Murata"
 			(at 186.69 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -4714,7 +4714,7 @@
 				)
 			)
 		)
-		(property "PN" "C0603C104K5RAC3121"
+		(property "PN" "GCM188R71H104KA57D"
 			(at 186.69 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -4806,7 +4806,7 @@
 				)
 			)
 		)
-		(property "MFN" "KEMET"
+		(property "MFN" "Murata"
 			(at 80.01 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -4817,7 +4817,7 @@
 				)
 			)
 		)
-		(property "PN" "C0603C104K5RAC3121"
+		(property "PN" "GCM188R71H104KA57D"
 			(at 80.01 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -5027,7 +5027,7 @@
 				)
 			)
 		)
-		(property "MFN" "Panasonic"
+		(property "MFN" "Yageo"
 			(at 93.98 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -5038,7 +5038,7 @@
 				)
 			)
 		)
-		(property "PN" "ERJ-3GEYJ103V"
+		(property "PN" "RC0603FR-0710KL"
 			(at 93.98 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -5424,7 +5424,7 @@
 				)
 			)
 		)
-		(property "MFN" "KEMET"
+		(property "MFN" "Murata"
 			(at 113.03 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -5435,7 +5435,7 @@
 				)
 			)
 		)
-		(property "PN" "C0603C104K5RAC3121"
+		(property "PN" "GCM188R71H104KA57D"
 			(at 113.03 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -5604,7 +5604,7 @@
 				)
 			)
 		)
-		(property "MFN" "KEMET"
+		(property "MFN" "Murata"
 			(at 130.81 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -5615,7 +5615,7 @@
 				)
 			)
 		)
-		(property "PN" "C0603C104K5RAC3121"
+		(property "PN" "GCM188R71H104KA57D"
 			(at 130.81 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -5869,7 +5869,7 @@
 				)
 			)
 		)
-		(property "PN" "RC0603FR-13200RL"
+		(property "PN" "RC0603FR-07200RL"
 			(at 40.64 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -5969,7 +5969,7 @@
 				)
 			)
 		)
-		(property "PN" "RC0603FR-13200RL"
+		(property "PN" "RC0603FR-07200RL"
 			(at 64.77 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -6060,7 +6060,7 @@
 				)
 			)
 		)
-		(property "MFN" "Vishay / Vitramon"
+		(property "MFN" "Murata"
 			(at 97.79 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -6071,7 +6071,7 @@
 				)
 			)
 		)
-		(property "PN" "VJ0603A150JXBAC"
+		(property "PN" "GCM1885C1H150JA16D"
 			(at 97.79 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -6250,7 +6250,7 @@
 				)
 			)
 		)
-		(property "PN" "RC0603FR-13200RL"
+		(property "PN" "RC0603FR-07200RL"
 			(at 85.09 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -6353,7 +6353,7 @@
 				)
 			)
 		)
-		(property "PN" "RC0603FR-13200RL"
+		(property "PN" "RC0603FR-07200RL"
 			(at 97.79 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -6731,7 +6731,7 @@
 				)
 			)
 		)
-		(property "MFN" "Vishay / Dale"
+		(property "MFN" "Yageo"
 			(at 226.06 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -6742,7 +6742,7 @@
 				)
 			)
 		)
-		(property "PN" "CRCW121049R9FKEA"
+		(property "PN" "RC1210FR-0749R9L"
 			(at 226.06 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -7028,7 +7028,7 @@
 				)
 			)
 		)
-		(property "MFN" "Linx Technologies"
+		(property "MFN" "Amphenol RF"
 			(at 247.65 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -7039,7 +7039,7 @@
 				)
 			)
 		)
-		(property "PN" "CONBNC002"
+		(property "PN" "B6252HB-NPP3G-50"
 			(at 247.65 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -7208,7 +7208,7 @@
 				)
 			)
 		)
-		(property "MFN" "KEMET"
+		(property "MFN" "Murata"
 			(at 63.5 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -7219,7 +7219,7 @@
 				)
 			)
 		)
-		(property "PN" "C0603C104K5RAC3121"
+		(property "PN" "GCM188R71H104KA57D"
 			(at 63.5 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -7387,7 +7387,7 @@
 				)
 			)
 		)
-		(property "MFN" "KEMET"
+		(property "MFN" "Murata"
 			(at 53.34 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -7398,7 +7398,7 @@
 				)
 			)
 		)
-		(property "PN" "C0603C104K5RAC3121"
+		(property "PN" "GCM188R71H104KA57D"
 			(at 53.34 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -7501,7 +7501,7 @@
 				)
 			)
 		)
-		(property "PN" "AC0603FR-0720RL"
+		(property "PN" "RC0603FR-0720RL"
 			(at 31.75 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -8145,7 +8145,7 @@
 				)
 			)
 		)
-		(property "MFN" "Panasonic"
+		(property "MFN" "Yageo"
 			(at 97.79 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -8156,7 +8156,7 @@
 				)
 			)
 		)
-		(property "PN" "ERJ-3GEYJ103V"
+		(property "PN" "RC0603FR-0710KL"
 			(at 97.79 118.11 0)
 			(hide yes)
 			(show_name no)
