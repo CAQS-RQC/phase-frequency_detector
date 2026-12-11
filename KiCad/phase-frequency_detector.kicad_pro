@@ -375,10 +375,6 @@
           ""
         ],
         [
-          "solder_mask_bridge|210000000|68500000|9f559771-8648-44ab-9794-fec50aca8684|d6fffb36-2016-4091-9296-8566362aab5c",
-          ""
-        ],
-        [
           "solder_mask_bridge|211029431|68467995|d6fffb36-2016-4091-9296-8566362aab5c|00000000-0000-0000-0000-00005fbc3c55",
           ""
         ],
@@ -443,27 +439,7 @@
           ""
         ],
         [
-          "solder_mask_bridge|221000000|66825000|00000000-0000-0000-0000-000061e61e24|b887bcaf-ad96-40f0-95cf-6015596017bd",
-          ""
-        ],
-        [
           "solder_mask_bridge|221236626|82538374|7370e4e5-cc8c-4d4f-9631-ee68cc95ee52|00000000-0000-0000-0000-00005fbc3c55",
-          ""
-        ],
-        [
-          "solder_mask_bridge|221700000|65025000|00000000-0000-0000-0000-000061e61df3|e82f4200-0480-4fe3-a15b-c0e31e1d6b7a",
-          ""
-        ],
-        [
-          "solder_mask_bridge|222300000|65025000|00000000-0000-0000-0000-000061e61e24|e82f4200-0480-4fe3-a15b-c0e31e1d6b7a",
-          ""
-        ],
-        [
-          "solder_mask_bridge|223200000|65025000|00000000-0000-0000-0000-000061e61df5|e82f4200-0480-4fe3-a15b-c0e31e1d6b7a",
-          ""
-        ],
-        [
-          "solder_mask_bridge|223300000|65025000|00000000-0000-0000-0000-000061e61e26|e82f4200-0480-4fe3-a15b-c0e31e1d6b7a",
           ""
         ]
       ],
@@ -979,7 +955,7 @@
       "method": 0,
       "sort_order": 0
     },
-    "bom_export_filename": "${PROJECTNAME}.csv",
+    "bom_export_filename": "FabOutputs/${PROJECTNAME}.csv",
     "bom_fmt_presets": [],
     "bom_fmt_settings": {
       "field_delimiter": ",",
@@ -1022,25 +998,25 @@
           "group_by": true,
           "label": "Exclude from BOM",
           "name": "${EXCLUDE_FROM_BOM}",
-          "show": true
+          "show": false
         },
         {
           "group_by": true,
           "label": "Exclude from Board",
           "name": "${EXCLUDE_FROM_BOARD}",
-          "show": true
+          "show": false
         },
         {
-          "group_by": true,
+          "group_by": false,
           "label": "Exclude from Simulation",
           "name": "${EXCLUDE_FROM_SIM}",
-          "show": true
+          "show": false
         },
         {
-          "group_by": true,
+          "group_by": false,
           "label": "Exclude from Position Files",
           "name": "${EXCLUDE_FROM_POS_FILES}",
-          "show": true
+          "show": false
         },
         {
           "group_by": true,
@@ -1052,13 +1028,61 @@
           "group_by": false,
           "label": "Datasheet",
           "name": "Datasheet",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Device",
+          "name": "Sim.Device",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Pins",
+          "name": "Sim.Pins",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Type",
+          "name": "Sim.Type",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "PN",
+          "name": "PN",
           "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Description",
+          "name": "Description",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MFN",
+          "name": "MFN",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "#",
+          "name": "${ITEM_NUMBER}",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Config",
+          "name": "Config",
+          "show": false
         }
       ],
       "filter_string": "",
       "group_symbols": true,
       "include_excluded_from_bom": true,
-      "name": "Default Editing",
+      "name": "",
       "sort_asc": true,
       "sort_field": "Reference"
     },
