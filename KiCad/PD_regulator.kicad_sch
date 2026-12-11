@@ -6464,7 +6464,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "00000000-0000-0000-0000-000062036f58")
 		(property "Reference" "C38"
 			(at 240.284 64.262 0)
