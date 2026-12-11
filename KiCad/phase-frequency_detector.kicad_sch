@@ -8610,7 +8610,7 @@
 	)
 	(symbol
 		(lib_id "Custom_logos:Logo_APQ")
-		(at -64.77 -29.21 0)
+		(at 226.06 177.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim yes)
@@ -8620,7 +8620,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005fcf22f6")
 		(property "Reference" "LOGO1"
-			(at -58.42 -36.195 0)
+			(at 232.41 170.815 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8631,7 +8631,7 @@
 			)
 		)
 		(property "Value" "Logo_APQ"
-			(at -58.42 -22.86 0)
+			(at 232.41 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8642,7 +8642,7 @@
 			)
 		)
 		(property "Footprint" "footprints:APQ-Logo"
-			(at -57.15 -29.21 0)
+			(at 233.68 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8653,7 +8653,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at -57.15 -29.21 0)
+			(at 233.68 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8664,7 +8664,7 @@
 			)
 		)
 		(property "Description" ""
-			(at -64.77 -29.21 0)
+			(at 226.06 177.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8674,7 +8674,7 @@
 			)
 		)
 		(property "MFN" ""
-			(at -64.77 -29.21 0)
+			(at 226.06 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8685,7 +8685,7 @@
 			)
 		)
 		(property "PN" ""
-			(at -64.77 -29.21 0)
+			(at 226.06 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8706,7 +8706,7 @@
 	)
 	(symbol
 		(lib_id "Graphic:Logo_Open_Hardware_Small")
-		(at -33.02 -29.21 0)
+		(at 276.86 173.99 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim yes)
@@ -8716,7 +8716,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005fcf2ea0")
 		(property "Reference" "LOGO2"
-			(at -33.02 -36.195 0)
+			(at 276.86 167.005 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8727,7 +8727,7 @@
 			)
 		)
 		(property "Value" "Logo_Open_Hardware_Small"
-			(at -33.02 -23.495 0)
+			(at 276.86 179.705 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8738,7 +8738,7 @@
 			)
 		)
 		(property "Footprint" "Symbol:OSHW-Logo_5.7x6mm_SilkScreen"
-			(at -33.02 -29.21 0)
+			(at 276.86 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8749,7 +8749,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at -33.02 -29.21 0)
+			(at 276.86 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8760,7 +8760,7 @@
 			)
 		)
 		(property "Description" ""
-			(at -33.02 -29.21 0)
+			(at 276.86 173.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8770,7 +8770,7 @@
 			)
 		)
 		(property "MFN" ""
-			(at -33.02 -29.21 0)
+			(at 276.86 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8781,7 +8781,7 @@
 			)
 		)
 		(property "PN" ""
-			(at -33.02 -29.21 0)
+			(at 276.86 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8802,7 +8802,7 @@
 	)
 	(symbol
 		(lib_id "Custom_logos:Logo_RoHS")
-		(at -48.26 -16.51 0)
+		(at 247.65 177.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim yes)
@@ -8812,7 +8812,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005fcf35f8")
 		(property "Reference" "LOGO3"
-			(at -41.91 -23.495 0)
+			(at 254 170.815 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8823,7 +8823,7 @@
 			)
 		)
 		(property "Value" "Logo_ROHS"
-			(at -41.91 -10.16 0)
+			(at 254 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8834,7 +8834,7 @@
 			)
 		)
 		(property "Footprint" "Symbol:RoHS-Logo_6mm_SilkScreen"
-			(at -40.64 -16.51 0)
+			(at 255.27 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8845,7 +8845,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at -40.64 -16.51 0)
+			(at 255.27 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8856,7 +8856,7 @@
 			)
 		)
 		(property "Description" ""
-			(at -48.26 -16.51 0)
+			(at 247.65 177.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8866,7 +8866,7 @@
 			)
 		)
 		(property "MFN" ""
-			(at -48.26 -16.51 0)
+			(at 247.65 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8877,7 +8877,7 @@
 			)
 		)
 		(property "PN" ""
-			(at -48.26 -16.51 0)
+			(at 247.65 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
