@@ -5077,7 +5077,7 @@
 				)
 			)
 		)
-		(property "PN" "GCM188R71H104KA57D"
+		(property "PN" "GCM188R71H104KA57J"
 			(at 95.25 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -6478,7 +6478,7 @@
 				)
 			)
 		)
-		(property "PN" "GCM188R71H104KA57D"
+		(property "PN" "GCM188R71H104KA57J"
 			(at 214.63 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -6656,7 +6656,7 @@
 				)
 			)
 		)
-		(property "PN" "GCM188R71H104KA57D"
+		(property "PN" "GCM188R71H104KA57J"
 			(at 214.63 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -9641,7 +9641,7 @@
 				)
 			)
 		)
-		(property "PN" "GCM188R71H104KA57D"
+		(property "PN" "GCM188R71H104KA57J"
 			(at 99.06 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -11123,7 +11123,7 @@
 				)
 			)
 		)
-		(property "PN" "GCM188R71H104KA57D"
+		(property "PN" "GCM188R71H104KA57J"
 			(at 175.26 38.1 0)
 			(hide yes)
 			(show_name no)
