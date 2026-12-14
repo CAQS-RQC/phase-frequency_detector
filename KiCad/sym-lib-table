@@ -1,5 +1,6 @@
 (sym_lib_table
-  (version 7)
-  (lib (name "Linear-Technology")(type "KiCad")(uri "${KIPRJMOD}/libraries/Linear Technology.kicad_sym")(options "")(descr ""))
-  (lib (name "Custom_logos")(type "KiCad")(uri "${KIPRJMOD}/libraries/Custom_logos.kicad_sym")(options "")(descr ""))
+	(version 7)
+	(lib (name "Linear-Technology") (type "KiCad") (uri "${KIPRJMOD}/libraries/Linear Technology.kicad_sym") (options "") (descr ""))
+	(lib (name "Custom_logos") (type "KiCad") (uri "${KIPRJMOD}/libraries/Custom_logos.kicad_sym") (options "") (descr ""))
+	(lib (name "RQC") (type "KiCad") (uri "${KIPRJMOD}/libraries/RQC.kicad_sym") (options "") (descr ""))
 )

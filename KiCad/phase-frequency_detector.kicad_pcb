@@ -144,7 +144,7 @@
 		(property "Reference" "C2"
 			(at 0.525 -2.165 0)
 			(layer "F.SilkS")
-			(uuid "9c83eb47-1d9e-4509-93d3-b5422b252cbc")
+			(uuid "fb6e5efa-a442-4c79-897c-0c5f55a8c37e")
 			(effects
 				(font
 					(size 1 1)
@@ -155,7 +155,7 @@
 		(property "Value" "100p"
 			(at 0 1.43 0)
 			(layer "F.Fab")
-			(uuid "cd8b3300-8efc-458f-a0a6-3422c59a627f")
+			(uuid "0efdc8c0-5a26-4ad7-bddf-939516a4f825")
 			(effects
 				(font
 					(size 1 1)
@@ -167,25 +167,25 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3fe14ac4-05fa-4d9b-8926-d202b198ddbd")
+			(uuid "81e826e9-f5ee-4739-82d7-d998fb58f8ab")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "388924a3-090f-4a24-ac9e-1f5f110a895e")
+			(uuid "6acc9c93-dbd1-41a9-8eae-8f8d2bf4b6b7")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "PN" "CGJ3E2C0G2A101J080AA"
+		(property "PN" "GCM1885C1H101JA16D"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -197,12 +197,12 @@
 				)
 			)
 		)
-		(property "MFN" "TDK"
+		(property "MFN" "Murata"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9c941479-5561-4303-8597-d5dfd28a9b78")
+			(uuid "306e204f-d5e4-42c7-abe2-0082ddaf05a2")
 			(effects
 				(font
 					(size 1 1)
@@ -315,7 +315,7 @@
 		(property "Reference" "C5"
 			(at 0.5 -1.6 0)
 			(layer "F.SilkS")
-			(uuid "b6e2be86-5a66-4964-80ad-0a1c6317c1ba")
+			(uuid "e5d910cb-11f8-4e2d-9b32-57e83730ac6b")
 			(effects
 				(font
 					(size 1 1)
@@ -326,7 +326,7 @@
 		(property "Value" "1n"
 			(at 0 1.43 0)
 			(layer "F.Fab")
-			(uuid "9e06fcd0-90f6-42b1-8fff-edc51be10a3a")
+			(uuid "52ac144d-7973-41d4-b2c9-b63914303673")
 			(effects
 				(font
 					(size 1 1)
@@ -338,29 +338,29 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ee7203d4-1322-4446-ac4b-4001a6e879c2")
+			(uuid "bd1db760-d0f2-49bd-98ef-b7bdd1bf440c")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3f081429-f267-4809-a435-905ea84f2a66")
+			(uuid "2421fde2-6dec-420c-8f20-7b36ccd8655e")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "MFN" "KEMET"
+		(property "PN" "GCM1885C1H102JA16D"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "646800d7-335c-4648-81fe-11249e7c41d3")
+			(uuid "4f78ce6d-b2e3-46a6-81b9-f79fccbfd0d4")
 			(effects
 				(font
 					(size 1 1)
@@ -368,11 +368,12 @@
 				)
 			)
 		)
-		(property "PN" "C0603X102K4RACAUTO"
+		(property "MFN" "Murata"
 			(at 0 0 0)
+			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4f78ce6d-b2e3-46a6-81b9-f79fccbfd0d4")
+			(uuid "8e52dff7-7aab-48d6-887b-25d59c25bb39")
 			(effects
 				(font
 					(size 1 1)
@@ -485,7 +486,7 @@
 		(property "Reference" "C6"
 			(at 1.4 -1.8 180)
 			(layer "F.SilkS")
-			(uuid "37d6f883-4837-43b4-a1df-b3588dc05baf")
+			(uuid "77bb97bc-a7d0-43b9-8980-f60a31390900")
 			(effects
 				(font
 					(size 1 1)
@@ -496,7 +497,7 @@
 		(property "Value" "1n"
 			(at 0 1.43 90)
 			(layer "F.Fab")
-			(uuid "26fb0a08-ee3c-44cc-b25c-a564170b1f35")
+			(uuid "c1233376-4f96-437e-8aa0-8f827026b464")
 			(effects
 				(font
 					(size 1 1)
@@ -508,29 +509,29 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "50df6597-6e35-462b-a933-554cbe3b8438")
+			(uuid "66d4b058-0364-40e2-bfc0-f640a4e8b2d5")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "88d135af-ba25-487a-9a23-55780faf3021")
+			(uuid "dfb269cd-1de5-4d6a-964f-c5fc3277f33c")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "MFN" "KEMET"
+		(property "PN" "GCM1885C1H102JA16D"
 			(at 264.6 -127.6 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9113e2c0-19b1-4aa4-9252-2565c92d1ca2")
+			(uuid "39b75b72-7c16-471e-93ee-83e39becf18c")
 			(effects
 				(font
 					(size 1 1)
@@ -538,11 +539,12 @@
 				)
 			)
 		)
-		(property "PN" "C0603X102K4RACAUTO"
-			(at 264.6 -127.6 0)
+		(property "MFN" "Murata"
+			(at 0 0 90)
+			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "39b75b72-7c16-471e-93ee-83e39becf18c")
+			(uuid "69241398-4130-431e-89df-404d1801f097")
 			(effects
 				(font
 					(size 1 1)
@@ -655,7 +657,7 @@
 		(property "Reference" "C9"
 			(at 2.6 0 0)
 			(layer "F.SilkS")
-			(uuid "f873ffc8-e7fe-46f7-9344-b1802a20d32b")
+			(uuid "c5263853-709f-46b8-90cc-98cdff94defa")
 			(effects
 				(font
 					(size 1 1)
@@ -666,7 +668,7 @@
 		(property "Value" "100n"
 			(at 0 1.43 90)
 			(layer "F.Fab")
-			(uuid "37ded6b2-6b77-4c10-91b2-94f8b98db012")
+			(uuid "93b9773f-5c28-4b40-a3d2-caca08e3807b")
 			(effects
 				(font
 					(size 1 1)
@@ -678,29 +680,29 @@
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a8642ad5-da69-489e-9153-bf6e6b050bc8")
+			(uuid "9272e0c1-9442-450a-b64b-307616fda5e8")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7c14bcba-f5ad-4479-ac19-033c65af5f68")
+			(uuid "673f7ac8-9034-4459-bce1-fc4973e006c3")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "MFN" "KEMET"
+		(property "PN" "GCM188R71H104KA57J"
 			(at 116.9 271.7 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3a9a45df-993c-4151-baf2-d3046c715325")
+			(uuid "796a8496-3da8-4d00-9aeb-1ed96c5222d6")
 			(effects
 				(font
 					(size 1 1)
@@ -708,11 +710,12 @@
 				)
 			)
 		)
-		(property "PN" "C0603C104K5RAC3121"
-			(at 116.9 271.7 0)
+		(property "MFN" "Murata"
+			(at 0 0 270)
+			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "796a8496-3da8-4d00-9aeb-1ed96c5222d6")
+			(uuid "56fae1d5-c2cb-4444-8520-95fc039268f8")
 			(effects
 				(font
 					(size 1 1)
@@ -825,7 +828,7 @@
 		(property "Reference" "C10"
 			(at 2.2 -0.1 180)
 			(layer "F.SilkS")
-			(uuid "ee88f76a-b9ba-4291-bfdc-bd056aef0600")
+			(uuid "00c13fa7-3461-4931-b438-0e4646bb6f00")
 			(effects
 				(font
 					(size 1 1)
@@ -836,7 +839,7 @@
 		(property "Value" "1n"
 			(at 0 1.43 90)
 			(layer "F.Fab")
-			(uuid "853a4ce0-7bc3-4460-9cf5-595fc14b4952")
+			(uuid "624220be-de02-4536-99ac-a9b88273e434")
 			(effects
 				(font
 					(size 1 1)
@@ -848,29 +851,29 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e599f9e5-d50b-419f-86f6-4fdb41236de5")
+			(uuid "41b5317b-e426-4c50-bdf9-f5e525be066b")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e27f9d51-3d90-4ba6-83bf-eda26d0b304c")
+			(uuid "542c36ee-23ea-4998-952a-df2ce24e521e")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "MFN" "KEMET"
+		(property "PN" "GCM1885C1H102JA16D"
 			(at 247.2 -115.8 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b56a47d5-135c-4212-a214-c63b17a97e6f")
+			(uuid "5248fdb3-e6dc-45d2-a668-2250b8e90218")
 			(effects
 				(font
 					(size 1 1)
@@ -878,11 +881,12 @@
 				)
 			)
 		)
-		(property "PN" "C0603X102K4RACAUTO"
-			(at 247.2 -115.8 0)
+		(property "MFN" "Murata"
+			(at 0 0 90)
+			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5248fdb3-e6dc-45d2-a668-2250b8e90218")
+			(uuid "ff7330a1-82c0-45ef-a272-6ff4df6cf624")
 			(effects
 				(font
 					(size 1 1)
@@ -995,7 +999,7 @@
 		(property "Reference" "C13"
 			(at 0 -1.43 90)
 			(layer "F.SilkS")
-			(uuid "3165713e-b707-4b2e-abb6-926ab9c00d47")
+			(uuid "9e8a532f-9461-4b6c-a17a-17056f831d17")
 			(effects
 				(font
 					(size 1 1)
@@ -1006,7 +1010,7 @@
 		(property "Value" "15p"
 			(at 0 1.43 90)
 			(layer "F.Fab")
-			(uuid "f0b74d5a-8aeb-4a2c-b2b3-7e29a6f51761")
+			(uuid "e43123af-6587-4edd-bc03-10f2d4a6494b")
 			(effects
 				(font
 					(size 1 1)
@@ -1018,25 +1022,25 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "90e9848c-2926-4d41-842b-cf8c680e5636")
+			(uuid "5dad2b3d-587b-49d3-bf7b-f2cbb84cdd8b")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "573b5bd3-66d5-4e29-9339-82b4dfec9cc0")
+			(uuid "418d820f-ba37-4857-b3cf-4b01dcd28d64")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "PN" "VJ0603A150JXBAC"
+		(property "PN" "GCM1885C1H150JA16D"
 			(at 256.55 -100.85 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1048,12 +1052,12 @@
 				)
 			)
 		)
-		(property "MFN" "Vishay / Vitramon"
+		(property "MFN" "Murata"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7c6592b3-4d8a-4e7d-b190-b06121fa9821")
+			(uuid "efe09024-3f1c-4cc3-b7e7-0b090b05bf21")
 			(effects
 				(font
 					(size 1 1)
@@ -1166,7 +1170,7 @@
 		(property "Reference" "C14"
 			(at 0 -1.43 90)
 			(layer "F.SilkS")
-			(uuid "dbe2c98e-aa9d-49f5-a0ef-26891cf49878")
+			(uuid "dd0885cf-0eb7-45de-ab04-b33b3759f494")
 			(effects
 				(font
 					(size 1 1)
@@ -1177,7 +1181,7 @@
 		(property "Value" "15p"
 			(at 0 1.43 90)
 			(layer "F.Fab")
-			(uuid "26f7129b-e850-45c5-81dc-8528320d3c19")
+			(uuid "10dc21ab-fa2c-45cb-8a35-c855cfb60e4f")
 			(effects
 				(font
 					(size 1 1)
@@ -1189,25 +1193,25 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4d806528-e901-426b-9cbf-f09efff7eab0")
+			(uuid "aac94552-c69a-464e-8020-fea1adc35704")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "49ad0ec1-ddcc-4065-896a-f47d9003f9ed")
+			(uuid "2709ff36-7c53-4f3c-9919-7dd308a897c0")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "PN" "VJ0603A150JXBAC"
+		(property "PN" "GCM1885C1H150JA16D"
 			(at 246.5 -111 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1219,12 +1223,12 @@
 				)
 			)
 		)
-		(property "MFN" "Vishay / Vitramon"
+		(property "MFN" "Murata"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ec7470fb-5fa0-44fa-add6-7a3c6bfb7119")
+			(uuid "1fd5bf63-d2d5-4090-9446-8510d8041de2")
 			(effects
 				(font
 					(size 1 1)
@@ -1337,7 +1341,7 @@
 		(property "Reference" "C15"
 			(at 0 -1.43 90)
 			(layer "F.SilkS")
-			(uuid "e8472223-3612-4399-98ea-85485f9a4e04")
+			(uuid "0ed1a9ec-9876-4819-918a-2fa0745d1e0c")
 			(effects
 				(font
 					(size 1 1)
@@ -1348,7 +1352,7 @@
 		(property "Value" "560p"
 			(at 0 1.43 90)
 			(layer "F.Fab")
-			(uuid "0e39447b-7229-4845-ab16-8b07f7927248")
+			(uuid "b3b033ab-4584-4c59-b58b-653d92a28efe")
 			(effects
 				(font
 					(size 1 1)
@@ -1360,25 +1364,25 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0010bc61-78e2-4e74-97a3-266ca05f61a6")
+			(uuid "bd0eb7a6-adba-4dda-baca-7a4babbb8f24")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f30a5e4b-cd78-47a5-aa55-39b5fc24552b")
+			(uuid "c0480857-adef-4616-b98d-89ce17095c99")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "PN" "VJ0603A561JXAAC"
+		(property "PN" "GCM1885C1H561JA16D"
 			(at 231.2 -94.5 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1390,12 +1394,12 @@
 				)
 			)
 		)
-		(property "MFN" "Vishay / Vitramon"
+		(property "MFN" "Murata"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9a0757e6-5b0d-43ae-80cf-f348e493cc5b")
+			(uuid "852e79c9-9d36-4794-a6a2-7118c6f92838")
 			(effects
 				(font
 					(size 1 1)
@@ -1508,7 +1512,7 @@
 		(property "Reference" "C16"
 			(at 3.25 0 90)
 			(layer "F.SilkS")
-			(uuid "052176d8-4b6b-478a-8c3c-93597f38e603")
+			(uuid "32c0f015-1b9f-4e41-9e43-6f4e52ee09a1")
 			(effects
 				(font
 					(size 1 1)
@@ -1519,7 +1523,7 @@
 		(property "Value" "150p"
 			(at 0 1.43 90)
 			(layer "F.Fab")
-			(uuid "4fb174ca-33c2-4234-9025-000374e8771f")
+			(uuid "1df1f499-a3cf-479c-9e59-df45d206b6a8")
 			(effects
 				(font
 					(size 1 1)
@@ -1531,25 +1535,25 @@
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "72324a3c-4914-4f50-870a-8d8b08ac680e")
+			(uuid "069e7da7-3c21-4528-a7d9-20b56bbf8701")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1f96d654-5fcf-4c8b-9d5c-e0bf618e3b65")
+			(uuid "87c4869a-b48f-4fd6-9e89-0bac06d7d945")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "PN" "VJ0603A151JXBAC"
+		(property "PN" "GCM1885C1H151JA16D"
 			(at 89.25 232.95 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1561,12 +1565,12 @@
 				)
 			)
 		)
-		(property "MFN" "Vishay / Vitramon"
+		(property "MFN" "Murata"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3d9bcb67-1d1d-4792-b618-1c047e53a094")
+			(uuid "9721a76a-2a85-47da-bb2c-4027905dbabb")
 			(effects
 				(font
 					(size 1 1)
@@ -1679,7 +1683,7 @@
 		(property "Reference" "C17"
 			(at 0.15 1.55 90)
 			(layer "F.SilkS")
-			(uuid "27348170-f221-4cab-b768-598e35cbd9a0")
+			(uuid "01af2b9e-5d14-433f-b3c9-6f2fe5499f72")
 			(effects
 				(font
 					(size 1 1)
@@ -1690,7 +1694,7 @@
 		(property "Value" "100n"
 			(at 0 1.43 90)
 			(layer "F.Fab")
-			(uuid "44afaca3-7864-4eea-b5d6-7ecbbe4d8f43")
+			(uuid "b0917af1-ee25-4e98-a6f8-869c63ac56ee")
 			(effects
 				(font
 					(size 1 1)
@@ -1702,29 +1706,29 @@
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b4fe2ce3-2c88-4190-8f51-56126755f41c")
+			(uuid "9ba51d09-e9f1-4922-9694-cf2a4f9ed47c")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3baf1f3e-5135-4447-a747-252f18f632d6")
+			(uuid "788b2bb0-d55c-4d89-a0b9-6d8580fd72f7")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "MFN" "KEMET"
+		(property "PN" "GCM188R71H104KA57J"
 			(at 87.3 243.5 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8e1eb136-e1b2-4b50-b4a4-4d3fa901ae7c")
+			(uuid "5a6c5c44-3c9c-4160-a8e5-16126e308472")
 			(effects
 				(font
 					(size 1 1)
@@ -1732,11 +1736,12 @@
 				)
 			)
 		)
-		(property "PN" "C0603C104K5RAC3121"
-			(at 87.3 243.5 0)
+		(property "MFN" "Murata"
+			(at 0 0 270)
+			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5a6c5c44-3c9c-4160-a8e5-16126e308472")
+			(uuid "d823a1c6-561a-47cc-9aad-8239dc29eba5")
 			(effects
 				(font
 					(size 1 1)
@@ -1849,7 +1854,7 @@
 		(property "Reference" "C18"
 			(at 3.25 0 90)
 			(layer "F.SilkS")
-			(uuid "74f65d30-b2fb-460f-8a5d-347519fcd94f")
+			(uuid "574168c4-986d-4dd6-bc38-500949f2d978")
 			(effects
 				(font
 					(size 1 1)
@@ -1860,7 +1865,7 @@
 		(property "Value" "100n"
 			(at 0 1.43 90)
 			(layer "F.Fab")
-			(uuid "1e4c66ad-071d-4e4b-b5db-e044ad8424d9")
+			(uuid "480b7982-4c48-4729-9949-d9d183d7106f")
 			(effects
 				(font
 					(size 1 1)
@@ -1872,29 +1877,29 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7e688863-9fe0-4dfc-b6e7-f0eb7c4eaf02")
+			(uuid "440ad01e-058d-40c4-a905-90633c05873a")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a9e2f895-6bc3-4167-b15b-8371c638d874")
+			(uuid "8100d90e-9221-43c8-93dc-8c613f67d5e2")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "MFN" "KEMET"
+		(property "PN" "GCM188R71H104KA57J"
 			(at 239.7 -100 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4950dc79-271a-45d3-86d8-6ef0e25220f8")
+			(uuid "34720802-4512-4297-9812-0eeb6d57e6d8")
 			(effects
 				(font
 					(size 1 1)
@@ -1902,11 +1907,12 @@
 				)
 			)
 		)
-		(property "PN" "C0603C104K5RAC3121"
-			(at 239.7 -100 0)
+		(property "MFN" "Murata"
+			(at 0 0 90)
+			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "34720802-4512-4297-9812-0eeb6d57e6d8")
+			(uuid "11d3b731-f1ee-4a04-8706-b31b31ebadb2")
 			(effects
 				(font
 					(size 1 1)
@@ -2019,7 +2025,7 @@
 		(property "Reference" "C19"
 			(at 0 1.5 90)
 			(layer "F.SilkS")
-			(uuid "daad3142-0909-4320-9ffd-3906fa4c1384")
+			(uuid "308ac83d-28c8-48b8-8f42-785456940b3d")
 			(effects
 				(font
 					(size 1 1)
@@ -2030,7 +2036,7 @@
 		(property "Value" "1n"
 			(at 0 1.43 90)
 			(layer "F.Fab")
-			(uuid "7fbbc3f4-d1c1-4840-96ef-63078001f3a4")
+			(uuid "5b0540eb-8d93-43b9-b3d3-cfb7a3a753d6")
 			(effects
 				(font
 					(size 1 1)
@@ -2042,29 +2048,29 @@
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6a196fee-935c-4e4f-bcc1-96a719dbe154")
+			(uuid "6a617c71-5cdf-4568-8795-31e9a1eba547")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "79399961-ce62-4e41-a595-09d74917f89d")
+			(uuid "28c92ef5-4f6d-44b8-a09e-8441cbfd8c77")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "MFN" "KEMET"
+		(property "PN" "GCM1885C1H102JA16D"
 			(at 104.85 263.85 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1dbb0bdd-61cf-449d-9411-7b2a3328678d")
+			(uuid "f76539f5-36cf-4211-9ed6-6d1f3d6a1212")
 			(effects
 				(font
 					(size 1 1)
@@ -2072,11 +2078,12 @@
 				)
 			)
 		)
-		(property "PN" "C0603X102K4RACAUTO"
-			(at 104.85 263.85 0)
+		(property "MFN" "Murata"
+			(at 0 0 270)
+			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f76539f5-36cf-4211-9ed6-6d1f3d6a1212")
+			(uuid "4d33310f-438a-459e-9573-3c915e3d6b1f")
 			(effects
 				(font
 					(size 1 1)
@@ -2189,7 +2196,7 @@
 		(property "Reference" "C20"
 			(at 3 0 90)
 			(layer "F.SilkS")
-			(uuid "53c30c60-e135-43ac-855e-2fc6674fa4b4")
+			(uuid "a8b1920c-8a3b-44e9-a543-11c7606c1aa4")
 			(effects
 				(font
 					(size 1 1)
@@ -2200,7 +2207,7 @@
 		(property "Value" "15p"
 			(at 0 1.43 90)
 			(layer "F.Fab")
-			(uuid "7ba77868-f104-4f44-abe8-772ed827e8fd")
+			(uuid "f850b2a8-c098-4ceb-9dca-4e4184c8875c")
 			(effects
 				(font
 					(size 1 1)
@@ -2212,25 +2219,25 @@
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "651259e9-6e46-4cf1-b2bf-b9af59c14443")
+			(uuid "a9d5f617-2990-4d7f-b768-436c896e82d0")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5d023176-6026-40ef-b633-2a6a3755404c")
+			(uuid "6a21fa62-a0c1-488c-a8b2-254c5784081d")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "PN" "VJ0603A150JXBAC"
+		(property "PN" "GCM1885C1H150JA16D"
 			(at 100 247.7 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2242,12 +2249,12 @@
 				)
 			)
 		)
-		(property "MFN" "Vishay / Vitramon"
+		(property "MFN" "Murata"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "57041b58-e6de-45aa-aeb9-8c540293691e")
+			(uuid "d2412cee-ee17-4ea5-a433-3dc219613934")
 			(effects
 				(font
 					(size 1 1)
@@ -2360,7 +2367,7 @@
 		(property "Reference" "C22"
 			(at 0.1 -1.7 0)
 			(layer "F.SilkS")
-			(uuid "a374492a-2046-4d87-a180-0c2aa317712e")
+			(uuid "df1e8a31-960d-411c-a190-88bf35d7ee7a")
 			(effects
 				(font
 					(size 1 1)
@@ -2371,7 +2378,7 @@
 		(property "Value" "100n"
 			(at 0 1.43 0)
 			(layer "F.Fab")
-			(uuid "dc92a0a9-f1b9-486f-8585-76d0dba00563")
+			(uuid "ba7d6cdd-d3f8-4c95-8788-3d116913128a")
 			(effects
 				(font
 					(size 1 1)
@@ -2383,29 +2390,29 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "53f92f30-a0a1-4fad-948b-290f3f1c801a")
+			(uuid "bd459d3b-3d83-413f-b789-8eb16f8e7ee6")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8c2ec2ad-fc1a-46e7-a897-1942c2b0dbff")
+			(uuid "75e452ed-b614-4768-aa03-385f6797b72f")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "MFN" "KEMET"
+		(property "PN" "GCM188R71H104KA57J"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1a55152e-94da-4a58-9372-15abb2d83cd3")
+			(uuid "9f64e29c-1bad-42d8-bcfb-e684dd056995")
 			(effects
 				(font
 					(size 1 1)
@@ -2413,11 +2420,12 @@
 				)
 			)
 		)
-		(property "PN" "C0603C104K5RAC3121"
+		(property "MFN" "Murata"
 			(at 0 0 0)
+			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9f64e29c-1bad-42d8-bcfb-e684dd056995")
+			(uuid "edd9b24d-36ce-4ba8-8a87-66de57a42190")
 			(effects
 				(font
 					(size 1 1)
@@ -2530,7 +2538,7 @@
 		(property "Reference" "C23"
 			(at 0.0127 1.5748 0)
 			(layer "F.SilkS")
-			(uuid "b944c0bc-248e-4f93-a3b5-acfae581d376")
+			(uuid "70cb7ec0-7b83-4d9c-ba6c-9d7ecaf6e45a")
 			(effects
 				(font
 					(size 1 1)
@@ -2541,7 +2549,7 @@
 		(property "Value" "100n"
 			(at 0 1.43 0)
 			(layer "F.Fab")
-			(uuid "7ee13671-a969-42cb-9058-3241ff5ca6da")
+			(uuid "757878d6-0958-4670-b954-1d004964fba0")
 			(effects
 				(font
 					(size 1 1)
@@ -2553,29 +2561,29 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d94b9f68-5a33-4696-a068-6a0fee41284e")
+			(uuid "69cb3be0-57ef-4e71-a922-b41339acceb5")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f499b4f1-a67c-4faf-8012-4cb7a9062a0f")
+			(uuid "b61e2560-982e-41e6-ba7f-f356e5e6695c")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "MFN" "KEMET"
+		(property "PN" "GCM188R71H104KA57J"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2d090408-1a6b-4684-8679-7866d4111fb6")
+			(uuid "537b74a0-1fce-4260-b00c-dfdc8c094a74")
 			(effects
 				(font
 					(size 1 1)
@@ -2583,11 +2591,12 @@
 				)
 			)
 		)
-		(property "PN" "C0603C104K5RAC3121"
+		(property "MFN" "Murata"
 			(at 0 0 0)
+			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "537b74a0-1fce-4260-b00c-dfdc8c094a74")
+			(uuid "e6873c81-6dcf-46e5-906c-ceed2983ae38")
 			(effects
 				(font
 					(size 1 1)
@@ -2700,7 +2709,7 @@
 		(property "Reference" "C24"
 			(at -3.2 0 90)
 			(layer "F.SilkS")
-			(uuid "0d04f2cc-57bf-4035-a10a-f28177284fb6")
+			(uuid "b3335d09-6c9f-4006-a841-1ce9926ce4f6")
 			(effects
 				(font
 					(size 1 1)
@@ -2711,7 +2720,7 @@
 		(property "Value" "15p"
 			(at 0 1.43 90)
 			(layer "F.Fab")
-			(uuid "a0f0cd47-2f62-447e-87f6-552d4a9bba19")
+			(uuid "c8f3fb3f-8038-4f32-af25-4bb92a07d5d0")
 			(effects
 				(font
 					(size 1 1)
@@ -2723,25 +2732,25 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a92515b7-19d2-45a6-bd48-93025e80f66b")
+			(uuid "83067d13-e02d-43c1-b678-c90d0cb42ea1")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "bbe9d34f-904e-4664-83c3-c4867a593f83")
+			(uuid "50a0a3cf-5027-4f6b-aa88-51e789490a9e")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "PN" "VJ0603A150JXBAC"
+		(property "PN" "GCM1885C1H150JA16D"
 			(at 331.9369 -47.5391 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2753,12 +2762,12 @@
 				)
 			)
 		)
-		(property "MFN" "Vishay / Vitramon"
+		(property "MFN" "Murata"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4410550c-9f84-419e-b02a-50268990efc8")
+			(uuid "6d4944bd-1f78-4dd2-94db-4864d390a258")
 			(effects
 				(font
 					(size 1 1)
@@ -2870,7 +2879,7 @@
 			(at 0 0.5 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "15a82541-58d8-45b5-99c5-fb52e017e3ea")
+			(uuid "bf1d606f-32db-4624-995e-ae41a0248f03")
 			(effects
 				(font
 					(size 1 1)
@@ -2881,7 +2890,7 @@
 		(property "Value" "Logo_APQ"
 			(at 0 4.58 0)
 			(layer "F.Fab")
-			(uuid "0fc5db66-6188-4c1f-bb14-0868bef113eb")
+			(uuid "231e51a0-c771-4e77-9428-d8e03cf089d8")
 			(effects
 				(font
 					(size 1 1)
@@ -2893,18 +2902,18 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e47a832c-121e-4825-a6de-fb9e58fa0233")
+			(uuid "deaba7e2-1321-4736-aea6-3d5dcce7e2b2")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Atoms - Photons - Quanta"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d547223a-8843-4e7f-9b70-6ad4a29c4574")
+			(uuid "aed64e1d-6b38-4a31-a2f9-8aa9c8d9cdd8")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2928,6 +2937,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5c404c1f-a574-4d7d-b045-2bf5e2769a27")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Enable" "0"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3ff2f4f8-3cab-4769-87a5-114255d485e8")
 			(effects
 				(font
 					(size 1 1)
@@ -3067,7 +3089,7 @@
 		(property "Reference" "R3"
 			(at -0.85 2.05 180)
 			(layer "F.SilkS")
-			(uuid "9896215f-30f4-493c-bd21-8e3bc095bc40")
+			(uuid "31a3c1a6-db70-445e-8d72-02d0518db1fe")
 			(effects
 				(font
 					(size 1 1)
@@ -3078,7 +3100,7 @@
 		(property "Value" "200"
 			(at 0 1.43 90)
 			(layer "F.Fab")
-			(uuid "bf6a180a-ecfe-4f29-ae26-fb8030ea6af6")
+			(uuid "baa9c68b-8db1-4c56-8de7-d8c7f2f36132")
 			(effects
 				(font
 					(size 1 1)
@@ -3090,25 +3112,25 @@
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "96c860fd-fc20-416c-9edb-f7e314c5043c")
+			(uuid "5d0a836c-ad13-4b54-8a6c-93ae5ca57ea8")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor, small symbol"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "76468b19-4367-4906-86f9-1af60948f943")
+			(uuid "508c0f3e-8db8-40fd-a22b-c36cacb624a4")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "PN" "RC0603FR-13200RL"
+		(property "PN" "RC0603FR-07200RL"
 			(at 119.5 254.2 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3125,7 +3147,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ba0b97cc-039b-4cdc-be0f-f20ba979d8b9")
+			(uuid "1abd9099-720f-4335-a2b0-4f7019a678d1")
 			(effects
 				(font
 					(size 1 1)
@@ -3238,7 +3260,7 @@
 		(property "Reference" "R4"
 			(at 0 -1.43 90)
 			(layer "F.SilkS")
-			(uuid "d5acf05c-6c98-4467-8dc9-67a913661a43")
+			(uuid "3d3b73c2-8cc3-44e2-b2c2-0394f4a8310b")
 			(effects
 				(font
 					(size 1 1)
@@ -3249,7 +3271,7 @@
 		(property "Value" "200"
 			(at 0 1.43 90)
 			(layer "F.Fab")
-			(uuid "932c6b51-2290-4ef6-8a92-a29b992ee730")
+			(uuid "bde3b879-e45c-4c0f-af13-3f89040dedf3")
 			(effects
 				(font
 					(size 1 1)
@@ -3261,25 +3283,25 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0fe7d092-1df5-4316-850e-60521166327a")
+			(uuid "11d51600-065e-4384-be09-5a26057b55e2")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor, small symbol"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "75f8618e-dec8-43da-9bc8-1869cb000c66")
+			(uuid "4e83a3e5-7b4b-40aa-b023-85d845e647ec")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "PN" "RC0603FR-13200RL"
+		(property "PN" "RC0603FR-07200RL"
 			(at 260.6 -108.1 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3296,7 +3318,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8631cf48-c279-447f-a080-94b10029c25b")
+			(uuid "016097e4-a07a-4424-8136-19a28390580b")
 			(effects
 				(font
 					(size 1 1)
@@ -3409,7 +3431,7 @@
 		(property "Reference" "R5"
 			(at 0 -1.43 90)
 			(layer "F.SilkS")
-			(uuid "5c3f8e76-012c-4b4f-bf04-12b60dca4ef6")
+			(uuid "6d97a523-bc47-4af6-a459-f1ae81419d4c")
 			(effects
 				(font
 					(size 1 1)
@@ -3420,7 +3442,7 @@
 		(property "Value" "200"
 			(at 0 1.43 90)
 			(layer "F.Fab")
-			(uuid "f365a891-f5ce-4c81-9276-efce4e60189e")
+			(uuid "817e9327-7189-466a-8722-a705e349518d")
 			(effects
 				(font
 					(size 1 1)
@@ -3432,25 +3454,25 @@
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a2e6aa9d-103f-4d93-b498-34b4d88731bb")
+			(uuid "bc837bda-3700-4636-9894-06f13ab9723e")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor, small symbol"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a242020d-7728-49f0-a885-feabe1b5cfb4")
+			(uuid "41e9dada-88b6-430d-a323-8551f4f1d661")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "PN" "RC0603FR-13200RL"
+		(property "PN" "RC0603FR-07200RL"
 			(at 112.05 250.95 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3467,7 +3489,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e4746b43-691f-4857-bb03-3eec37a4572f")
+			(uuid "6ddedfbb-0bde-4f2f-8b2e-203a540ef217")
 			(effects
 				(font
 					(size 1 1)
@@ -3580,7 +3602,7 @@
 		(property "Reference" "R6"
 			(at -2.5 0.15 90)
 			(layer "F.SilkS")
-			(uuid "f08d250c-db6a-4345-958b-0105e2860cdf")
+			(uuid "413cdb36-b20c-4cc3-aa0c-5a5f1350f5a3")
 			(effects
 				(font
 					(size 1 1)
@@ -3591,7 +3613,7 @@
 		(property "Value" "20"
 			(at 0 1.43 90)
 			(layer "F.Fab")
-			(uuid "3f3ba77b-2775-4a9e-b72f-77b4484b6baa")
+			(uuid "0fe81823-f425-4ab8-bc37-5da2cad83f6f")
 			(effects
 				(font
 					(size 1 1)
@@ -3603,25 +3625,25 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "406c5514-918f-46a2-bf58-c667a7ad01ad")
+			(uuid "ca88b041-caba-492d-856a-ba73d1653667")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor, small symbol"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d47f92cd-970f-4213-be0c-febf0f4895c9")
+			(uuid "54064cdb-13d4-41da-ab4c-4be9c9542349")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "PN" "AC0603FR-0720RL"
+		(property "PN" "RC0603FR-0720RL"
 			(at 264.8 -109.6 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3638,7 +3660,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9fcc3520-60a6-4917-807e-e08ca76073a0")
+			(uuid "4404df4a-7cc7-4e17-8871-85e1619cd4f4")
 			(effects
 				(font
 					(size 1 1)
@@ -3751,7 +3773,7 @@
 		(property "Reference" "R7"
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
-			(uuid "cc76f1f0-0791-4dc6-ab1a-584f644a5231")
+			(uuid "a2a95581-bd69-4075-9237-3b357d0bcd2b")
 			(effects
 				(font
 					(size 1 1)
@@ -3762,7 +3784,7 @@
 		(property "Value" "20"
 			(at 0 1.43 0)
 			(layer "F.Fab")
-			(uuid "43803d08-0492-4a01-8e7c-1960f1079e4d")
+			(uuid "5fb04230-54a3-4902-8131-50e733f2a970")
 			(effects
 				(font
 					(size 1 1)
@@ -3774,25 +3796,25 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "86b68c63-f8dc-4a04-8869-44fce25449ef")
+			(uuid "f53c7787-e0c4-4376-b763-166e46d72472")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor, small symbol"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7ff6790c-5ac9-4749-9a3c-d27ba600d425")
+			(uuid "367b46a2-0c85-4915-834e-510a0e4537a8")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "PN" "AC0603FR-0720RL"
+		(property "PN" "RC0603FR-0720RL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3809,7 +3831,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0e49b188-074c-4097-8058-5a7d7e3e13e2")
+			(uuid "c3c87daf-4fda-473f-805d-6d019fe155f4")
 			(effects
 				(font
 					(size 1 1)
@@ -3922,7 +3944,7 @@
 		(property "Reference" "R8"
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
-			(uuid "dc1cd52a-796b-4a82-94dc-583ab5666c89")
+			(uuid "524f8a52-161e-480a-95ac-0b85bebac15f")
 			(effects
 				(font
 					(size 1 1)
@@ -3933,7 +3955,7 @@
 		(property "Value" "200"
 			(at 0 1.43 0)
 			(layer "F.Fab")
-			(uuid "6216cbe0-ba75-4576-ae3f-553ec5aa3c6a")
+			(uuid "5c213955-52f6-434f-9777-fc40b6bbe5e5")
 			(effects
 				(font
 					(size 1 1)
@@ -3945,25 +3967,25 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b8cd18fb-328b-4a7b-84b3-922a0d8f6922")
+			(uuid "f2ccaf8a-1987-480f-90bc-a749445f5e0a")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor, small symbol"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3c6c83f0-fad5-44fa-ba25-1c498efdbf4f")
+			(uuid "b763a76f-7fa2-4bdf-9a79-6d05bb752c2a")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "PN" "RC0603FR-13200RL"
+		(property "PN" "RC0603FR-07200RL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3980,7 +4002,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "53f70cdd-6108-4d30-9706-efb7920bff60")
+			(uuid "211c8364-4650-4b65-a958-7e8d07617824")
 			(effects
 				(font
 					(size 1 1)
@@ -4093,7 +4115,7 @@
 		(property "Reference" "R9"
 			(at 0.05 1.65 0)
 			(layer "F.SilkS")
-			(uuid "8555afe1-54dd-4ebc-a660-706d6e29d31e")
+			(uuid "d10ae202-c131-4d96-9aa4-12f2b9d6c322")
 			(effects
 				(font
 					(size 1 1)
@@ -4104,7 +4126,7 @@
 		(property "Value" "200"
 			(at 0 1.43 0)
 			(layer "F.Fab")
-			(uuid "10a8ef26-541b-4fb5-8a6c-5e7066e5bd76")
+			(uuid "6fdff182-8b9f-4db3-abd8-ba31e44974cd")
 			(effects
 				(font
 					(size 1 1)
@@ -4116,25 +4138,25 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c252c03f-e43f-4aba-84ac-2d7af10b9b6b")
+			(uuid "26e14116-68a0-45e7-9c78-1fe7c7e02008")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor, small symbol"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ea41b544-1eff-4c7f-a364-2446c3c13094")
+			(uuid "897386ae-adc6-4fec-a9d1-e9ecd740b7e7")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "PN" "RC0603FR-13200RL"
+		(property "PN" "RC0603FR-07200RL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4151,7 +4173,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7647514c-20fe-420c-9939-5851b9d26471")
+			(uuid "4beb4107-8e97-481e-9ee5-19d2eec28a83")
 			(effects
 				(font
 					(size 1 1)
@@ -4264,7 +4286,7 @@
 		(property "Reference" "R10"
 			(at 0 -1.43 90)
 			(layer "F.SilkS")
-			(uuid "634e16b1-54e6-4ce8-a44d-2184feaae656")
+			(uuid "e45234db-438e-48c2-8c83-77da24b739a0")
 			(effects
 				(font
 					(size 1 1)
@@ -4275,7 +4297,7 @@
 		(property "Value" "390"
 			(at 0 1.43 90)
 			(layer "F.Fab")
-			(uuid "754749ee-4951-4051-a862-1ed87c12a98e")
+			(uuid "2a206e01-7c26-4707-afc5-31f6e1ce4af9")
 			(effects
 				(font
 					(size 1 1)
@@ -4287,25 +4309,25 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "eb4b9102-91b4-4ab0-a06c-b4e580d7d46e")
+			(uuid "36d1191c-d61c-4748-a77d-3c22a1779a29")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor, small symbol"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "70afa236-d566-4d84-9a65-f2645ae9ac70")
+			(uuid "9f053334-3b75-4a03-a2dd-846826c68118")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "PN" "RC0603FR-13390RL"
+		(property "PN" "RC0603FR-07390RL"
 			(at 243.2 -104.5 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4322,7 +4344,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9dd4a993-d6d9-46f5-895b-9ae273f2a014")
+			(uuid "c8305806-54f8-42f9-869e-34cdf8a7765f")
 			(effects
 				(font
 					(size 1 1)
@@ -4435,7 +4457,7 @@
 		(property "Reference" "R11"
 			(at 3 0 90)
 			(layer "F.SilkS")
-			(uuid "96afb244-abff-484e-b596-f01c6de512e1")
+			(uuid "a34e6bc9-c4f1-4c08-ab9b-91a7a1b70526")
 			(effects
 				(font
 					(size 1 1)
@@ -4446,7 +4468,7 @@
 		(property "Value" "390"
 			(at 0 1.43 90)
 			(layer "F.Fab")
-			(uuid "167778d2-2886-49ca-92a0-390f4eff6ba4")
+			(uuid "3a9b8e38-8062-4787-81f7-1859ab3c0b12")
 			(effects
 				(font
 					(size 1 1)
@@ -4458,25 +4480,25 @@
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e96f612d-766a-4672-a18c-be3f0508417c")
+			(uuid "431b0a99-0f19-4e57-9b65-9564293c65cb")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor, small symbol"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1079fc63-ba0b-417b-bc57-072b588f23c9")
+			(uuid "24563ec6-67ea-4085-86ce-4d3ccd526891")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "PN" "RC0603FR-13390RL"
+		(property "PN" "RC0603FR-07390RL"
 			(at 98.25 245.95 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4493,7 +4515,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "86af6266-d807-42a2-b74d-6f4c2298f23d")
+			(uuid "1af4ce6e-77fd-4347-b561-20526902a870")
 			(effects
 				(font
 					(size 1 1)
@@ -4606,7 +4628,7 @@
 		(property "Reference" "R12"
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
-			(uuid "c9833365-4cfc-4741-939e-e6ee49c496bc")
+			(uuid "c79c5979-c16a-4ec8-a43b-0f90eb653c8a")
 			(effects
 				(font
 					(size 1 1)
@@ -4617,7 +4639,7 @@
 		(property "Value" "200"
 			(at 0 1.43 0)
 			(layer "F.Fab")
-			(uuid "142b9d99-a987-42ec-a4f0-f5cfbf2072f0")
+			(uuid "ae4bef78-3f59-4dba-95bc-e57758eb7675")
 			(effects
 				(font
 					(size 1 1)
@@ -4629,25 +4651,25 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "80598611-9e3f-4fd2-9f41-665966ae73d0")
+			(uuid "0d525787-16c8-4661-bd88-a53e22d46b1f")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor, small symbol"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6cab7ced-08b3-4a9c-824c-5554f57383b4")
+			(uuid "6b2ed651-c0b7-47d0-845a-a6244d049240")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "PN" "RC0603FR-13200RL"
+		(property "PN" "RC0603FR-07200RL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4664,7 +4686,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0ca003c0-36c7-4019-85c1-a56398c31ca1")
+			(uuid "d7511aae-f8db-4a18-93fb-0a46718b38b3")
 			(effects
 				(font
 					(size 1 1)
@@ -4777,7 +4799,7 @@
 		(property "Reference" "R13"
 			(at 3.25 0 90)
 			(layer "F.SilkS")
-			(uuid "564765e0-0725-4c37-9bbc-1171b365d0a7")
+			(uuid "348ff8af-31bc-444a-a66d-70b21e073edd")
 			(effects
 				(font
 					(size 1 1)
@@ -4788,7 +4810,7 @@
 		(property "Value" "200"
 			(at 0 1.43 90)
 			(layer "F.Fab")
-			(uuid "9e7319d4-4eff-42ac-a52a-03e5399327bd")
+			(uuid "5a524d09-7f2b-47a7-ac66-76054dd8e13d")
 			(effects
 				(font
 					(size 1 1)
@@ -4800,25 +4822,25 @@
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "49a04643-0e1b-4884-8162-f1a93feff128")
+			(uuid "38793949-1493-43ef-bbd8-f3896d8cdbad")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor, small symbol"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1ed7afa6-0aa9-4fa2-87b7-cc432d632d8c")
+			(uuid "c384e334-433b-435c-9c2b-620f11757b75")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "PN" "RC0603FR-13200RL"
+		(property "PN" "RC0603FR-07200RL"
 			(at 91 234.7 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4835,7 +4857,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "be325c18-ccf0-4646-a45f-d67876ee9d08")
+			(uuid "c7ea08e5-de99-4ad3-9726-b1f88b5fb6b3")
 			(effects
 				(font
 					(size 1 1)
@@ -4948,7 +4970,7 @@
 		(property "Reference" "R14"
 			(at -3.25 0 90)
 			(layer "F.SilkS")
-			(uuid "ed387d5b-6410-4524-a6ec-6818fb606f6e")
+			(uuid "e300ccb1-3536-4e7d-92b0-95c05395c7c8")
 			(effects
 				(font
 					(size 1 1)
@@ -4959,7 +4981,7 @@
 		(property "Value" "100"
 			(at 0 1.43 90)
 			(layer "F.Fab")
-			(uuid "224e57f7-ed0a-4b19-a7e3-3cf16987a47a")
+			(uuid "7704f02b-71fc-4223-97b1-5260824f7254")
 			(effects
 				(font
 					(size 1 1)
@@ -4971,25 +4993,25 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b6196ae0-bc99-4267-89c8-997524f303c8")
+			(uuid "5051be0b-5c68-4e13-9466-1ad479121aad")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor, small symbol"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "da0bec87-e48f-45fa-aeec-c745b7ed5975")
+			(uuid "f2f97fe8-f351-47eb-9e44-9f645fc5cd57")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "PN" "RC0603FR-13100RL"
+		(property "PN" "RC0603FR-07100RL"
 			(at 230.95 -87.25 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5006,7 +5028,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "483310bc-2ebd-4a46-90c5-3cab6f825e3c")
+			(uuid "8d1cf4d1-3590-46c4-a6f8-70ccb84b503f")
 			(effects
 				(font
 					(size 1 1)
@@ -5119,7 +5141,7 @@
 		(property "Reference" "R15"
 			(at 0 -2.279999 135)
 			(layer "F.SilkS")
-			(uuid "5b9c08de-a485-4bd0-a28a-32398e2be47c")
+			(uuid "6dd36a3f-20ad-4be0-8793-30f2def854ff")
 			(effects
 				(font
 					(size 1 1)
@@ -5130,7 +5152,7 @@
 		(property "Value" "49.9"
 			(at 0 2.279999 135)
 			(layer "F.Fab")
-			(uuid "7a6ed06c-a4b7-4a01-b8b1-82c5243371a6")
+			(uuid "abbc75da-b664-4c58-9e72-844d65c2e593")
 			(effects
 				(font
 					(size 1 1)
@@ -5142,25 +5164,25 @@
 			(at 0 0 135)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3baa0811-f46d-405f-8c8c-3bd1495452fc")
+			(uuid "a4c815c1-3dfd-48c7-9046-1efb0a109938")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor, small symbol"
 			(at 0 0 135)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4007a18c-64a8-4635-bc05-c848d0056c82")
+			(uuid "4e90ecc7-8bc7-4265-a17b-c041a2524c70")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "PN" "CRCW121049R9FKEA"
+		(property "PN" "RC1210FR-0749R9L"
 			(at 419.4 209.8 135)
 			(layer "F.Fab")
 			(hide yes)
@@ -5172,12 +5194,12 @@
 				)
 			)
 		)
-		(property "MFN" "Vishay / Dale"
+		(property "MFN" "Yageo"
 			(at 0 0 135)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e562fa10-9c1a-4323-ac15-fa5691997a27")
+			(uuid "e3e489ff-e4f2-45fb-a239-0d62b83711cd")
 			(effects
 				(font
 					(size 1 1)
@@ -5292,7 +5314,7 @@
 		(property "Reference" "R16"
 			(at -0.05 1.5 0)
 			(layer "F.SilkS")
-			(uuid "7e1a9fbf-e1a3-4637-b7cf-03621ea7d17d")
+			(uuid "bad40042-9aa2-40fa-84ab-6d2a1958a413")
 			(effects
 				(font
 					(size 1 1)
@@ -5303,7 +5325,7 @@
 		(property "Value" "20"
 			(at 0 1.43 0)
 			(layer "F.Fab")
-			(uuid "5591945d-48b4-4029-ad88-934d9cbb57bc")
+			(uuid "32077909-07fb-4b8d-96e5-26181882fc28")
 			(effects
 				(font
 					(size 1 1)
@@ -5315,25 +5337,25 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "12d9a9fa-c92f-4eeb-82a8-b811885640da")
+			(uuid "18ab7c15-8234-4e2c-b4cb-ec9576f21794")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor, small symbol"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0980c407-bb9b-4872-a816-0f73aa6f0609")
+			(uuid "5e60a95c-1e10-4560-aadb-b3ff546da488")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "PN" "AC0603FR-0720RL"
+		(property "PN" "RC0603FR-0720RL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5350,7 +5372,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b2c15997-045c-4c83-9e2c-054eb2cab17b")
+			(uuid "c1196f93-ac8e-4463-85b4-6ecdb1acaf82")
 			(effects
 				(font
 					(size 1 1)
@@ -5463,7 +5485,7 @@
 		(property "Reference" "R20"
 			(at 0.1 -1.425 0)
 			(layer "F.SilkS")
-			(uuid "5aaf1a42-22c2-4561-b068-c6b01aac9e4c")
+			(uuid "c4d2d1b1-2d65-4e04-a544-7dc51b1db5f3")
 			(effects
 				(font
 					(size 1 1)
@@ -5474,7 +5496,7 @@
 		(property "Value" "49.9"
 			(at 0 1.43 0)
 			(layer "F.Fab")
-			(uuid "cdb32ebf-53cb-45f0-980e-b6985f1ac784")
+			(uuid "89ce3b48-5fe2-48ed-8a24-ee9600777935")
 			(effects
 				(font
 					(size 1 1)
@@ -5486,25 +5508,25 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a4272d72-00fc-45c6-8911-2a073255a6f5")
+			(uuid "824ce507-5aa3-459a-a94a-25baeb7a77c3")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor, small symbol"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a9dcae7f-edf1-4955-af99-b2df330c1269")
+			(uuid "4cc644a1-b55b-47bc-b733-341b6676004c")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "PN" "ERJ-UP3F49R9V"
+		(property "PN" "RC0603FR-0749R9L"
 			(at 404.2 122 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5516,12 +5538,12 @@
 				)
 			)
 		)
-		(property "MFN" "Panasonic"
+		(property "MFN" "Yageo"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "54779f5b-77f9-4289-b5de-e69b08ee0d7b")
+			(uuid "fab6088f-7397-4bf7-8384-5f4e745deaac")
 			(effects
 				(font
 					(size 1 1)
@@ -5634,7 +5656,7 @@
 		(property "Reference" "RV1"
 			(at 1.18 2.76 0)
 			(layer "F.SilkS")
-			(uuid "2122597d-0fae-4c4d-bb79-f6b462bac53f")
+			(uuid "11a6c84e-bf99-4f19-b4b5-64ef31856ef7")
 			(effects
 				(font
 					(size 1 1)
@@ -5645,7 +5667,7 @@
 		(property "Value" "500"
 			(at -7.26 2.38 0)
 			(layer "F.Fab")
-			(uuid "55e523df-e03a-401f-b2b6-7165f2df5a5b")
+			(uuid "33712a87-913d-4570-af61-4e3c63181962")
 			(effects
 				(font
 					(size 1 1)
@@ -5657,18 +5679,18 @@
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "daf69b0d-1f6d-4784-bc8d-adb49b790ee3")
+			(uuid "474bf5e6-8931-4c0a-b2e1-9a5275dd6e94")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Trim-potentiometer"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "be42f4f3-c81a-4314-bc0b-9c709f30c667")
+			(uuid "8dfe623d-f4c7-489e-8dcd-8aaab48901a0")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5712,12 +5734,12 @@
 				)
 			)
 		)
-		(property "Sim.Type" "POT"
+		(property "Sim.Pins" "1=r0 2=wiper 3=r1"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7da841a3-8671-4e5a-976c-d7c5bf1e9ada")
+			(uuid "1c47ce34-5219-4453-ab0c-169b534a39a1")
 			(effects
 				(font
 					(size 1 1)
@@ -5725,12 +5747,12 @@
 				)
 			)
 		)
-		(property "Sim.Pins" "1=r0 2=wiper 3=r1"
+		(property "Sim.Type" "POT"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1c47ce34-5219-4453-ab0c-169b534a39a1")
+			(uuid "43ce2b48-154f-46dd-a39b-322ea34c83bf")
 			(effects
 				(font
 					(size 1 1)
@@ -5949,7 +5971,7 @@
 		(property "Reference" "C1"
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
-			(uuid "611f9828-d2c4-4479-bb3f-d3ff985ea336")
+			(uuid "77af992f-3024-4e1d-a036-89c8f4343244")
 			(effects
 				(font
 					(size 1 1)
@@ -5960,7 +5982,7 @@
 		(property "Value" "100p"
 			(at 0 1.43 0)
 			(layer "F.Fab")
-			(uuid "4acb14dc-ab73-4552-9465-dc775601139e")
+			(uuid "3d546e84-8712-4158-80eb-23d6dee440f5")
 			(effects
 				(font
 					(size 1 1)
@@ -5972,25 +5994,25 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5b0a9a29-5f0a-4a63-b9ac-5d3b088082a7")
+			(uuid "9b6fccb3-b2fa-4b31-b15a-8a1234a3d25c")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3496d026-1b7c-4d3c-b7c5-147e0f08781b")
+			(uuid "5493978b-41cd-4bdd-896b-907463090dc8")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "PN" "CGJ3E2C0G2A101J080AA"
+		(property "PN" "GCM1885C1H101JA16D"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6002,12 +6024,12 @@
 				)
 			)
 		)
-		(property "MFN" "TDK"
+		(property "MFN" "Murata"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "04406045-eb02-48af-9117-15559c1d322f")
+			(uuid "06f718ba-0b9c-4563-8ffd-b86a1e260e17")
 			(effects
 				(font
 					(size 1 1)
@@ -6120,7 +6142,7 @@
 		(property "Reference" "U4"
 			(at -0.8 -9.1 0)
 			(layer "F.SilkS" knockout)
-			(uuid "437a434e-cff4-406e-8cd0-492bce7a7da7")
+			(uuid "ea251998-40e9-4896-a7a5-7aa493bd8650")
 			(effects
 				(font
 					(face "KiCad Font")
@@ -6133,7 +6155,7 @@
 		(property "Value" "ADA4896-2ARMZ"
 			(at 0 2.45 0)
 			(layer "F.Fab")
-			(uuid "67983561-e02c-47d7-bbc3-9c5281921ef6")
+			(uuid "d0f7aedc-0d3d-4aa1-b549-a8c18e949f6c")
 			(effects
 				(font
 					(size 1 1)
@@ -6145,18 +6167,18 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8ed335f3-8a69-4bb4-a7fb-2a349ed07063")
+			(uuid "a3127bfc-3201-419b-a75e-b904993813df")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "1 nV/√Hz, Low Power,Rail-to-Rail Output Amplifier"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ca0c04f8-97d2-47fa-9f7c-4ee3df0491d7")
+			(uuid "d9bd88fc-0a5c-465e-8645-6cff9a112394")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6181,7 +6203,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b88ef736-674e-41b1-9ff9-d83f51a4f0d5")
+			(uuid "08a6255c-82c8-4f22-9a8d-78f5b7239a0b")
 			(effects
 				(font
 					(size 1 1)
@@ -6521,7 +6543,7 @@
 		(property "Reference" "U5"
 			(at -2.062 -4.0011 0)
 			(layer "F.SilkS" knockout)
-			(uuid "a5cd8363-a0d2-4a57-b5e7-41efa1a14293")
+			(uuid "2d4aecee-9028-49a7-90fd-dae9f809e6dd")
 			(effects
 				(font
 					(face "KiCad Font")
@@ -6534,7 +6556,7 @@
 		(property "Value" "ADA4896-2ARMZ"
 			(at 0 2.45 0)
 			(layer "F.Fab")
-			(uuid "d01df81b-fc5b-45fd-a690-b7769c21ea51")
+			(uuid "a5ba9dfd-b221-4be5-b172-c4e206c7e07f")
 			(effects
 				(font
 					(size 1 1)
@@ -6546,18 +6568,18 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8c3b5711-63be-4830-83ef-54011d4bad6f")
+			(uuid "88116e33-ff54-4ccc-a34f-36c5ef6cb66f")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "1 nV/√Hz, Low Power,Rail-to-Rail Output Amplifier"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "771844e6-4ed7-46b9-beff-78cedcbf47ed")
+			(uuid "0a05faac-14fe-4330-936f-9f4cad172b65")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6582,7 +6604,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b4e8095c-b96d-4f08-a6e6-8dbb4065e35b")
+			(uuid "5e7c053a-1008-44f8-8b1a-dc96a3d640ca")
 			(effects
 				(font
 					(size 1 1)
@@ -6922,7 +6944,7 @@
 		(property "Reference" "C25"
 			(at -2.225 -0.1 180)
 			(layer "F.SilkS")
-			(uuid "38fe8d4b-9c84-411a-a9b4-736b8c59a7e1")
+			(uuid "c569942a-08fe-42ee-afce-d3dc5f896672")
 			(effects
 				(font
 					(size 1 1)
@@ -6933,7 +6955,7 @@
 		(property "Value" "100p"
 			(at 0 1.43 90)
 			(layer "F.Fab")
-			(uuid "d0606e92-6328-47f4-bbe5-1a4fa7231f4b")
+			(uuid "7fca73c8-007f-4bcd-a2b5-4fc62065df18")
 			(effects
 				(font
 					(size 1 1)
@@ -6945,25 +6967,25 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "264789bc-08c4-4d0f-bd55-5d68b4f07105")
+			(uuid "60b8fcdd-9bb7-4f68-a063-075c7a86aaaa")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9016ea04-9644-42e9-894c-c98ed96d2338")
+			(uuid "6001ac02-bf5a-462f-a391-0927ed755efa")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "PN" "CGJ3E2C0G2A101J080AA"
+		(property "PN" "GCM1885C1H101JA16D"
 			(at 435.6 124.8 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -6975,12 +6997,12 @@
 				)
 			)
 		)
-		(property "MFN" "TDK"
+		(property "MFN" "Murata"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "76943e12-4c4d-4e8c-9fc5-61eb9d8d2221")
+			(uuid "b1ece01d-9494-4f6c-992a-1a43737a3bde")
 			(effects
 				(font
 					(size 1 1)
@@ -7093,7 +7115,7 @@
 		(property "Reference" "C26"
 			(at 0.9 -1.625 0)
 			(layer "F.SilkS")
-			(uuid "e2992fc9-af0d-4ef8-9358-b3b16d8a590f")
+			(uuid "e621163d-ac91-413c-8012-0e6c950c2c93")
 			(effects
 				(font
 					(size 1 1)
@@ -7104,7 +7126,7 @@
 		(property "Value" "100p"
 			(at 0 1.43 0)
 			(layer "F.Fab")
-			(uuid "7c76d75a-3d71-482b-8c1f-4f12249dafab")
+			(uuid "07bcd270-a674-4697-8658-1d3ce9159ced")
 			(effects
 				(font
 					(size 1 1)
@@ -7116,25 +7138,25 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "872e9641-59e9-4920-bdf8-ddff0a07923e")
+			(uuid "03b10d5b-c458-4ce9-973e-f1e55cc25e3b")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "baa179ee-1b64-46f8-ad07-d09c3a0827ad")
+			(uuid "43af90f8-0e7e-4915-b9d5-554f8e07e7e4")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "PN" "CGJ3E2C0G2A101J080AA"
+		(property "PN" "GCM1885C1H101JA16D"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -7146,12 +7168,12 @@
 				)
 			)
 		)
-		(property "MFN" "TDK"
+		(property "MFN" "Murata"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "85ab75d9-27b1-4f1f-8176-d68f3044f32e")
+			(uuid "b4b9b6ae-78cf-45d4-bf99-cd684a81c8bb")
 			(effects
 				(font
 					(size 1 1)
@@ -7264,7 +7286,7 @@
 		(property "Reference" "C27"
 			(at 0 1.425 0)
 			(layer "F.SilkS")
-			(uuid "0c6157f9-acd4-4716-acef-66ff1027c2c3")
+			(uuid "f53c4785-fc5f-4bae-a3bc-4450d52e30fa")
 			(effects
 				(font
 					(size 1 1)
@@ -7275,7 +7297,7 @@
 		(property "Value" "1n"
 			(at 0 1.43 0)
 			(layer "F.Fab")
-			(uuid "ef0d76bb-d617-460b-84d6-ea82d40e8924")
+			(uuid "0e7544a1-d1e7-4cbb-8fcb-c99e213fea75")
 			(effects
 				(font
 					(size 1 1)
@@ -7287,29 +7309,29 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "22d96a90-2c41-498b-bf24-5c4317b4c1b3")
+			(uuid "15442a32-ae5d-47da-b58f-b2f69c48893f")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9cb380c7-c282-4d76-8a29-f56a465409cc")
+			(uuid "a244944e-cb9c-4f57-ac29-0713f7d55648")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "MFN" "KEMET"
+		(property "PN" "GCM1885C1H102JA16D"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "76a71f43-101b-4869-9646-c39069f374cb")
+			(uuid "93b52a1b-ce07-48af-b610-0b291f6c948a")
 			(effects
 				(font
 					(size 1 1)
@@ -7317,11 +7339,12 @@
 				)
 			)
 		)
-		(property "PN" "C0603X102K4RACAUTO"
-			(at 0 0 0)
+		(property "MFN" "Murata"
+			(at 0 0 180)
+			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "93b52a1b-ce07-48af-b610-0b291f6c948a")
+			(uuid "76d65bfd-fef8-4541-acea-6072d979c500")
 			(effects
 				(font
 					(size 1 1)
@@ -7434,7 +7457,7 @@
 		(property "Reference" "C28"
 			(at -3.1 -0.075 0)
 			(layer "F.SilkS")
-			(uuid "444c7c0f-c36c-45b9-a531-4e22b6245180")
+			(uuid "b448b56a-c7a9-4c19-989a-3a6f564257d5")
 			(effects
 				(font
 					(size 1 1)
@@ -7445,7 +7468,7 @@
 		(property "Value" "100n"
 			(at 0 1.43 0)
 			(layer "F.Fab")
-			(uuid "433de534-4427-4bd5-ad8e-e03f00905911")
+			(uuid "2552b705-41c4-4a99-b5c1-55ccb89a15fb")
 			(effects
 				(font
 					(size 1 1)
@@ -7457,29 +7480,29 @@
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1e4b9372-47dd-4857-9055-5512b6393a81")
+			(uuid "cbb38988-1e95-48cd-8b33-dd71ad747c2a")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "84e5f591-f149-4c84-ad40-4937bea5f4f5")
+			(uuid "bf1c422d-1068-4bdb-b411-cf87875cda53")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "MFN" "KEMET"
+		(property "PN" "GCM188R71H104KA57J"
 			(at 418.8 134.8 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e2483afc-7a22-4724-94d9-5282525cd676")
+			(uuid "5dd73e91-e156-49e6-af1d-e5b400b677cd")
 			(effects
 				(font
 					(size 1 1)
@@ -7487,11 +7510,12 @@
 				)
 			)
 		)
-		(property "PN" "C0603C104K5RAC3121"
-			(at 418.8 134.8 0)
+		(property "MFN" "Murata"
+			(at 0 0 180)
+			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5dd73e91-e156-49e6-af1d-e5b400b677cd")
+			(uuid "b35cb253-c0ba-4acf-bc42-573dbd41ec98")
 			(effects
 				(font
 					(size 1 1)
@@ -7604,7 +7628,7 @@
 		(property "Reference" "U6"
 			(at -0.1 -9.125 0)
 			(layer "F.SilkS" knockout)
-			(uuid "8944cd64-ee7f-45e8-b3ae-7007a4117c2b")
+			(uuid "b2234daa-6afd-4356-af50-c34b0b1294f3")
 			(effects
 				(font
 					(face "KiCad Font")
@@ -7617,7 +7641,7 @@
 		(property "Value" "HMC365S8G"
 			(at 0 3.4 0)
 			(layer "F.Fab")
-			(uuid "a893cd71-a8aa-492c-bc80-ba5876eea935")
+			(uuid "a6aab022-629a-4681-a779-2071195a351d")
 			(effects
 				(font
 					(size 1 1)
@@ -7629,18 +7653,18 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a104af34-9c42-4653-933e-a5db546cc82f")
+			(uuid "6690fa36-5cc5-4c17-a9a9-3618ee60f98d")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "DIVIDE-BY-4, DC - 13 GHz"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "33fce9d8-49df-4140-9d80-54d96b868cd1")
+			(uuid "dae68482-c14e-4e1a-8ad8-27ecccf9277d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7659,7 +7683,7 @@
 				)
 			)
 		)
-		(property "PN" "HMC365S8GETR"
+		(property "PN" "HMC365S8GE"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -7676,7 +7700,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6f7d296e-81ff-4cab-ab86-ec12741259cc")
+			(uuid "1888db16-d032-4929-bf9e-dda2e3a42aa1")
 			(effects
 				(font
 					(size 1 1)
@@ -7693,7 +7717,7 @@
 				(pins "5" "7" "8" "9" "2" "6" "4" "3" "1")
 			)
 		)
-		(attr smd)
+		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -2.06 -2.56)
@@ -8052,7 +8076,7 @@
 		(property "Reference" "C33"
 			(at 0.054 1.5748 90)
 			(layer "F.SilkS")
-			(uuid "ef177cd5-a369-4288-a73f-d39e743eb5ee")
+			(uuid "bc10c15b-eadd-4bf2-b9b1-320e9e3ce754")
 			(effects
 				(font
 					(size 1 1)
@@ -8063,7 +8087,7 @@
 		(property "Value" "100n"
 			(at 0 1.43 90)
 			(layer "F.Fab")
-			(uuid "31e112af-9ad1-4ba6-a7ff-a1a2132d43e6")
+			(uuid "1ba6fa18-73b5-4e01-ba10-33630b33c047")
 			(effects
 				(font
 					(size 1 1)
@@ -8075,29 +8099,29 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "97e48f32-2b48-4ace-baed-1e10de1e1c75")
+			(uuid "cedba8cd-271d-49df-b560-c99a9b5a7df2")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7d50a8af-9f82-40cd-880e-9841abc1e06b")
+			(uuid "8e2d5f1c-9dc2-4044-a68b-65f6ccf7f89d")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "MFN" "KEMET"
+		(property "PN" "GCM188R71H104KA57J"
 			(at 332.3082 -77.8002 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ec3216d5-9c05-4946-9a01-722c79e38375")
+			(uuid "d25ad652-5639-4648-b083-d8300fe1289d")
 			(effects
 				(font
 					(size 1 1)
@@ -8105,11 +8129,12 @@
 				)
 			)
 		)
-		(property "PN" "C0603C104K5RAC3121"
-			(at 332.3082 -77.8002 0)
+		(property "MFN" "Murata"
+			(at 0 0 90)
+			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d25ad652-5639-4648-b083-d8300fe1289d")
+			(uuid "e6798640-9865-45b6-93ff-92fb3e9f1663")
 			(effects
 				(font
 					(size 1 1)
@@ -8222,7 +8247,7 @@
 		(property "Reference" "C34"
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
-			(uuid "5cd71b65-71d6-4c6e-a480-a617b44bc539")
+			(uuid "4a5f5573-f680-4bcb-b1e5-6e94ba37fb85")
 			(effects
 				(font
 					(size 1 1)
@@ -8233,7 +8258,7 @@
 		(property "Value" "100n"
 			(at 0 1.43 0)
 			(layer "F.Fab")
-			(uuid "4f1c3f61-9dae-4176-980c-13431909aa08")
+			(uuid "3bb7d93d-d95c-4746-abd2-d34f3e5ba9ec")
 			(effects
 				(font
 					(size 1 1)
@@ -8245,29 +8270,29 @@
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7e217c1b-c691-4c0e-ab25-c1f893d3d39f")
+			(uuid "86851106-03dd-408a-a041-bfebc80a2daf")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "59626b48-2860-4525-bfbe-5588a94dad8b")
+			(uuid "435b6e53-3a53-4b2e-88a0-c0472a6a7954")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "MFN" "KEMET"
+		(property "PN" "GCM188R71H104KA57J"
 			(at 387.7818 260.0198 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "46d2a6d2-8b21-44ca-bf9e-c88029e5ff97")
+			(uuid "88a11817-c676-47cc-bdcc-ed76faea817f")
 			(effects
 				(font
 					(size 1 1)
@@ -8275,11 +8300,12 @@
 				)
 			)
 		)
-		(property "PN" "C0603C104K5RAC3121"
-			(at 387.7818 260.0198 0)
+		(property "MFN" "Murata"
+			(at 0 0 180)
+			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "88a11817-c676-47cc-bdcc-ed76faea817f")
+			(uuid "3adfaded-33c8-4150-906b-cf20d5739f93")
 			(effects
 				(font
 					(size 1 1)
@@ -8392,7 +8418,7 @@
 		(property "Reference" "C35"
 			(at 3.1496 0 90)
 			(layer "F.SilkS")
-			(uuid "73399625-e155-4764-9467-9df34c4d462c")
+			(uuid "a4e7afbc-e6ac-4e77-9613-3c1fd8030f19")
 			(effects
 				(font
 					(size 1 1)
@@ -8403,7 +8429,7 @@
 		(property "Value" "1n"
 			(at 0 1.43 90)
 			(layer "F.Fab")
-			(uuid "09a770d0-3530-4571-966e-08e485885fbd")
+			(uuid "6a9dfcfe-05f8-4efc-980c-8c9657159235")
 			(effects
 				(font
 					(size 1 1)
@@ -8415,29 +8441,29 @@
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "67bb713c-2e3c-4dcf-93d6-f7b2a28661a7")
+			(uuid "8db22cec-f506-49b8-be39-e394290fa75b")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c620b4f4-6bb9-41ec-b454-6eb7fc3633bc")
+			(uuid "49ceeb92-c6fe-4cbd-8247-db381f5f6ba6")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "MFN" "KEMET"
+		(property "PN" "GCM1885C1H102JA16D"
 			(at 70.5104 315.2648 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5885c2a5-f3bc-46da-828e-8092b5ffa69b")
+			(uuid "eca90fbe-35f1-4988-9cdc-a43af3cb6c59")
 			(effects
 				(font
 					(size 1 1)
@@ -8445,11 +8471,12 @@
 				)
 			)
 		)
-		(property "PN" "C0603X102K4RACAUTO"
-			(at 70.5104 315.2648 0)
+		(property "MFN" "Murata"
+			(at 0 0 270)
+			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "eca90fbe-35f1-4988-9cdc-a43af3cb6c59")
+			(uuid "c4129b2f-e9d1-4009-800e-bbb695054ec0")
 			(effects
 				(font
 					(size 1 1)
@@ -8562,7 +8589,7 @@
 		(property "Reference" "C36"
 			(at 0.9466 -1.595 90)
 			(layer "F.SilkS")
-			(uuid "f5625d7d-ef46-461c-9e2b-388fd547286a")
+			(uuid "d1cca1d9-a9d0-4128-b230-e966aed71c1b")
 			(effects
 				(font
 					(size 1 1)
@@ -8573,7 +8600,7 @@
 		(property "Value" "100n"
 			(at 0 1.43 90)
 			(layer "F.Fab")
-			(uuid "9549e294-b284-4a6a-b738-627c649ad7ad")
+			(uuid "33088df8-9a3c-4df2-be7f-64ed667be5b7")
 			(effects
 				(font
 					(size 1 1)
@@ -8585,29 +8612,29 @@
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "fb059fb1-2fb4-4387-907d-68da08817326")
+			(uuid "d4237825-9641-471c-b594-353a6e928a66")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5235da99-5c91-4f2b-971e-406d0292c14d")
+			(uuid "362e6cae-23db-4ab6-a074-52679f7791dd")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "MFN" "KEMET"
+		(property "PN" "GCM188R71H104KA57J"
 			(at 82.6516 327.5584 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3a36bae5-5cb4-44f7-9490-52f97618022c")
+			(uuid "7d021379-e0b1-46e0-bcdc-7090c2b35149")
 			(effects
 				(font
 					(size 1 1)
@@ -8615,11 +8642,12 @@
 				)
 			)
 		)
-		(property "PN" "C0603C104K5RAC3121"
-			(at 82.6516 327.5584 0)
+		(property "MFN" "Murata"
+			(at 0 0 270)
+			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7d021379-e0b1-46e0-bcdc-7090c2b35149")
+			(uuid "bd8e688b-7ffc-46ab-995f-31f5ef9dfe02")
 			(effects
 				(font
 					(size 1 1)
@@ -8732,7 +8760,7 @@
 		(property "Reference" "C37"
 			(at -0.1016 1.6383 90)
 			(layer "F.SilkS")
-			(uuid "a257f1bf-8d4e-4cf1-9c48-57dcc01c52e7")
+			(uuid "e354efee-a8a8-4e2b-baeb-58ea5e6df16a")
 			(effects
 				(font
 					(size 1 1)
@@ -8743,7 +8771,7 @@
 		(property "Value" "100n"
 			(at 0 1.43 90)
 			(layer "F.Fab")
-			(uuid "abfbeb51-0c57-4841-8857-880367703f98")
+			(uuid "27adfb84-a44a-402d-a93f-a818b7a5ce8e")
 			(effects
 				(font
 					(size 1 1)
@@ -8755,29 +8783,29 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c9b58832-0adc-4554-a2ac-02eeb3f9a256")
+			(uuid "697b885b-1880-466f-bf4c-399a3842dc09")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "57ed91d2-a9c7-4f1c-924b-f1f2d18591ec")
+			(uuid "628c3383-69e5-4460-a32d-339b75a545f7")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "MFN" "KEMET"
+		(property "PN" "GCM188R71H104KA57J"
 			(at 324.0532 -86.106 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "021326d0-cd81-479c-acf3-440b0d2eebac")
+			(uuid "b8b9c8be-86de-42a1-a1a7-5b5d1776dc1d")
 			(effects
 				(font
 					(size 1 1)
@@ -8785,11 +8813,12 @@
 				)
 			)
 		)
-		(property "PN" "C0603C104K5RAC3121"
-			(at 324.0532 -86.106 0)
+		(property "MFN" "Murata"
+			(at 0 0 90)
+			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b8b9c8be-86de-42a1-a1a7-5b5d1776dc1d")
+			(uuid "9ba1856a-7903-40dc-899a-fb2f59d527fc")
 			(effects
 				(font
 					(size 1 1)
@@ -8902,7 +8931,7 @@
 		(property "Reference" "C38"
 			(at 0.1104 1.5807 0)
 			(layer "F.SilkS")
-			(uuid "c7e20fa3-9592-413d-a59b-5e53815c9374")
+			(uuid "f7716efe-9f3e-40f7-95b7-ea30354137aa")
 			(effects
 				(font
 					(size 1 1)
@@ -8913,7 +8942,7 @@
 		(property "Value" "DNF"
 			(at 0 1.43 0)
 			(layer "F.Fab")
-			(uuid "d6be55a4-7a39-4fc0-8374-488e09e1e927")
+			(uuid "41d18ba7-a1b5-4458-9358-333915e3dea9")
 			(effects
 				(font
 					(size 1 1)
@@ -8925,18 +8954,18 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a80cc137-0725-4e0f-b383-61e3b4fdaf1a")
+			(uuid "eb4d3189-eb03-46d6-b3c0-e50fdbf18f61")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "bff4e171-b621-47ab-8f0e-e1bc20f44e38")
+			(uuid "c0e4e279-ea21-4065-98bc-992cdd369afc")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8948,7 +8977,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9ee3317a-64d4-4463-8678-5e9daa8641cb")
+			(uuid "7266ac86-9cc4-4e82-80a1-2b97a8031942")
 			(effects
 				(font
 					(size 1 1)
@@ -8966,7 +8995,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr smd)
+		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.14058 -0.51)
@@ -9061,7 +9090,7 @@
 		(property "Reference" "R17"
 			(at 3.5 0.038 270)
 			(layer "F.SilkS")
-			(uuid "4446120e-eeb0-4806-998a-c4122851f747")
+			(uuid "59a48d65-358d-4dd4-a112-f4d142fe81a3")
 			(effects
 				(font
 					(size 1 1)
@@ -9072,7 +9101,7 @@
 		(property "Value" "200"
 			(at 0 1.43 270)
 			(layer "F.Fab")
-			(uuid "06d5d09d-ccf8-4282-bf7f-37b72c890eec")
+			(uuid "d04b8268-5d3e-4d36-9231-f4f82590c9e4")
 			(effects
 				(font
 					(size 1 1)
@@ -9084,25 +9113,25 @@
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "bd0e3e35-dd85-4db0-b80f-4809ca610162")
+			(uuid "32ad1184-05c5-4c29-a9ac-7936a3d36a2f")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor, small symbol"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6c8bd36b-f940-41f6-ae06-ceef6b94bf70")
+			(uuid "09be6853-62a2-409b-8310-b86cb7d66b18")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "PN" "RC0603FR-13200RL"
+		(property "PN" "RC0603FR-07200RL"
 			(at 61.038 347.038 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -9119,7 +9148,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "af9530f7-eb71-41e4-9cf6-715f9b3963df")
+			(uuid "78e798df-5200-42d3-8624-47af928b40e6")
 			(effects
 				(font
 					(size 1 1)
@@ -9232,7 +9261,7 @@
 		(property "Reference" "R18"
 			(at -3.5 -0.138 90)
 			(layer "F.SilkS")
-			(uuid "1c8bf69e-da1f-496f-a03c-593c97de20e7")
+			(uuid "4bc0daa8-ef1c-4f83-96b9-6b5b591092dc")
 			(effects
 				(font
 					(size 1 1)
@@ -9243,7 +9272,7 @@
 		(property "Value" "200"
 			(at 0 1.43 90)
 			(layer "F.Fab")
-			(uuid "ce128ff1-ed88-43a6-81d6-79f4a8549524")
+			(uuid "baf05bb2-37df-470d-babb-b84b2c93cf91")
 			(effects
 				(font
 					(size 1 1)
@@ -9255,25 +9284,25 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "96d2729b-410a-4d62-999b-32fa5b3486dd")
+			(uuid "2c679273-5ee2-4dda-952f-31fac0236361")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor, small symbol"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "cef2c11b-ad49-4d0f-893f-515bdc22e912")
+			(uuid "866e79aa-fe4e-4d93-b72f-149aaa45c8f4")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "PN" "RC0603FR-13200RL"
+		(property "PN" "RC0603FR-07200RL"
 			(at 344.938 -58.938 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -9290,7 +9319,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "85c81345-fcc2-4766-b305-93c73c29afd9")
+			(uuid "39cbfef1-e614-424b-a454-798471d59dd6")
 			(effects
 				(font
 					(size 1 1)
@@ -9403,7 +9432,7 @@
 		(property "Reference" "R19"
 			(at 0.9889 1.5539 0)
 			(layer "F.SilkS")
-			(uuid "bc8d00bf-067d-496f-9c87-80924966b339")
+			(uuid "6d028b5e-81d8-41ad-9346-a92cb5250a23")
 			(effects
 				(font
 					(size 1 1)
@@ -9414,7 +9443,7 @@
 		(property "Value" "200"
 			(at 0 1.43 0)
 			(layer "F.Fab")
-			(uuid "753f24df-a057-4482-99c8-16b230e6e440")
+			(uuid "2e69baae-24eb-4133-a39e-ba7678ade723")
 			(effects
 				(font
 					(size 1 1)
@@ -9426,25 +9455,25 @@
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "49c9be6e-875f-44d6-94a1-ad3b37b9cb80")
+			(uuid "5cee30da-bdf7-45df-b0cf-8105a6969d73")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor, small symbol"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "482614a7-6641-40d8-80b4-dfe4f56269e0")
+			(uuid "066fa58c-5dca-4f75-b159-a759f707319b")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "PN" "RC0603FR-13200RL"
+		(property "PN" "RC0603FR-07200RL"
 			(at 381.1778 278.3078 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -9461,7 +9490,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0c9e609e-5114-4e74-baad-ccafdb23ab34")
+			(uuid "8ff06e98-e48f-4137-8fe5-71bc7beb3861")
 			(effects
 				(font
 					(size 1 1)
@@ -9574,7 +9603,7 @@
 		(property "Reference" "R21"
 			(at 1.1 -1.43 90)
 			(layer "F.SilkS")
-			(uuid "ad4c9699-4552-4635-a113-09d098265673")
+			(uuid "1a05ad95-3bf2-4cc5-9f45-2aa2e85d5567")
 			(effects
 				(font
 					(size 1 1)
@@ -9585,7 +9614,7 @@
 		(property "Value" "10k"
 			(at 0 1.43 90)
 			(layer "F.Fab")
-			(uuid "9b9ba396-7850-44e2-9c60-d094673c1825")
+			(uuid "63baf48e-b9a0-4ab4-af9b-0e02100d0d65")
 			(effects
 				(font
 					(size 1 1)
@@ -9597,25 +9626,25 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3d553c56-738d-4f4f-99fb-614cecf613d3")
+			(uuid "ca6b2ba4-1ead-44b7-9dda-37ee1d37f80e")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor, small symbol"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2e86f965-e264-4dea-8e2b-5d23f0d132ac")
+			(uuid "ae723856-6d45-4f72-9171-066adba8b712")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "PN" "ERJ-3GEYJ103V"
+		(property "PN" "RC0603FR-0710KL"
 			(at 53.3654 304.038 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -9627,12 +9656,12 @@
 				)
 			)
 		)
-		(property "MFN" "Panasonic"
+		(property "MFN" "Yageo"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6d4d5ae4-ff59-4da0-9083-79cf5ed1a4e5")
+			(uuid "43aaedee-4e93-454d-8320-d62ed21cf39f")
 			(effects
 				(font
 					(size 1 1)
@@ -9745,7 +9774,7 @@
 		(property "Reference" "R22"
 			(at 3.2 0 90)
 			(layer "F.SilkS")
-			(uuid "797533ba-d870-4244-a397-a328936f4974")
+			(uuid "462e5c21-10d6-44ae-80d0-ef890acbc9a2")
 			(effects
 				(font
 					(size 1 1)
@@ -9756,7 +9785,7 @@
 		(property "Value" "200"
 			(at 0 1.43 90)
 			(layer "F.Fab")
-			(uuid "3721244c-5b83-4e34-a42b-5565e85c5755")
+			(uuid "bdd4c109-a493-43ba-88f2-938e5a44b14c")
 			(effects
 				(font
 					(size 1 1)
@@ -9768,25 +9797,25 @@
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1020a5ab-3101-4226-b8f4-7779aa832a71")
+			(uuid "dac266c1-ca02-4d34-ae7d-ad42ded113ca")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor, small symbol"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "277fc851-bce3-451c-bd6e-1c2ae43481b0")
+			(uuid "7a8eaaa3-37b0-4457-aa19-6c06fbce1430")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "PN" "RC0603FR-13200RL"
+		(property "PN" "RC0603FR-07200RL"
 			(at 49.4391 333.8369 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -9803,7 +9832,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "36d8fbb4-406c-4984-93a5-43d35fa9583f")
+			(uuid "870de3cd-e88b-460f-a8dd-c2e5e9a2fbbd")
 			(effects
 				(font
 					(size 1 1)
@@ -9916,7 +9945,7 @@
 		(property "Reference" "R23"
 			(at -3.1115 -0.0254 90)
 			(layer "F.SilkS")
-			(uuid "5b9d71ee-3d54-463a-9239-a81d48333404")
+			(uuid "bb04fb09-060f-4879-a2fe-23bcb83b3d8c")
 			(effects
 				(font
 					(size 1 1)
@@ -9927,7 +9956,7 @@
 		(property "Value" "200"
 			(at 0 1.43 90)
 			(layer "F.Fab")
-			(uuid "03623e22-aafa-4b8c-af2c-420df38b257d")
+			(uuid "9d08ba38-9937-489c-8927-461a4c1d8c7b")
 			(effects
 				(font
 					(size 1 1)
@@ -9939,25 +9968,25 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "197b40e5-ff0b-4a87-84be-848cc9dc723f")
+			(uuid "2e434de8-4a88-46ce-86ef-aa2cbe8e2d92")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor, small symbol"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "274861a1-f801-4c6f-8482-e166582e621b")
+			(uuid "bf6617f6-b78c-4b85-9cba-367d03ba9c5e")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "PN" "RC0603FR-13200RL"
+		(property "PN" "RC0603FR-07200RL"
 			(at 313.3852 -68.6054 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -9974,7 +10003,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3b2da33c-36c6-4430-8a26-f8d672944144")
+			(uuid "3accd487-587f-4b01-a6db-ae1a359c9b8d")
 			(effects
 				(font
 					(size 1 1)
@@ -10087,7 +10116,7 @@
 		(property "Reference" "R24"
 			(at 3.175 0.0508 90)
 			(layer "F.SilkS")
-			(uuid "1871e183-22d2-4d51-ad38-60ca89820bc9")
+			(uuid "2874cbc2-d283-40dd-9f64-c5bcde1c1225")
 			(effects
 				(font
 					(size 1 1)
@@ -10098,7 +10127,7 @@
 		(property "Value" "4.7"
 			(at 0 1.43 90)
 			(layer "F.Fab")
-			(uuid "745a5e54-cc9c-4ba1-96e4-2108b66e1b18")
+			(uuid "99723b27-da4b-47b5-929f-5b800ed22e8c")
 			(effects
 				(font
 					(size 1 1)
@@ -10110,25 +10139,25 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4f2142e4-bdcc-4330-b43a-f560f4a6ea58")
+			(uuid "81e59fa2-1703-4250-b605-fa1c451ef458")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor, small symbol"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "10f52f4f-47a4-4c81-a5d7-a968807d42c7")
+			(uuid "02551caf-c363-4580-8426-67f835ca3963")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "PN" "SDR03EZPF4R70"
+		(property "PN" "RC0603FR-074R7L"
 			(at 311.9247 -73.8251 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -10140,12 +10169,12 @@
 				)
 			)
 		)
-		(property "MFN" "ROHM Semiconductor"
+		(property "MFN" "Yageo"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d7fef836-df7e-44ba-a60e-c55165f9be98")
+			(uuid "2c500c04-b5dd-4346-920d-e143c9e100fd")
 			(effects
 				(font
 					(size 1 1)
@@ -10258,7 +10287,7 @@
 		(property "Reference" "R25"
 			(at 3.2004 0.0508 90)
 			(layer "F.SilkS")
-			(uuid "7d23c197-5bd8-4df0-a8f7-a337567f417e")
+			(uuid "ff397e5c-58b2-4347-b44b-96035dc30a11")
 			(effects
 				(font
 					(size 1 1)
@@ -10269,7 +10298,7 @@
 		(property "Value" "200"
 			(at 0 1.43 90)
 			(layer "F.Fab")
-			(uuid "1b085e7e-5602-480c-b85a-3048b51acf17")
+			(uuid "d9b034a4-273a-4bdb-8310-5a484abbe8be")
 			(effects
 				(font
 					(size 1 1)
@@ -10281,25 +10310,25 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6602b636-879d-4b46-8fea-b988cb664d95")
+			(uuid "a747836d-ba28-4c15-8e4e-9c8cbf7d9746")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor, small symbol"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9218cd70-c80e-48a4-8971-feaa5b0706a6")
+			(uuid "f47579e5-742d-4efa-867a-28166cb623f0")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "PN" "RC0603FR-13200RL"
+		(property "PN" "RC0603FR-07200RL"
 			(at 313.7535 -75.6793 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -10316,7 +10345,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "995d76d9-db61-4e9a-89f7-cfc0ff0acb2e")
+			(uuid "562638ee-b403-4386-9068-9fe91bb043dd")
 			(effects
 				(font
 					(size 1 1)
@@ -10429,7 +10458,7 @@
 		(property "Reference" "R26"
 			(at 0 -2.28 0)
 			(layer "F.SilkS")
-			(uuid "1326e2c1-e2d0-4346-8191-2424ab861f23")
+			(uuid "a80f6181-c28e-4329-9d2e-b1f27be3551d")
 			(effects
 				(font
 					(size 1 1)
@@ -10440,7 +10469,7 @@
 		(property "Value" "49.9"
 			(at 0 2.28 0)
 			(layer "F.Fab")
-			(uuid "d2d7c80f-c7b0-4170-9320-d38361a883cd")
+			(uuid "224c0e23-6ea3-4c8b-8c31-d3eb8c2cc0f4")
 			(effects
 				(font
 					(size 1 1)
@@ -10452,25 +10481,25 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "13cc2b20-acd5-4e33-8e8d-bba4c65eed57")
+			(uuid "39c07602-ded4-4a9f-b393-e6a209908752")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor, small symbol"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0e2e721c-8d3f-4461-a4c2-2164e2e13174")
+			(uuid "feb139a9-8019-41f7-b51b-6fc2636dc71b")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "PN" "CRCW121049R9FKEA"
+		(property "PN" "RC1210FR-0749R9L"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -10482,12 +10511,12 @@
 				)
 			)
 		)
-		(property "MFN" "Vishay / Dale"
+		(property "MFN" "Yageo"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9886db19-8b1d-43d4-ba26-62288f388540")
+			(uuid "83fb28c9-6c27-4415-8d42-015f411bdbb1")
 			(effects
 				(font
 					(size 1 1)
@@ -10600,7 +10629,7 @@
 		(property "Reference" "U8"
 			(at -2.4869 -4.1496 0)
 			(layer "F.SilkS" knockout)
-			(uuid "5ea2b3e5-65d3-4e2c-9fc2-6003acb1037d")
+			(uuid "44230d61-5618-4e05-a970-300ef8bfc633")
 			(effects
 				(font
 					(face "KiCad Font")
@@ -10613,7 +10642,7 @@
 		(property "Value" "ADG1613"
 			(at 0 3.45 0)
 			(layer "F.Fab")
-			(uuid "c92a0f64-22ea-411e-a21d-b4b2e3c58336")
+			(uuid "8896e153-5599-432c-b416-3fd99b21253e")
 			(effects
 				(font
 					(size 1 1)
@@ -10625,25 +10654,25 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6ab8c579-e71a-4ece-8666-92f107ce3149")
+			(uuid "3da582a2-2422-4494-be68-e42d6ac4eaeb")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "1.5 Ω On Resistance, ±15 V/+12 V/±5 V, iCMOS, Quad SPST Switches"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9b15b1f8-4c6d-46fa-9ef6-ce44d4ab72c7")
+			(uuid "d9a1b5a1-81d8-4683-a137-e86bb569c7b9")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "PN" "ADG1613BRUZ"
+		(property "PN" "ADG1613BRUZ-REEL7"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -10660,7 +10689,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "039abec6-f4e9-4238-b4a0-1388b5f6936c")
+			(uuid "da5a4dfa-42d9-4f85-9969-0dbb7fcdcca4")
 			(effects
 				(font
 					(size 1 1)
@@ -11040,7 +11069,7 @@
 		(property "Reference" "U9"
 			(at -2.5504 -4.2817 0)
 			(layer "F.SilkS" knockout)
-			(uuid "a7534f7b-4ffd-469b-81d3-7584b2c032c7")
+			(uuid "4e94442f-b21f-4cad-8f7d-5b50389dc102")
 			(effects
 				(font
 					(face "KiCad Font")
@@ -11053,7 +11082,7 @@
 		(property "Value" "LTC6228xS8"
 			(at 0 3.4 0)
 			(layer "F.Fab")
-			(uuid "9291b2d3-b96b-4045-a720-a92b357af748")
+			(uuid "e365931e-625b-4d19-a768-60c5797e568b")
 			(effects
 				(font
 					(size 1 1)
@@ -11065,18 +11094,18 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e08159e2-f4ca-4510-b691-01f8516be487")
+			(uuid "f86f0757-0dcf-4cfb-a3c0-16e6cb9ce059")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Low Distortion Rail-to-Rail Output Op Amp with Shutdown, SO-8"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e947bb3c-5a62-4c09-81af-a2e53148afe5")
+			(uuid "767c1e0e-be33-48c1-ada4-fcbb82ed8279")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11100,7 +11129,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "de17816c-fe23-46d3-a36b-c42a7ea9cb9e")
+			(uuid "eb9e6bdd-a4ee-4203-bd92-f38ebb1091aa")
 			(effects
 				(font
 					(size 1 1)
@@ -11438,7 +11467,7 @@
 			(at -3.96 -3 90)
 			(layer "F.SilkS" knockout)
 			(hide yes)
-			(uuid "2862044d-86d3-435c-9945-0004f4af1cf3")
+			(uuid "729ee197-d6b5-4c53-b169-2f85cd7a8da5")
 			(effects
 				(font
 					(face "KiCad Font")
@@ -11451,7 +11480,7 @@
 		(property "Value" "REF"
 			(at 0.0625 -8 0)
 			(layer "F.SilkS" knockout)
-			(uuid "4ea53055-b2c2-49ee-be46-186225552053")
+			(uuid "91f6010a-4c22-4a6e-b3d7-30388c574aaf")
 			(effects
 				(font
 					(face "KiCad Font")
@@ -11465,25 +11494,25 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a3a875a5-457a-422c-b6c3-e5a9e34822ba")
+			(uuid "06b5aaf0-4c3d-4ba3-832e-c22274c1ea22")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4cdabd93-46f9-4a18-97d7-5eeaeea1ab64")
+			(uuid "62cbac3f-b928-4f95-bcbf-26b421961fdd")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "MFN" "Amphenol"
+		(property "MFN" "Amphenol RF"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -11848,7 +11877,7 @@
 			(at -3.96 -3 90)
 			(layer "F.SilkS" knockout)
 			(hide yes)
-			(uuid "8b86997a-27a2-4ff9-853b-fd1ca86fdb4a")
+			(uuid "ba562c1d-6c2b-47f1-a1e2-c8d823e7aefd")
 			(effects
 				(font
 					(face "KiCad Font")
@@ -11861,7 +11890,7 @@
 		(property "Value" "IN"
 			(at 0.5 -8 0)
 			(layer "F.SilkS" knockout)
-			(uuid "adc54f46-71d9-4aa1-ba90-4ce4fd032524")
+			(uuid "9ea280e5-e4e1-4f8f-913d-e9dd66a11fdd")
 			(effects
 				(font
 					(face "KiCad Font")
@@ -11875,25 +11904,25 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "eb31fd66-9e04-42aa-8766-4f03c7fe8eac")
+			(uuid "8300dbd3-eced-4bce-a280-49d2afcafd5d")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9a76696c-378b-4f2f-813f-0a26174cb7bd")
+			(uuid "d3fb0550-656f-4813-aed0-11957d9a5c3a")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "MFN" "Amphenol"
+		(property "MFN" "Amphenol RF"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -12259,7 +12288,7 @@
 			(at 0 4 90)
 			(layer "F.SilkS" knockout)
 			(hide yes)
-			(uuid "2b24b279-d309-4a3d-9e22-076a69b89fe3")
+			(uuid "2a0e8bbf-6919-4619-9161-d3c435cf7296")
 			(effects
 				(font
 					(face "KiCad Font")
@@ -12272,7 +12301,7 @@
 		(property "Value" "Error_Out"
 			(at -10 -4.6 180)
 			(layer "F.SilkS" knockout)
-			(uuid "500a06b6-538f-4e51-8b4d-f1b154cc355f")
+			(uuid "3a9ff83e-85c8-4408-8b06-1c2f58f4c952")
 			(effects
 				(font
 					(face "KiCad Font")
@@ -12286,25 +12315,25 @@
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5083af5d-33ba-42b8-85e0-1f758c94ec60")
+			(uuid "2bd799aa-581a-41b9-9857-47ed9c8cd851")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "125341a4-ecdb-40ec-bf04-e638342aebbc")
+			(uuid "002c6d6b-7bf1-4d4a-ab2b-e67876e38bad")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "MFN" "Linx Technologies"
+		(property "MFN" "Amphenol RF"
 			(at 113.9 323.9 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -12316,7 +12345,7 @@
 				)
 			)
 		)
-		(property "PN" "CONBNC002"
+		(property "PN" "B6252HB-NPP3G-50"
 			(at 113.9 323.9 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -12700,7 +12729,7 @@
 			(at 0 4 0)
 			(layer "F.SilkS" knockout)
 			(hide yes)
-			(uuid "f38a173c-a65a-4945-9e31-14e741f50bb2")
+			(uuid "25513656-07de-4242-b713-1bf7400bddd1")
 			(effects
 				(font
 					(face "KiCad Font")
@@ -12713,7 +12742,7 @@
 		(property "Value" "Fast_Out"
 			(at -10 -5.1 180)
 			(layer "F.SilkS" knockout)
-			(uuid "5438656f-16eb-4d12-b3f6-7c7ad1ab222c")
+			(uuid "12de7c06-4066-444f-ad0d-d7bf6165cc10")
 			(effects
 				(font
 					(face "KiCad Font")
@@ -12727,25 +12756,25 @@
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "df1e85f0-f393-49e8-b127-dfa7808a1158")
+			(uuid "08f0508e-7242-4d0f-975b-9584ea54cab9")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "06b9774c-5372-48eb-bf89-2eab947e5011")
+			(uuid "3fb11cc8-d7c6-4ee0-a428-bd950659c27b")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "MFN" "Linx Technologies"
+		(property "MFN" "Amphenol RF"
 			(at 89.9 347.9 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -12757,7 +12786,7 @@
 				)
 			)
 		)
-		(property "PN" "CONBNC002"
+		(property "PN" "B6252HB-NPP3G-50"
 			(at 89.9 347.9 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -13139,7 +13168,7 @@
 		(property "Reference" "J5"
 			(at 9.9765 0.3485 0)
 			(layer "F.SilkS" knockout)
-			(uuid "1e78fbb9-9cc6-4346-9278-241d4f95d3d9")
+			(uuid "22f83cfa-249d-4e8f-84ca-5b736593f668")
 			(effects
 				(font
 					(face "KiCad Font")
@@ -13152,7 +13181,7 @@
 		(property "Value" "Switch"
 			(at 3 4 90)
 			(layer "F.Fab")
-			(uuid "35e66960-15f3-4407-94db-40375e4dd060")
+			(uuid "9759891d-d0ad-4cc1-b458-3070e8bff63a")
 			(effects
 				(font
 					(size 1 1)
@@ -13164,18 +13193,18 @@
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c81abdcd-1b66-4a1b-a5f0-c20ff9609040")
+			(uuid "6c170ff7-7600-42c7-8ddc-0b2f44eea3da")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9e04c0c2-ec8b-4d32-bcfd-e72524167784")
+			(uuid "2caa013d-dba5-4dea-a7c5-7f4426e3fc66")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13199,7 +13228,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a43cc01c-4b3c-4523-a116-1aee91aa2922")
+			(uuid "1524c1ad-67c9-4d9d-9485-a21a92697101")
 			(effects
 				(font
 					(size 1 1)
@@ -13640,7 +13669,7 @@
 		(property "Reference" "C39"
 			(at 0 -1.43 90)
 			(layer "F.SilkS")
-			(uuid "c5f1c456-488a-433e-9326-1014d98b12e6")
+			(uuid "6cadd38d-e55d-4b9b-96f8-9e56ba8be157")
 			(effects
 				(font
 					(size 1 1)
@@ -13651,7 +13680,7 @@
 		(property "Value" "100n"
 			(at 0 1.43 90)
 			(layer "F.Fab")
-			(uuid "ac299a2f-edc5-492e-9922-495ee36d42ed")
+			(uuid "9e0b3817-1b67-464b-ade3-ea31b3ef1d01")
 			(effects
 				(font
 					(size 1 1)
@@ -13663,29 +13692,29 @@
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4073680a-2ee7-43ad-8c37-d63564058a75")
+			(uuid "73b59c8f-d7bc-4faa-ab49-b4481f90ad3f")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3430fa84-b247-44bf-a463-003a5927e157")
+			(uuid "301735f0-17d5-499c-b2d8-000baf1f354e")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "MFN" "KEMET"
+		(property "PN" "GCM188R71H104KA57J"
 			(at 49.6189 307.7337 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "18dcb2df-a171-4ef6-bb7d-55d6ad6705bf")
+			(uuid "65603ab8-d40f-406a-a381-516e168db777")
 			(effects
 				(font
 					(size 1 1)
@@ -13693,11 +13722,12 @@
 				)
 			)
 		)
-		(property "PN" "C0603C104K5RAC3121"
-			(at 49.6189 307.7337 0)
+		(property "MFN" "Murata"
+			(at 0 0 270)
+			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "65603ab8-d40f-406a-a381-516e168db777")
+			(uuid "9314a50c-156b-4a21-8f39-72026afbc78f")
 			(effects
 				(font
 					(size 1 1)
@@ -13810,7 +13840,7 @@
 		(property "Reference" "C11"
 			(at -3.1 0 90)
 			(layer "F.SilkS")
-			(uuid "f29df8c4-1945-4718-b9d1-1e57963cf887")
+			(uuid "9054cc6a-8689-4d6a-947a-35baa71a1802")
 			(effects
 				(font
 					(size 1 1)
@@ -13821,7 +13851,7 @@
 		(property "Value" "10u"
 			(at 0 2.3 0)
 			(layer "F.Fab")
-			(uuid "1e13c654-4655-4d5a-9f92-57e57168c62d")
+			(uuid "4867fdbb-9caf-49a2-a619-3b9d8b145029")
 			(effects
 				(font
 					(size 1 1)
@@ -13833,30 +13863,30 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d616bc1a-f11b-4a75-a44e-01f9fc2ddc91")
+			(uuid "fa6b25c2-68a4-46bf-a3c1-ef27104fe314")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ad6990c9-3b27-4fe8-a947-4fe7d7383b06")
+			(uuid "67687f50-9f3d-4a9e-b3df-488927949d8e")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "MFN" "TDK"
+		(property "PN" "GCM32EC71H106KA03L"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "84121a19-932b-4eca-9e36-6a8c26e320b1")
+			(uuid "76c3206f-124c-4b64-ba3d-58299be393ac")
 			(effects
 				(font
 					(size 1 1)
@@ -13864,12 +13894,12 @@
 				)
 			)
 		)
-		(property "PN" "C3225X7R2A106K250AC"
+		(property "MFN" "Murata"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "76c3206f-124c-4b64-ba3d-58299be393ac")
+			(uuid "913dbf31-9fe2-438e-bc7d-7d6ced24bd03")
 			(effects
 				(font
 					(size 1 1)
@@ -14023,6 +14053,32 @@
 				)
 			)
 		)
+		(property "PN" "RC0603JR-070RL"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "438849c9-be2f-4519-9d6b-2fe4d7a38122")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFN" "Yageo"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6e37446c-6ad2-431b-85e2-b163edc66c5f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/977b6fd6-8081-4900-bfbc-1eda0a5a3380")
 		(sheetname "/")
@@ -14128,7 +14184,7 @@
 		(property "Reference" "U2"
 			(at -2 -12.9 0)
 			(layer "F.SilkS" knockout)
-			(uuid "4e4b701e-b749-4709-a37d-2aea3d1dff5e")
+			(uuid "d14dfd09-56fd-4a0d-9ff2-d10055e7877e")
 			(effects
 				(font
 					(face "KiCad Font")
@@ -14141,7 +14197,7 @@
 		(property "Value" "LT3045EMSE"
 			(at 0 2.97 0)
 			(layer "F.Fab")
-			(uuid "f07c79c8-c878-4fea-97b9-24cf22549916")
+			(uuid "2c1999b2-7d14-47a3-94ca-f11670d25f4b")
 			(effects
 				(font
 					(size 1 1)
@@ -14153,25 +14209,25 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e262d7c8-d79f-4e34-9c67-fa349ada1077")
+			(uuid "ce1ac1f3-55f7-4fd0-9339-710592a98988")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "500mA, Adjustable, Ultralow Noise, Ultrahigh PSRR Linear Regulator, MSOP-12"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f8a3cd94-01f2-48d6-978a-6f9554b8c15a")
+			(uuid "f3d365fc-d434-46b4-828d-5bc7cbf90b32")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "PN" "LT3045EMSE#PBF"
+		(property "PN" "LT3045HMSE#TRPBF"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14189,7 +14245,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7871bb1d-00de-4e30-b158-bb1f502154d6")
+			(uuid "72b4ab9f-c7f7-4054-89b4-7c25c581397f")
 			(effects
 				(font
 					(size 1 1)
@@ -14606,7 +14662,7 @@
 		(property "Reference" "U3"
 			(at 2.8 7.7 0)
 			(layer "F.SilkS" knockout)
-			(uuid "8fd0125c-e0d9-4300-ba4c-f0d0835c2552")
+			(uuid "40c5f50b-9136-4499-bf0b-444e937dfe09")
 			(effects
 				(font
 					(face "KiCad Font")
@@ -14619,7 +14675,7 @@
 		(property "Value" "LT3094EMSE"
 			(at 0 2.97 0)
 			(layer "F.Fab")
-			(uuid "5a1a2c12-9eb3-4de8-9265-d467c8f1a181")
+			(uuid "e580552b-6463-4d55-9092-86626d267925")
 			(effects
 				(font
 					(size 1 1)
@@ -14631,25 +14687,25 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "88b951a7-1d29-4b07-8d38-98c64777208a")
+			(uuid "5333f57b-6cae-4384-a1c9-8d34f7bc4806")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "-500mA, Adjustable, Ultralow Noise, Ultrahigh PSRR RF Negative Linear Regulator, MSOP-12"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "202d29ff-fd00-450e-871f-1ea6b39c1c2b")
+			(uuid "a22a5018-7f68-48eb-b07a-d4c5c8b178d6")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "PN" "LT3094EMSE#PBF"
+		(property "PN" "LT3094IMSE#TRPBF "
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14667,7 +14723,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2462909f-2c9e-45da-8f75-48bef3e8e046")
+			(uuid "6d605c15-b78c-4a05-88b4-602c5a5513cf")
 			(effects
 				(font
 					(size 1 1)
@@ -15084,7 +15140,7 @@
 		(property "Reference" "D1"
 			(at 0 -3 90)
 			(layer "F.SilkS")
-			(uuid "bb1bf76e-a71d-4c05-92a0-489529852570")
+			(uuid "6687ec55-e680-44ba-a358-1da8c121f29f")
 			(effects
 				(font
 					(size 1 1)
@@ -15095,7 +15151,7 @@
 		(property "Value" "SMB"
 			(at 0 3.1 90)
 			(layer "F.Fab")
-			(uuid "ca88c46b-1a5f-4277-bddf-050468398361")
+			(uuid "e9620344-1f7f-448d-9421-6e82750fedf5")
 			(effects
 				(font
 					(size 1 1)
@@ -15108,7 +15164,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7d82c1f8-e62e-447a-afd3-bdc7cdca3ac4")
+			(uuid "cea3922c-105d-4a9b-a2a6-ce834713f413")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15116,12 +15172,12 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Bidirectional transient-voltage-suppression diode"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2d268e00-a1cf-4159-9418-f0569c194f1d")
+			(uuid "91932c1a-728a-4e0f-b2fe-22d2d11c63f4")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15390,7 +15446,7 @@
 		(property "Reference" "C7"
 			(at -0.1 1.9 90)
 			(layer "F.SilkS")
-			(uuid "17a288ae-58ad-47bc-9f71-6c3183c400c4")
+			(uuid "0a9ed41a-609d-4edb-82a8-01f3b5ea1b28")
 			(effects
 				(font
 					(size 1 1)
@@ -15401,7 +15457,7 @@
 		(property "Value" "100n"
 			(at 0 1.85 90)
 			(layer "F.Fab")
-			(uuid "ac0d057f-01c3-4860-bb93-1455fb0d9f57")
+			(uuid "29302462-6535-49c2-aba4-bfc1f6272b41")
 			(effects
 				(font
 					(size 1 1)
@@ -15413,25 +15469,25 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "60c364e9-6279-45b2-afba-c284f9a8ebcc")
+			(uuid "f8d5c17a-40be-4c9f-bdf3-343dacb22317")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "394cd828-bfd9-4f70-9cd3-abdb8c81ffc5")
+			(uuid "dc9024cc-8915-4b94-b676-84e7aa718eca")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "PN" "GRM3195C2A104JA01D"
+		(property "PN" "GCM31C5C1H104JA16K"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15444,12 +15500,12 @@
 				)
 			)
 		)
-		(property "MFN" "Murata-Electronics"
+		(property "MFN" "Murata"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "80c27e06-e092-4ee1-b29d-d73e55b47815")
+			(uuid "2d851a6f-3cfe-4865-9cdc-e88308c140c9")
 			(effects
 				(font
 					(size 1 1)
@@ -15562,7 +15618,7 @@
 		(property "Reference" "U1"
 			(at 0.55 -6 0)
 			(layer "F.SilkS" knockout)
-			(uuid "62c94fab-bca4-4e28-8131-bd19660625ab")
+			(uuid "6a91bb8d-294a-479d-bad3-d6b52677aac6")
 			(effects
 				(font
 					(size 1.5 1.5)
@@ -15573,7 +15629,7 @@
 		(property "Value" "HMC439QS16G"
 			(at 0 3.5 0)
 			(layer "F.Fab")
-			(uuid "88859291-3642-462e-b581-6ad6823eebb2")
+			(uuid "f61df891-172a-4e5c-88cc-98a6fc1de572")
 			(effects
 				(font
 					(size 1 1)
@@ -15585,7 +15641,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9bf891fc-94ef-423d-8f02-21c57d5e9861")
+			(uuid "50c80b97-4ed1-456f-913e-aad6ec6c31e1")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15596,7 +15652,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9c5acf43-5ba9-4ab9-90f5-5cbd96246b1d")
+			(uuid "f6a5e0e6-4aee-474d-bd68-cf0cafe62373")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15996,7 +16052,7 @@
 		(property "Reference" "C12"
 			(at 0 -2.3 90)
 			(layer "F.SilkS")
-			(uuid "532d276a-ae99-47e2-ab70-40a8eafddf48")
+			(uuid "c6352558-1f3f-4c5d-bf30-42e5665c92df")
 			(effects
 				(font
 					(size 1 1)
@@ -16007,7 +16063,7 @@
 		(property "Value" "10u"
 			(at 0 2.3 90)
 			(layer "F.Fab")
-			(uuid "58867c31-bcb3-4b77-b20f-e9b69ff701f0")
+			(uuid "e77487e9-cf84-499b-a94d-fe61ef286d08")
 			(effects
 				(font
 					(size 1 1)
@@ -16019,25 +16075,25 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ab9eca7e-4bfa-4237-a6c9-9df9b155ce3c")
+			(uuid "5563823f-b0c6-4813-9423-5a5ca0f214a5")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "69bbb31e-17a9-42ec-bfaa-dd0a18581a89")
+			(uuid "2d9c9cad-c1e7-47cb-b613-fa85bfb09d38")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "PN" "C3225X7R2A106K250AC"
+		(property "PN" "GCM32EC71H106KA03L"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16050,12 +16106,12 @@
 				)
 			)
 		)
-		(property "MFN" "TDK"
+		(property "MFN" "Murata"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "71272198-4014-48cf-ad4a-ca97b69990a3")
+			(uuid "eb50bafa-1704-4846-8b44-9563b5fb8c21")
 			(effects
 				(font
 					(size 1 1)
@@ -16168,7 +16224,7 @@
 		(property "Reference" "U10"
 			(at 0 -7.925 0)
 			(layer "F.SilkS" knockout)
-			(uuid "e076a3bc-a682-4db6-b6d8-5b18ab2be7de")
+			(uuid "72b71376-2395-4f61-9908-4ce7083e505c")
 			(effects
 				(font
 					(face "KiCad Font")
@@ -16181,7 +16237,7 @@
 		(property "Value" "HMC365S8G"
 			(at 0 3.4 0)
 			(layer "F.Fab")
-			(uuid "f610d8d9-da33-4e1d-8e61-a517233779cb")
+			(uuid "6b593880-6e81-4436-8342-a0ed9f8cdc9a")
 			(effects
 				(font
 					(size 1 1)
@@ -16193,25 +16249,25 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "75a5056d-1abc-412d-a477-9fb3d41f4ace")
+			(uuid "2d888a9d-8e93-41e1-bb1c-b20f67a10520")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "DIVIDE-BY-4, DC - 13 GHz"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4239ee86-0710-492b-a5ad-bac5ea55e7bc")
+			(uuid "d87b73cf-8596-4856-af41-44a806c77a92")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "PN" "HMC365S8GETR"
+		(property "PN" "HMC365S8GE"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16242,7 +16298,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b7e1841f-0707-4463-9f3c-34db9a6c0643")
+			(uuid "604c0a94-1fec-47b0-b489-65eba89614b7")
 			(effects
 				(font
 					(size 1 1)
@@ -16259,7 +16315,7 @@
 				(pins "5" "7" "8" "9" "2" "6" "4" "3" "1")
 			)
 		)
-		(attr smd)
+		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -2.06 -2.56)
@@ -16618,7 +16674,7 @@
 		(property "Reference" "C41"
 			(at 1.1 -1.825 0)
 			(layer "F.SilkS")
-			(uuid "cfd1dfd4-7b4c-4a5f-8330-509d1c1eab41")
+			(uuid "d455b852-21e0-4fc9-a6b6-3f601fcad113")
 			(effects
 				(font
 					(size 1 1)
@@ -16629,7 +16685,7 @@
 		(property "Value" "100p"
 			(at 0 1.43 0)
 			(layer "F.Fab")
-			(uuid "483122fd-6d72-4edd-86c5-207591abf806")
+			(uuid "45c8819f-971d-42f8-b8b0-7d52f767e902")
 			(effects
 				(font
 					(size 1 1)
@@ -16641,25 +16697,25 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7f4b449d-f7d7-4a2a-a5a3-1556e88f5589")
+			(uuid "7bf6eac3-bea0-4409-a55e-758439936292")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d522f16d-4aec-4e39-84f4-823becd8b46a")
+			(uuid "2f5aa488-8275-43e7-b791-a14f968071b2")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "PN" "CGJ3E2C0G2A101J080AA"
+		(property "PN" "GCM1885C1H101JA16D"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16672,12 +16728,12 @@
 				)
 			)
 		)
-		(property "MFN" "TDK"
+		(property "MFN" "Murata"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5a772913-6561-4df3-8985-a5bc1538836f")
+			(uuid "a8f2ddd3-bfa8-4794-9f5e-d4ebb23878c5")
 			(effects
 				(font
 					(size 1 1)
@@ -16790,7 +16846,7 @@
 		(property "Reference" "C31"
 			(at -3.1 0 180)
 			(layer "F.SilkS")
-			(uuid "22bb0061-6d57-49d8-80f8-e50885230f1c")
+			(uuid "72072d17-c59b-4112-ad16-dec24c750226")
 			(effects
 				(font
 					(size 1 1)
@@ -16801,7 +16857,7 @@
 		(property "Value" "100n"
 			(at 0 1.43 90)
 			(layer "F.Fab")
-			(uuid "cfe5496d-e58e-4cab-89b3-663d3f7b5faa")
+			(uuid "add755a6-f556-4e33-ac66-60a56d832b88")
 			(effects
 				(font
 					(size 1 1)
@@ -16813,30 +16869,30 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c028260a-bd90-4ec0-90f6-af5e08134c6a")
+			(uuid "9d725c5d-8089-41a9-9e2b-368a76e8fe13")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2bb39256-97a7-41ee-a276-3777e705b882")
+			(uuid "894e31c4-736f-4d36-bdad-0ca8a718b51f")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "MFN" "KEMET"
+		(property "PN" "GCM188R71H104KA57J"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "890fe296-328a-45d6-bfe6-4a72e9aedf88")
+			(uuid "9405ac47-fd44-4975-99e1-fda4a8ce8ea9")
 			(effects
 				(font
 					(size 1 1)
@@ -16844,12 +16900,12 @@
 				)
 			)
 		)
-		(property "PN" "C0603C104K5RAC3121"
+		(property "MFN" "Murata"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9405ac47-fd44-4975-99e1-fda4a8ce8ea9")
+			(uuid "e411e04b-55fe-4871-b608-e09030d67f8b")
 			(effects
 				(font
 					(size 1 1)
@@ -16962,7 +17018,7 @@
 		(property "Reference" "C29"
 			(at 4.7 0 180)
 			(layer "F.SilkS")
-			(uuid "e9e4be28-6125-4f5e-bdfd-d3910d241d14")
+			(uuid "d3e5a0df-74b0-4763-a3f4-7e968cba9407")
 			(effects
 				(font
 					(size 1 1)
@@ -16973,7 +17029,7 @@
 		(property "Value" "100u"
 			(at 1.25 3.75 90)
 			(layer "F.Fab")
-			(uuid "48fb8e16-ce44-4a52-86c6-5607f705c6e6")
+			(uuid "90983edf-d2bf-4e2b-ab63-ddb7f459f080")
 			(effects
 				(font
 					(size 1 1)
@@ -16985,25 +17041,25 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "cea1a222-7785-49ae-ae58-044d54973ec8")
+			(uuid "1c84b2d2-9aee-4c2a-9708-c7784538ca44")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Polarized capacitor, small symbol"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "17ba4d66-2ebc-4713-81b5-718ed0047e1d")
+			(uuid "c84c920f-a93b-4fe0-80b4-fcae50232dac")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "PN" "ECA-1AM101I"
+		(property "PN" "25YXJ100M5X11"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17016,12 +17072,12 @@
 				)
 			)
 		)
-		(property "MFN" "Panasonic"
+		(property "MFN" "Rubycon"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "45c47011-dfe3-4c60-b6f6-3efc3274549c")
+			(uuid "fdd64a36-4e24-46c9-814e-c9a2e584e12c")
 			(effects
 				(font
 					(size 1 1)
@@ -18348,7 +18404,7 @@
 		(property "Reference" "C40"
 			(at -2.025 0.21 180)
 			(layer "F.SilkS")
-			(uuid "fb6d3e93-49b5-4a13-853c-d82a5b281f8a")
+			(uuid "5bc83bb3-04d1-472f-842e-1e264c975afc")
 			(effects
 				(font
 					(size 1 1)
@@ -18359,7 +18415,7 @@
 		(property "Value" "100p"
 			(at 0 1.43 90)
 			(layer "F.Fab")
-			(uuid "ab50cd21-6421-44b5-bb0c-3b84df263b63")
+			(uuid "675704ce-2073-429b-a238-7e6184906133")
 			(effects
 				(font
 					(size 1 1)
@@ -18371,25 +18427,25 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "26d5bdf2-42e6-4d5d-9544-eeb6fd870730")
+			(uuid "313f1841-9c71-4c06-83f6-b49159ea8515")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "bf16aa4b-234c-4ba7-aa69-0d77369082d5")
+			(uuid "25084b0b-78bb-4d0b-b33b-e480596bbfac")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "PN" "CGJ3E2C0G2A101J080AA"
+		(property "PN" "GCM1885C1H101JA16D"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -18402,12 +18458,12 @@
 				)
 			)
 		)
-		(property "MFN" "TDK"
+		(property "MFN" "Murata"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d395b165-5e86-4f23-94d6-1f9c6e978fd8")
+			(uuid "53595af0-6494-4971-a59d-38c756761568")
 			(effects
 				(font
 					(size 1 1)
@@ -18520,7 +18576,7 @@
 		(property "Reference" "C8"
 			(at 0 -1.85 0)
 			(layer "F.SilkS")
-			(uuid "4a8d8b12-93d6-4b9f-8882-d4928c07ff21")
+			(uuid "f2dcd488-7cf4-4dc0-8ad8-2a3855dd62fe")
 			(effects
 				(font
 					(size 1 1)
@@ -18531,7 +18587,7 @@
 		(property "Value" "100n"
 			(at 0 1.85 0)
 			(layer "F.Fab")
-			(uuid "6bba3bff-8130-4ff4-9833-466fc6fc4807")
+			(uuid "94228b5c-eed4-4702-8bbd-cd268f611aff")
 			(effects
 				(font
 					(size 1 1)
@@ -18543,25 +18599,25 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "cccdba53-4bae-4615-8d6e-e99169667b4f")
+			(uuid "b7a37509-0dbe-428c-afe0-0cf3a2422c17")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4e6e86b1-710a-4bf7-9eb7-0196e20d2557")
+			(uuid "2adcff4a-7f08-4c42-b2aa-ff17ff655280")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "PN" "GRM3195C2A104JA01D"
+		(property "PN" "GCM31C5C1H104JA16K"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -18574,12 +18630,12 @@
 				)
 			)
 		)
-		(property "MFN" "Murata-Electronics"
+		(property "MFN" "Murata"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a881a81b-d16e-43a8-9107-0606f3b8fa6c")
+			(uuid "bd77929f-9866-4784-ae9b-a508a55c1548")
 			(effects
 				(font
 					(size 1 1)
@@ -18692,7 +18748,7 @@
 		(property "Reference" "C30"
 			(at -3.1 0 180)
 			(layer "F.SilkS")
-			(uuid "9a0ba698-2ada-403e-932d-874c76323a16")
+			(uuid "13079eef-0b56-47c1-9b67-c4124abdc6b4")
 			(effects
 				(font
 					(size 1 1)
@@ -18703,7 +18759,7 @@
 		(property "Value" "100n"
 			(at 0 1.43 90)
 			(layer "F.Fab")
-			(uuid "d1cd0fdf-630a-4694-bd69-13960badeef7")
+			(uuid "3e23c830-0c54-4c90-84a3-407095065d8b")
 			(effects
 				(font
 					(size 1 1)
@@ -18715,30 +18771,30 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1bf7f675-2cc8-4269-8099-b6165215ba4e")
+			(uuid "f701da3a-4ef2-4815-89b2-2ddaa66dba13")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "42214d8c-1237-4a3c-962b-b65c47ca8efe")
+			(uuid "f35eb737-b5a4-4348-8aa9-7905b854b08f")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "MFN" "KEMET"
+		(property "PN" "GCM188R71H104KA57J"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "29ea463c-ec7c-4424-9c9c-2fccc521d01b")
+			(uuid "cf8f24c2-6296-4755-a88f-f84ee90152d8")
 			(effects
 				(font
 					(size 1 1)
@@ -18746,12 +18802,12 @@
 				)
 			)
 		)
-		(property "PN" "C0603C104K5RAC3121"
+		(property "MFN" "Murata"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "cf8f24c2-6296-4755-a88f-f84ee90152d8")
+			(uuid "72250571-6a5a-4a88-939d-6e017926ec2e")
 			(effects
 				(font
 					(size 1 1)
@@ -18864,7 +18920,7 @@
 		(property "Reference" "C21"
 			(at 1.25 -3.75 90)
 			(layer "F.SilkS")
-			(uuid "dd07e4b8-4bfb-45a0-a0bb-7e84ceb63812")
+			(uuid "4b960a22-7413-48ec-a08f-93851c97bdca")
 			(effects
 				(font
 					(size 1 1)
@@ -18875,7 +18931,7 @@
 		(property "Value" "100u"
 			(at 1.25 3.75 90)
 			(layer "F.Fab")
-			(uuid "7797fd93-f901-4e17-a386-ea99c08cd5e8")
+			(uuid "e00addca-324f-41fb-a3f6-9bf738d31ee6")
 			(effects
 				(font
 					(size 1 1)
@@ -18887,25 +18943,25 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "18119502-269d-4ad9-83d2-ae94cba3041e")
+			(uuid "df2fe2eb-4d42-4c3c-b4d8-c141b88f43cd")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Polarized capacitor, small symbol"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5050d701-ec1b-4b64-a100-5888f848b1bb")
+			(uuid "a2b2773d-276a-4885-9dc8-87dc5929f4f7")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "PN" "ECA-1AM101I"
+		(property "PN" "25YXJ100M5X11"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -18918,12 +18974,12 @@
 				)
 			)
 		)
-		(property "MFN" "Panasonic"
+		(property "MFN" "Rubycon"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1c5ca459-566f-44da-9de8-8f4c55289480")
+			(uuid "4a6ae8c4-a6af-41e2-8f97-f83f6ad6d902")
 			(effects
 				(font
 					(size 1 1)
@@ -20250,7 +20306,7 @@
 		(property "Reference" "C4"
 			(at 0 -2.6 180)
 			(layer "F.SilkS")
-			(uuid "ed0d7f94-a8a8-441b-810f-45e3a89f77ff")
+			(uuid "8544d25a-1dc0-4665-bc2c-b2e8ef23df72")
 			(effects
 				(font
 					(size 1 1)
@@ -20261,7 +20317,7 @@
 		(property "Value" "10u"
 			(at 0 2.3 90)
 			(layer "F.Fab")
-			(uuid "5f3502a2-30f9-437b-86bf-6a860d2da88a")
+			(uuid "535293ac-7a44-417c-89a6-c1e5bb20612d")
 			(effects
 				(font
 					(size 1 1)
@@ -20273,25 +20329,25 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b891b1aa-494c-46fa-9a53-d5f0c6318b34")
+			(uuid "13f24826-fd63-415e-95d9-c6c7bd2c2097")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "848bb38d-82e3-46fb-a20d-4692e5fa7b40")
+			(uuid "5382cb15-4733-4499-a610-4e7ef80b5db5")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "PN" "C3225X7R2A106K250AC"
+		(property "PN" "GCM32EC71H106KA03L"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -20304,12 +20360,12 @@
 				)
 			)
 		)
-		(property "MFN" "TDK"
+		(property "MFN" "Murata"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e6626e68-1f90-4025-9380-8ec100d7e3d6")
+			(uuid "1d4c7c91-1911-4f07-ae48-d9a35701e39d")
 			(effects
 				(font
 					(size 1 1)
@@ -20422,7 +20478,7 @@
 		(property "Reference" "C42"
 			(at 0 1.225 0)
 			(layer "F.SilkS")
-			(uuid "4462d1eb-8b64-4601-b4f8-804affa8e9da")
+			(uuid "a0d1d337-dc29-43e8-b49b-6cfb6163e3ce")
 			(effects
 				(font
 					(size 1 1)
@@ -20433,7 +20489,7 @@
 		(property "Value" "1n"
 			(at 0 1.43 0)
 			(layer "F.Fab")
-			(uuid "0922ca33-9cad-4aaa-a4cf-e08c21aa4248")
+			(uuid "8ac49521-9efe-4e35-b58e-2c92e72396da")
 			(effects
 				(font
 					(size 1 1)
@@ -20445,30 +20501,30 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "40815826-7b50-4549-b5d2-4854ecceb443")
+			(uuid "6bfdbee5-374a-43a8-b80a-7d469399ef57")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "de2ce454-66c2-476f-a1c7-a3f02c264bd5")
+			(uuid "fe822222-f034-438e-8274-6a9b14edbf2b")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "MFN" "KEMET"
+		(property "PN" "GCM1885C1H102JA16D"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "607c1b4c-4023-4d56-aa47-41b35f1a3d75")
+			(uuid "26ddb7b1-7c2e-48a2-8da3-c0708a33a352")
 			(effects
 				(font
 					(size 1 1)
@@ -20476,12 +20532,12 @@
 				)
 			)
 		)
-		(property "PN" "C0603X102K4RACAUTO"
+		(property "MFN" "Murata"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "26ddb7b1-7c2e-48a2-8da3-c0708a33a352")
+			(uuid "2f95071e-3190-4b13-8f48-d67ef12a8ffc")
 			(effects
 				(font
 					(size 1 1)
@@ -20594,7 +20650,7 @@
 		(property "Reference" "D4"
 			(at 0 -2.4 0)
 			(layer "F.SilkS")
-			(uuid "a7fa9a5f-227f-42b8-9806-5c2b3d91510c")
+			(uuid "151268a9-a01a-4707-bf8c-1960ba5a6af5")
 			(effects
 				(font
 					(size 1 1)
@@ -20605,7 +20661,7 @@
 		(property "Value" "PMEG2010"
 			(at 0 2.4 0)
 			(layer "F.Fab")
-			(uuid "e3c80386-549b-43df-a93b-1a324276e669")
+			(uuid "139239e5-cda2-4a41-aac1-f75718a2d094")
 			(effects
 				(font
 					(size 1 1)
@@ -20617,18 +20673,18 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7be2a18c-0ccb-45b4-b0b6-22c9190e5d2a")
+			(uuid "622d7502-9756-401a-be4c-071e71d82b11")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Schottky diode, cathode on pins 2 and 3"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "80aa2edd-77c8-4238-a0c6-56caf971fe46")
+			(uuid "ff54b154-ee71-4324-b55c-fecab7a46d68")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20653,7 +20709,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8b559386-fd4c-456c-9780-709081a6d682")
+			(uuid "90f761a9-87d0-412b-9189-37879b3407a8")
 			(effects
 				(font
 					(size 1 1)
@@ -20990,7 +21046,7 @@
 		(property "Reference" "U7"
 			(at -5 -1 0)
 			(layer "F.SilkS" knockout)
-			(uuid "66628c07-dd3e-463a-8bdd-c770c45c2c1a")
+			(uuid "7e048daa-157c-43e2-9cf3-957bdf79e6a2")
 			(effects
 				(font
 					(face "KiCad Font")
@@ -21003,7 +21059,7 @@
 		(property "Value" "L7808"
 			(at 2.54 2.2 0)
 			(layer "F.Fab")
-			(uuid "d93eae57-8712-408a-97fa-e01cdc5c6bc8")
+			(uuid "4c1f86c7-5449-43da-aeb1-91acab87d0cb")
 			(effects
 				(font
 					(size 1 1)
@@ -21015,18 +21071,18 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "388c97ab-3104-49d1-9ad3-241b19c18da4")
+			(uuid "0c3d12c8-4596-41a6-9c1a-af49349b8b9a")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Positive 1.5A 35V Linear Regulator, Fixed Output 8V, TO-220/TO-263/TO-252"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "fb36f46f-5f16-4354-a53d-84881541a970")
+			(uuid "10b5203a-672e-4a12-a3c1-4004c2ba0e54")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21260,7 +21316,7 @@
 		(property "Reference" "C3"
 			(at 0.5 2.7 0)
 			(layer "F.SilkS")
-			(uuid "33f5ab8c-4ef5-4576-b63e-fb04895a9104")
+			(uuid "46fad37a-7083-484c-b93a-37bbaa541106")
 			(effects
 				(font
 					(size 1 1)
@@ -21271,7 +21327,7 @@
 		(property "Value" "10u"
 			(at 0 2.3 270)
 			(layer "F.Fab")
-			(uuid "26e98ea1-0fe0-4548-9ec6-e8cbaaac50f2")
+			(uuid "842572ee-7134-4c9b-b706-e5ecebb87447")
 			(effects
 				(font
 					(size 1 1)
@@ -21283,25 +21339,25 @@
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "554cf158-78fb-4dcf-9e89-4e393e4e6aed")
+			(uuid "ca9e24b7-06fb-4e5e-9d6e-6cab38c15f32")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ebf88de0-115c-4c6b-a133-a2ad0a634cac")
+			(uuid "3ffe7ca7-a1c5-4cb3-baa6-d835a8ecd1d4")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "PN" "C3225X7R2A106K250AC"
+		(property "PN" "GCM32EC71H106KA03L"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21314,12 +21370,12 @@
 				)
 			)
 		)
-		(property "MFN" "TDK"
+		(property "MFN" "Murata"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "655d4684-b242-414a-a5fd-493bb13771ef")
+			(uuid "de1fa3d7-7cb9-4e58-a18b-ed8d0fd6f1df")
 			(effects
 				(font
 					(size 1 1)
@@ -21432,7 +21488,7 @@
 		(property "Reference" "C32"
 			(at 4.7 0 180)
 			(layer "F.SilkS")
-			(uuid "5096b56d-d683-4a29-b64a-2f6834e863ea")
+			(uuid "e56272b9-5d03-4c51-9269-1e32f54614ca")
 			(effects
 				(font
 					(size 1 1)
@@ -21443,7 +21499,7 @@
 		(property "Value" "100u"
 			(at 1.25 3.75 90)
 			(layer "F.Fab")
-			(uuid "e6dd464b-1a0b-44b9-98da-6c4096c76442")
+			(uuid "2fa054d4-c343-4ad0-8261-765290c92015")
 			(effects
 				(font
 					(size 1 1)
@@ -21455,25 +21511,25 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f4da4331-53bd-4943-bf96-6d27020a4c3f")
+			(uuid "cef8518b-22b1-44da-8a59-ca5daa470f2e")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Polarized capacitor, small symbol"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ee3c372e-12f6-44d3-b3f1-68735754738c")
+			(uuid "daf37670-eb6b-4ee1-92b6-22645cdeaf30")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "PN" "ECA-1AM101I"
+		(property "PN" "25YXJ100M5X11"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21486,12 +21542,12 @@
 				)
 			)
 		)
-		(property "MFN" "Panasonic"
+		(property "MFN" "Rubycon"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "029461e5-67db-4ad4-ba25-bfe419e3a671")
+			(uuid "26f0ff11-f033-42ed-bcf2-d96c96aebc64")
 			(effects
 				(font
 					(size 1 1)
@@ -22859,6 +22915,32 @@
 				)
 			)
 		)
+		(property "PN" "RC0603JR-070RL"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a46343e6-5736-4e91-9380-2cdef94da155")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFN" "Yageo"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "56603235-e30a-4ee7-b63f-b7914629c9a7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/c988f39a-1adf-4b81-9158-29d6f811464c")
 		(sheetname "/")
@@ -22964,7 +23046,7 @@
 		(property "Reference" "D3"
 			(at 0 -2.4 0)
 			(layer "F.SilkS")
-			(uuid "4964660e-b4eb-4a2b-a9f3-c05db25e226a")
+			(uuid "59735bfd-f985-4c29-b126-e97ce43d8403")
 			(effects
 				(font
 					(size 1 1)
@@ -22975,7 +23057,7 @@
 		(property "Value" "PMEG2010"
 			(at 0 2.4 0)
 			(layer "F.Fab")
-			(uuid "70800cb2-0e5a-4df3-8828-9f7fac1d16a4")
+			(uuid "b311d910-b103-4d0d-b312-b6c854091440")
 			(effects
 				(font
 					(size 1 1)
@@ -22987,18 +23069,18 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "50812994-a0c7-4034-9f71-c91291babdf1")
+			(uuid "d1fc2f84-f5f2-4154-8e85-e432f2bb3b9f")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Schottky diode, cathode on pins 2 and 3"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "af42db4e-8bd6-40ac-b9f2-d5def2d993af")
+			(uuid "316eeeff-8d04-477d-9939-b8b16c8eced6")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23023,7 +23105,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b5f273aa-d615-4a7b-8814-86a82a2b3e7c")
+			(uuid "8c1f66d2-9145-4b2b-b207-e75d48203fa1")
 			(effects
 				(font
 					(size 1 1)
@@ -23360,7 +23442,7 @@
 		(property "Reference" "C43"
 			(at -3.2 0.165 0)
 			(layer "F.SilkS")
-			(uuid "4f9b814e-8e1c-4bd3-8805-cb7a92e5d7ff")
+			(uuid "e65d5bc3-e10c-417c-8e44-e5e5aba032aa")
 			(effects
 				(font
 					(size 1 1)
@@ -23371,7 +23453,7 @@
 		(property "Value" "100n"
 			(at 0 1.43 0)
 			(layer "F.Fab")
-			(uuid "6ceb859b-62a5-4c02-8b65-4d06ec3ae984")
+			(uuid "295e5190-cfa6-4aec-95e0-ceffc11be4cd")
 			(effects
 				(font
 					(size 1 1)
@@ -23383,30 +23465,30 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6ed5576f-a197-4a50-b939-95ae22527d98")
+			(uuid "add4a158-2ede-4e45-8a9d-806f44ed8261")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "28836dd7-55d6-45c3-bc41-c4773b6f5076")
+			(uuid "db0e82dc-0550-42f6-aeb2-e01952adcb93")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "MFN" "KEMET"
+		(property "PN" "GCM188R71H104KA57J"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "fd0a45a4-9184-4c79-a731-a26c452a70bf")
+			(uuid "ec9e460b-91c6-400b-8fbd-bf302e996774")
 			(effects
 				(font
 					(size 1 1)
@@ -23414,12 +23496,12 @@
 				)
 			)
 		)
-		(property "PN" "C0603C104K5RAC3121"
+		(property "MFN" "Murata"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ec9e460b-91c6-400b-8fbd-bf302e996774")
+			(uuid "184fff2e-eed7-4ce7-a5ff-90c26f7460dd")
 			(effects
 				(font
 					(size 1 1)
@@ -23532,7 +23614,7 @@
 		(property "Reference" "R2"
 			(at 0 1.5 0)
 			(layer "F.SilkS")
-			(uuid "c89334fb-1e70-4bf5-b2cc-e89447ec094d")
+			(uuid "873457d5-eacb-42a9-b1f0-2a2d1147746b")
 			(effects
 				(font
 					(size 1 1)
@@ -23543,7 +23625,7 @@
 		(property "Value" "49.9k"
 			(at 0 1.43 0)
 			(layer "F.Fab")
-			(uuid "a4d99adf-bc00-4206-9a1a-d00433abd425")
+			(uuid "6ba21cda-a980-4fa6-8621-972f26c9ebf7")
 			(effects
 				(font
 					(size 1 1)
@@ -23555,25 +23637,25 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f4a38c63-1243-4824-b38a-05e696a0ad1b")
+			(uuid "38759bd4-2c8b-4ee6-9a82-d9ec20cf4944")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor, small symbol"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8337b77d-c69e-459e-b519-051bbb12a68e")
+			(uuid "6cf409d7-65e3-433f-af2d-6cc37eee977a")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "PN" "ERJ-UP3F4992V"
+		(property "PN" "RC0603FR-0749K9L"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -23586,12 +23668,12 @@
 				)
 			)
 		)
-		(property "MFN" "Panasonic"
+		(property "MFN" "Yageo"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1625d2b2-c7e8-46db-93b6-794bbc1567c2")
+			(uuid "26a39e1f-8d61-438a-ae8c-470697b0e17e")
 			(effects
 				(font
 					(size 1 1)
@@ -23704,7 +23786,7 @@
 		(property "Reference" "D2"
 			(at 0 -3 90)
 			(layer "F.SilkS")
-			(uuid "efa62531-ab57-4fec-8761-310e2babd3f2")
+			(uuid "1c391d56-9959-4820-980a-a347ffe8a7d5")
 			(effects
 				(font
 					(size 1 1)
@@ -23715,7 +23797,7 @@
 		(property "Value" "SMB"
 			(at 0 3.1 90)
 			(layer "F.Fab")
-			(uuid "f25d1aa9-a694-4193-8d22-8241667655e4")
+			(uuid "e3cd9ed9-f9bb-4831-ac95-490f4942b87d")
 			(effects
 				(font
 					(size 1 1)
@@ -23728,7 +23810,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2ebdc143-33a8-4b25-a213-24a1e3ad6b8a")
+			(uuid "ff5c0909-9919-44a7-8bd2-d8628d01ce48")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23736,12 +23818,12 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Bidirectional transient-voltage-suppression diode"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "02395029-ab98-436d-8ca2-20af6dc9d191")
+			(uuid "d55b46ed-9421-4d64-8104-f12842f6583f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24464,7 +24546,7 @@
 		(property "Reference" "R28"
 			(at 0 -1.43 90)
 			(layer "F.SilkS")
-			(uuid "83612ed2-4237-47b7-9987-51967f36f021")
+			(uuid "c225bbef-a66c-46f5-8651-4488887e6a56")
 			(effects
 				(font
 					(size 1 1)
@@ -24475,7 +24557,7 @@
 		(property "Value" "10k"
 			(at 0 1.43 90)
 			(layer "F.Fab")
-			(uuid "b5b584e6-234e-4bb3-86f5-ec72e6b24de3")
+			(uuid "920f4b3f-eb8a-4b11-9941-1f30bece2c09")
 			(effects
 				(font
 					(size 1 1)
@@ -24487,25 +24569,25 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0f4ad029-a383-4336-b2c9-48c572ecef2e")
+			(uuid "ae3bfb66-be50-4405-bf09-7f8f01097991")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor, small symbol"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "719e1ee5-0ba6-4bdc-90ae-7fe3c9a8a32e")
+			(uuid "30018d93-0f92-4984-8a31-deb9ff9fc750")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "PN" "ERJ-3GEYJ103V"
+		(property "PN" "RC0603FR-0710KL"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -24518,12 +24600,12 @@
 				)
 			)
 		)
-		(property "MFN" "Panasonic"
+		(property "MFN" "Yageo"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e772ad6d-c30b-4869-9e9d-3b64a48bf80c")
+			(uuid "828e250e-96a9-4146-b560-bafae1dabb2c")
 			(effects
 				(font
 					(size 1 1)
@@ -24636,7 +24718,7 @@
 		(property "Reference" "R27"
 			(at 0.19 -1.225 0)
 			(layer "F.SilkS")
-			(uuid "345a0b12-fc6a-4082-ac15-abecba5c059e")
+			(uuid "c7521033-4e97-4614-ad21-277edab4b0ab")
 			(effects
 				(font
 					(size 1 1)
@@ -24647,7 +24729,7 @@
 		(property "Value" "49.9"
 			(at 0 1.43 0)
 			(layer "F.Fab")
-			(uuid "dda1031e-fca8-43fd-a8e5-5b5001128c14")
+			(uuid "fc9cc7b0-37fb-4e37-88d6-cc4c1eee7309")
 			(effects
 				(font
 					(size 1 1)
@@ -24659,25 +24741,25 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3589d5dc-8dd2-4564-87d6-59a51b6a50b0")
+			(uuid "4cfb4f80-d8ff-4152-8cef-5f7c92cfe703")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor, small symbol"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a9bcc2aa-2d48-41c9-ab82-262c101fda5f")
+			(uuid "8e322d69-c31f-4365-8808-4ae80e33e7e1")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "PN" "ERJ-UP3F49R9V"
+		(property "PN" "RC0603FR-0749R9L"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -24690,12 +24772,12 @@
 				)
 			)
 		)
-		(property "MFN" "Panasonic"
+		(property "MFN" "Yageo"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "cc8f5f02-cfb6-4283-a50e-29857011e633")
+			(uuid "26dedd71-75a2-4eaa-94d7-0b28765f9d1b")
 			(effects
 				(font
 					(size 1 1)
@@ -24808,7 +24890,7 @@
 		(property "Reference" "R1"
 			(at -2.1 -0.1 180)
 			(layer "F.SilkS")
-			(uuid "6c8bdb70-03ec-437e-ba35-72e39a87f079")
+			(uuid "1772d86c-dddd-4906-870a-727038d22913")
 			(effects
 				(font
 					(size 1 1)
@@ -24819,7 +24901,7 @@
 		(property "Value" "49.9k"
 			(at 0 1.43 90)
 			(layer "F.Fab")
-			(uuid "7b379121-615c-4d6b-bf20-c6e78fac0aa8")
+			(uuid "8f0bd776-6579-4b5d-b018-1a8a69fa0458")
 			(effects
 				(font
 					(size 1 1)
@@ -24831,25 +24913,25 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4a83ab91-eb7d-4976-9aeb-df521ef25906")
+			(uuid "3eb474f6-18cc-4468-aa5f-92b784ef9b7e")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor, small symbol"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "78bcccd7-fa76-4683-bc75-4adcba61e918")
+			(uuid "38da364d-31ac-4602-bd81-6e275b23961d")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "PN" "ERJ-UP3F4992V"
+		(property "PN" "RC0603FR-0749K9L"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -24862,12 +24944,12 @@
 				)
 			)
 		)
-		(property "MFN" "Panasonic"
+		(property "MFN" "Yageo"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "33b9a216-631b-4e04-a0f1-b3f051c1a9a7")
+			(uuid "6340830d-be47-46ab-879b-4ade02ee61d9")
 			(effects
 				(font
 					(size 1 1)
@@ -24980,7 +25062,7 @@
 		(property "Reference" "J4"
 			(at -9.13 2.1 180)
 			(layer "F.SilkS" knockout)
-			(uuid "ad210d11-08ad-4f2e-9a57-f2a1ef416426")
+			(uuid "0740a09c-a9ad-49c6-b16f-8dbf20364c06")
 			(effects
 				(font
 					(face "KiCad Font")
@@ -24993,7 +25075,7 @@
 		(property "Value" "C64AC"
 			(at 39.37 7.62 90)
 			(layer "F.Fab")
-			(uuid "d362fc45-bf9b-461c-bb09-e0f769f28745")
+			(uuid "9b94eaba-4ee9-4352-889c-b3319e1dac25")
 			(effects
 				(font
 					(size 1 1)
@@ -25005,25 +25087,25 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "58b3086a-6ddd-4fa0-aea9-da77425abc66")
+			(uuid "e6b1a1a2-834d-4e3a-a8cc-da4de7cef877")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "DIN41612 connector, double row (AC), 02x32, script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e53060c0-7ed6-47fd-8119-ea2fb9cad8ae")
+			(uuid "0b390216-3fbc-4a71-adfd-007ab118d12b")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "PN" "9031646921"
+		(property "PN" "09031646921"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -25041,7 +25123,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "07f88ce6-622d-4e76-b7f7-0a6a664088f2")
+			(uuid "55a92124-413f-470c-a562-a7af1564b8bc")
 			(effects
 				(font
 					(size 1 1)
@@ -26521,7 +26603,7 @@
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
-			(uuid "dbe92a0d-89cb-4d3f-9497-c2c1d93a3018")
+			(uuid "2439b760-d1e8-41e5-9649-c6de79510afa")
 			(effects
 				(font
 					(size 1 1)
@@ -26534,7 +26616,7 @@
 			(at 0.75 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "97581b9a-3f6b-4e88-8768-6fdb60e6aca6")
+			(uuid "257f2498-ff53-43e1-b06f-75db962f8227")
 			(effects
 				(font
 					(size 1 1)
@@ -26547,18 +26629,18 @@
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4306a0a8-a141-4b5c-9de6-914c696fa93f")
+			(uuid "d01f1d54-f308-4273-88cc-e332bd897ed9")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Open Hardware logo, small"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5c97a48b-714c-43f2-9fcb-8ed180550a15")
+			(uuid "1c022638-6d7a-4413-bc9b-ab0dfb8fedcd")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26583,6 +26665,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "9255c652-cb25-4f19-a565-080f2b768463")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Sim.Enable" "0"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "03b207f3-8b14-46b0-b2fd-f4447c5c609a")
 			(effects
 				(font
 					(size 1 1)
@@ -27126,7 +27222,7 @@
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
-			(uuid "be645d0f-8568-47a0-a152-e3ddd33563eb")
+			(uuid "712febbc-166c-4ca1-9f61-f97169c7d23b")
 			(effects
 				(font
 					(size 1 1)
@@ -27139,7 +27235,7 @@
 			(at 0.75 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "bd9595a1-04f3-4fda-8f1b-e65ad874edd3")
+			(uuid "19ecb378-424a-45ea-9602-c85ba7b12219")
 			(effects
 				(font
 					(size 1 1)
@@ -27152,18 +27248,18 @@
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b985f3c3-1967-4e3e-ac85-ac42844d437c")
+			(uuid "3a467752-3431-4398-968f-35427a60a128")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "RoHS logo, small"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6febdc48-687b-46f9-af6f-f9129e688afd")
+			(uuid "4badad25-5972-4279-ad75-c156f36914c4")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -27188,6 +27284,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "33a512bb-1651-4e11-aeb2-912b80009da8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Sim.Enable" "0"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "480852da-8c22-4006-9d97-63f7279de3ac")
 			(effects
 				(font
 					(size 1 1)
