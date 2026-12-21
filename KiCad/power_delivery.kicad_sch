@@ -7688,7 +7688,7 @@
 				)
 			)
 		)
-		(property "Value" "L7808"
+		(property "Value" "UA7808CKCS"
 			(at 130.81 25.3746 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7733,7 +7733,7 @@
 				)
 			)
 		)
-		(property "MFN" "STMicroelectronics"
+		(property "MFN" "Texas Instruments"
 			(at 130.81 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -7744,7 +7744,7 @@
 				)
 			)
 		)
-		(property "PN" "L7808ABV-DG"
+		(property "PN" "UA7808CKCS"
 			(at 130.81 29.21 0)
 			(hide yes)
 			(show_name no)
