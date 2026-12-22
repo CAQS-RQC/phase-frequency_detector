@@ -34,3 +34,8 @@ footprints_project_specific.3dshapes
 .history/
 *-bak
 ~*.lck
+
+# Spice files #
+*.log
+*.raw
+*.db
