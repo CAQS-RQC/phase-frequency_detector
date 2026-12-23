@@ -2927,16 +2927,6 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 120.65) (xy 59.69 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3c414f77-f2ab-4b52-bfd7-ad249be5e588")
-	)
-	(wire
-		(pts
 			(xy 209.55 101.6) (xy 212.09 101.6)
 		)
 		(stroke
@@ -3427,7 +3417,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 120.65) (xy 59.69 120.65)
+			(xy 63.5 120.65) (xy 55.88 120.65)
 		)
 		(stroke
 			(width 0)
@@ -4193,7 +4183,7 @@
 				)
 				(uuid "8face34f-ff25-4556-bac7-606ede37e0dc")
 			)
-			(table_cell "0.05 to 1.3GHz"
+			(table_cell "0.05 to 2GHz"
 				(exclude_from_sim no)
 				(at 236.22 25.4 0)
 				(size 24.13 5.715)
@@ -4241,7 +4231,7 @@
 				)
 				(uuid "efed9e9f-0372-479e-926c-b84d50035757")
 			)
-			(table_cell "0.5 to 2.6GHz"
+			(table_cell "0.5 to 4GHz"
 				(exclude_from_sim no)
 				(at 236.22 31.115 0)
 				(size 24.13 5.715)
@@ -4289,7 +4279,7 @@
 				)
 				(uuid "f160499e-a3a2-40d9-a4f2-2652812a982c")
 			)
-			(table_cell "0.5 to 5.2GHz"
+			(table_cell "0.5 to 8GHz"
 				(exclude_from_sim no)
 				(at 236.22 36.83 0)
 				(size 24.13 5.715)
@@ -4337,7 +4327,7 @@
 				)
 				(uuid "201faa67-8bf4-4987-b89e-68eb8c1b0949")
 			)
-			(table_cell "0.5 to 10.4GHz"
+			(table_cell "0.5 to 12GHz"
 				(exclude_from_sim no)
 				(at 236.22 42.545 0)
 				(size 24.13 5.715)
@@ -4385,7 +4375,7 @@
 				)
 				(uuid "94ec6f3c-245d-41d2-9dba-2b728bb8b7a1")
 			)
-			(table_cell "2 to 13GHz"
+			(table_cell "0.5 to 13GHz"
 				(exclude_from_sim no)
 				(at 236.22 48.26 0)
 				(size 24.13 6.985)
@@ -8554,7 +8544,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "00000000-0000-0000-0000-0000605abf87")
 		(property "Reference" "C26"
 			(at 48.768 40.386 0)
@@ -8889,7 +8879,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "00000000-0000-0000-0000-0000605dbb01")
 		(property "Reference" "C25"
 			(at 44.704 51.308 0)
@@ -9808,7 +9798,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 59.69 125.73 0)
+		(at 55.88 120.65 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9818,7 +9808,7 @@
 		(dnp no)
 		(uuid "13d35eaf-f8e2-476b-a23b-161ea2ec590e")
 		(property "Reference" "#PWR0112"
-			(at 59.69 132.08 0)
+			(at 49.53 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9829,7 +9819,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 59.69 129.54 0)
+			(at 52.07 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9839,7 +9829,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 59.69 125.73 0)
+			(at 55.88 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9850,7 +9840,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 59.69 125.73 0)
+			(at 55.88 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9861,7 +9851,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 59.69 125.73 0)
+			(at 55.88 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10489,10 +10479,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "69f3fd22-2c2a-442c-8a75-435146054355")
+		(uuid "65332e9b-22be-4a26-b8da-a2b02ec5b338")
 		(property "Reference" "C5"
-			(at 67.818 128.524 0)
-			(hide yes)
+			(at 62.23 127 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10503,8 +10492,7 @@
 			)
 		)
 		(property "Value" "1n"
-			(at 64.008 128.524 0)
-			(hide yes)
+			(at 62.23 129.54 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10570,10 +10558,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "cd2dd274-b29d-48c1-a80a-525e001da8a5")
+			(uuid "2d67cdfe-1965-47d8-b77b-44a724890d13")
 		)
 		(pin "2"
-			(uuid "0451bfe7-146c-4b57-8c7b-6ff54ed5fe07")
+			(uuid "0ba17c38-ee6c-432c-be6d-5c5f26f64052")
 		)
 		(instances
 			(project "phase-frequency_detector"
@@ -10700,7 +10688,7 @@
 		(dnp no)
 		(uuid "7dd71e02-04dd-41f3-8eda-8b56361d8a20")
 		(property "Reference" "C1"
-			(at 61.468 124.206 0)
+			(at 55.88 123.19 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10711,7 +10699,7 @@
 			)
 		)
 		(property "Value" "100p"
-			(at 57.658 124.206 0)
+			(at 53.34 125.73 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11383,7 +11371,7 @@
 		(dnp no)
 		(uuid "d1ab8dc2-7a4f-4d19-8404-b04cfa0ccd39")
 		(property "Reference" "C2"
-			(at 61.468 117.094 0)
+			(at 55.245 115.57 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11394,7 +11382,7 @@
 			)
 		)
 		(property "Value" "100p"
-			(at 57.658 117.094 0)
+			(at 53.975 118.11 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11925,7 +11913,7 @@
 		(dnp no)
 		(uuid "fb18ed46-d68c-4336-8474-780be23c2899")
 		(property "Reference" "C6"
-			(at 67.818 120.904 0)
+			(at 62.23 119.38 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11936,7 +11924,7 @@
 			)
 		)
 		(property "Value" "1n"
-			(at 64.008 120.904 0)
+			(at 62.23 121.92 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
