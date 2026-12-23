@@ -52,9 +52,9 @@
         "zones": {
           "45_degree_only": false,
           "border_display_style": 2,
-          "border_hatch_pitch": 0.5,
-          "corner_radius": 0.0,
-          "corner_smoothing": 0,
+          "border_hatch_pitch": 0.508,
+          "corner_radius": 0.5,
+          "corner_smoothing": 1,
           "fill_mode": 0,
           "hatch_gap": 1.5,
           "hatch_orientation": 0.0,
@@ -63,11 +63,11 @@
           "hatch_thickness": 1.0,
           "min_clearance": 0.508,
           "min_island_area": 10.0,
-          "min_thickness": 0.25,
+          "min_thickness": 0.254,
           "pad_connection": 1,
-          "remove_islands": 0,
-          "thermal_relief_gap": 0.5,
-          "thermal_relief_spoke_width": 0.5
+          "remove_islands": 1,
+          "thermal_relief_gap": 0.508,
+          "thermal_relief_spoke_width": 0.508
         }
       },
       "diff_pair_dimensions": [
@@ -77,7 +77,72 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "clearance|110600000|121850000|62a1f468-26e2-40f3-95dc-715d9886c5e0|910b9632-5364-4237-bf3d-e30f47c936a7",
+          ""
+        ],
+        [
+          "clearance|110600000|122500000|910b9632-5364-4237-bf3d-e30f47c936a7|f96591dc-f700-4d78-9a90-15c6562c0126",
+          ""
+        ],
+        [
+          "clearance|110600000|123550000|a490e403-37c3-4986-9120-49868c1cb5bf|f96591dc-f700-4d78-9a90-15c6562c0126",
+          ""
+        ],
+        [
+          "clearance|115000000|122250000|c181bc6e-0510-4d7b-8b91-b306d4f0d2ef|d0d63984-e20b-4036-89aa-888d70164782",
+          ""
+        ],
+        [
+          "clearance|115000000|122900000|5edc53ca-aa12-4837-a890-290cc4bc2079|c181bc6e-0510-4d7b-8b91-b306d4f0d2ef",
+          ""
+        ],
+        [
+          "clearance|115000000|123150000|5edc53ca-aa12-4837-a890-290cc4bc2079|cbcfe5b4-69c4-43b8-83e0-3188be400760",
+          ""
+        ],
+        [
+          "courtyards_overlap|208705515|64220931|4a2a3ff2-6544-401a-a26d-c37374be98c9|b407099d-ab09-44c0-a90a-7514354dd53c",
+          ""
+        ],
+        [
+          "courtyards_overlap|220275000|64525000|00000000-0000-0000-0000-000060537670|113324ea-193c-42da-83b8-246cf7131f90",
+          ""
+        ],
+        [
+          "drill_out_of_range|112850000|121480000|4b791b10-4416-428c-8415-805e94f1075b|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "drill_out_of_range|112850000|122700000|0e8ea60b-33f5-4f03-ab92-1b6efbccd9ac|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "drill_out_of_range|112850000|123920000|bf90ddcf-bf7e-4707-8e23-17a9047e2335|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "drill_out_of_range|113950000|121480000|2b8386f7-771d-44ba-96d4-9910a0ff4bbf|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "drill_out_of_range|113950000|122700000|142b4ea0-f483-47f1-95f3-ed776a464409|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "drill_out_of_range|113950000|123920000|d3e3d7be-e2c5-40b3-acb8-c82a1ea58d21|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "track_width|190117500|72282500|5f3fc795-8a1c-431a-a1ce-cac7c5f8d43e|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "track_width|190700000|75150000|df6f82ff-e020-4b7d-bce7-66c4976fd37f|00000000-0000-0000-0000-000000000000",
+          ""
+        ]
+      ],
       "meta": {
         "filename": "board_design_settings.json",
         "version": 2
@@ -127,8 +192,8 @@
         "silk_over_copper": "ignore",
         "silk_overlap": "ignore",
         "skew_out_of_range": "error",
-        "solder_mask_bridge": "error",
-        "starved_thermal": "error",
+        "solder_mask_bridge": "ignore",
+        "starved_thermal": "ignore",
         "text_height": "ignore",
         "text_on_edge_cuts": "error",
         "text_thickness": "ignore",
@@ -812,7 +877,7 @@
         "uuid": "cdfb07af-801b-44ba-8c30-d021a6ad3039"
       }
     ],
-    "used_designators": "#FLG101-103,#PWR1,#PWR3,#PWR7,#PWR14-15,#PWR101,#PWR112,#PWR114-115,#PWR120,#PWR127-136,C1-8,C10-12,C21,C29-32,C40-43,D1-5,J1,J4,J7-8,JP2-4,R1-2,R27-28,R30,U2-3,U7,U10",
+    "used_designators": "#FLG101-103,#PWR1,#PWR3,#PWR7,#PWR14-15,#PWR101,#PWR112,#PWR114-115,#PWR120,#PWR127-136,C1-8,C10-12,C19,C21,C29-32,C40-43,D1-5,J1,J4,J7-8,JP2-4,R1-2,R27-28,R30,U2-3,U7,U10",
     "variants": []
   },
   "sheets": [
