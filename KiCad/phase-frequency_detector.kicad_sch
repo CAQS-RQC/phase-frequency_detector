@@ -2380,12 +2380,6 @@
 		(uuid "3498de1e-a197-4bee-b401-82a9b15c6886")
 	)
 	(junction
-		(at 69.85 134.62)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "43a8a06b-63bb-4fff-9f8c-b2c06b10c0c8")
-	)
-	(junction
 		(at 96.52 139.7)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2416,10 +2410,22 @@
 		(uuid "5c30b9b4-3014-4f50-9329-27a539b67e01")
 	)
 	(junction
+		(at 69.85 134.62)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "62a29224-b11f-4351-8ebc-27bce5e33001")
+	)
+	(junction
+		(at 69.85 139.7)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "67715120-ac60-403a-8718-f986c91244c1")
+	)
+	(junction
 		(at 69.85 137.16)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "6287869b-4436-427c-8b5c-5b7c43095b51")
+		(uuid "6bba4470-cb51-4071-8ced-74b3ae13072c")
 	)
 	(junction
 		(at 116.84 109.22)
@@ -2438,6 +2444,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "935057d5-6882-4c15-9a35-54677912ba12")
+	)
+	(junction
+		(at 38.1 130.81)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "95c54d70-85e2-444a-9b57-8610887134f8")
 	)
 	(junction
 		(at 163.83 35.56)
@@ -2494,12 +2506,6 @@
 		(uuid "cc48dd41-7768-48d3-b096-2c4cc2126c9d")
 	)
 	(junction
-		(at 69.85 139.7)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "cc651f48-d87d-485e-8d08-1365c4537cb8")
-	)
-	(junction
 		(at 83.82 45.72)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2516,12 +2522,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e1b88aa4-d887-4eea-83ff-5c009f4390c4")
-	)
-	(junction
-		(at 38.1 123.19)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e70b6168-f98e-4322-bc55-500948ef7b77")
 	)
 	(junction
 		(at 173.99 123.19)
@@ -2547,26 +2547,6 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 124.46) (xy 53.34 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "01f82238-6335-48fe-8b0a-6853e227345a")
-	)
-	(wire
-		(pts
-			(xy 69.85 132.08) (xy 69.85 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "04836986-392f-4ea3-b0c9-f938a3ae61c7")
-	)
-	(wire
-		(pts
 			(xy 129.54 146.05) (xy 132.08 146.05)
 		)
 		(stroke
@@ -2574,6 +2554,16 @@
 			(type default)
 		)
 		(uuid "049edf9c-9faf-4b21-98e4-c163b45b3242")
+	)
+	(wire
+		(pts
+			(xy 41.91 128.27) (xy 63.5 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "052aa72c-2428-42ea-8012-7563e1235ac5")
 	)
 	(wire
 		(pts
@@ -2607,16 +2597,6 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 134.62) (xy 69.85 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "09c6fdce-5358-4364-a777-147faeee0074")
-	)
-	(wire
-		(pts
 			(xy 109.22 49.53) (xy 109.22 40.64)
 		)
 		(stroke
@@ -2637,16 +2617,6 @@
 	)
 	(wire
 		(pts
-			(xy 41.91 120.65) (xy 41.91 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "10e52e95-44f3-4059-a86d-dcda603e0623")
-	)
-	(wire
-		(pts
 			(xy 167.64 60.96) (xy 167.64 58.42)
 		)
 		(stroke
@@ -2664,6 +2634,16 @@
 			(type default)
 		)
 		(uuid "1171ce37-6ad7-4662-bb68-5592c945ebf3")
+	)
+	(wire
+		(pts
+			(xy 69.85 128.27) (xy 68.58 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "12f20ad8-114b-4498-bb55-3f2c114025e1")
 	)
 	(wire
 		(pts
@@ -2737,6 +2717,16 @@
 	)
 	(wire
 		(pts
+			(xy 38.1 130.81) (xy 38.1 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1cc06663-81db-4ca7-ba7a-8738009b5e71")
+	)
+	(wire
+		(pts
 			(xy 38.1 30.48) (xy 59.69 30.48)
 		)
 		(stroke
@@ -2784,6 +2774,16 @@
 			(type default)
 		)
 		(uuid "1fd4d10b-f19a-4067-b812-f8f04ea9313c")
+	)
+	(wire
+		(pts
+			(xy 69.85 137.16) (xy 69.85 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2044c2e3-4355-4ff8-9595-d093307977cc")
 	)
 	(wire
 		(pts
@@ -2857,16 +2857,6 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 139.7) (xy 69.85 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2e7e30d6-53c5-4144-97fb-14906b326ea6")
-	)
-	(wire
-		(pts
 			(xy 87.63 35.56) (xy 99.06 35.56)
 		)
 		(stroke
@@ -2884,6 +2874,16 @@
 			(type default)
 		)
 		(uuid "2f961b97-fe7d-4596-a8aa-41b78f6c91f7")
+	)
+	(wire
+		(pts
+			(xy 69.85 120.65) (xy 68.58 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "32d34a3c-2884-44c2-bf67-c280edeaf8e2")
 	)
 	(wire
 		(pts
@@ -2927,6 +2927,16 @@
 	)
 	(wire
 		(pts
+			(xy 59.69 120.65) (xy 59.69 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3c414f77-f2ab-4b52-bfd7-ad249be5e588")
+	)
+	(wire
+		(pts
 			(xy 209.55 101.6) (xy 212.09 101.6)
 		)
 		(stroke
@@ -2934,16 +2944,6 @@
 			(type default)
 		)
 		(uuid "3c5e5ea9-793d-46e3-86bc-5884c4490dc7")
-	)
-	(wire
-		(pts
-			(xy 38.1 123.19) (xy 38.1 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3c8d03bf-f31d-4aa0-b8db-a227ffd7d8d6")
 	)
 	(wire
 		(pts
@@ -2957,6 +2957,16 @@
 	)
 	(wire
 		(pts
+			(xy 41.91 128.27) (xy 41.91 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3df9f26c-4799-43db-9c3d-12ccb8ee80c6")
+	)
+	(wire
+		(pts
 			(xy 193.04 119.38) (xy 193.04 123.19)
 		)
 		(stroke
@@ -2964,16 +2974,6 @@
 			(type default)
 		)
 		(uuid "3e915099-a18e-49f4-89bb-abe64c2dade5")
-	)
-	(wire
-		(pts
-			(xy 69.85 116.84) (xy 62.23 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3f43d730-2a73-49fe-9672-32428e7f5b49")
 	)
 	(wire
 		(pts
@@ -3237,16 +3237,6 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 139.7) (xy 69.85 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6c87ecae-a9a1-477a-977e-050f3fe74145")
-	)
-	(wire
-		(pts
 			(xy 96.52 144.78) (xy 96.52 139.7)
 		)
 		(stroke
@@ -3267,16 +3257,6 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 116.84) (xy 57.15 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "70d34adf-9bd8-469e-8c77-5c0d7adf511e")
-	)
-	(wire
-		(pts
 			(xy 152.4 125.73) (xy 151.13 125.73)
 		)
 		(stroke
@@ -3284,16 +3264,6 @@
 			(type default)
 		)
 		(uuid "71c6e723-673c-45a9-a0e4-9742220c52a3")
-	)
-	(wire
-		(pts
-			(xy 41.91 123.19) (xy 38.1 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "74f5ec08-7600-4a0b-a9e4-aae29f9ea08a")
 	)
 	(wire
 		(pts
@@ -3347,6 +3317,16 @@
 	)
 	(wire
 		(pts
+			(xy 69.85 116.84) (xy 62.23 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7debe2b4-5d9b-4b42-abac-ccaa3a16f696")
+	)
+	(wire
+		(pts
 			(xy 81.28 50.8) (xy 91.44 50.8)
 		)
 		(stroke
@@ -3364,6 +3344,16 @@
 			(type default)
 		)
 		(uuid "8458d41c-5d62-455d-b6e1-9f718c0faac9")
+	)
+	(wire
+		(pts
+			(xy 69.85 132.08) (xy 69.85 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "853d0a11-c1e4-4ea2-8645-7ba2c3de3731")
 	)
 	(wire
 		(pts
@@ -3397,6 +3387,16 @@
 	)
 	(wire
 		(pts
+			(xy 68.58 139.7) (xy 69.85 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ca4cb26-eaca-44a4-903a-4c6d9e916092")
+	)
+	(wire
+		(pts
 			(xy 142.24 125.73) (xy 143.51 125.73)
 		)
 		(stroke
@@ -3404,26 +3404,6 @@
 			(type default)
 		)
 		(uuid "8de2d84c-ff45-4d4f-bc49-c166f6ae6b91")
-	)
-	(wire
-		(pts
-			(xy 63.5 128.27) (xy 59.69 128.27)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8efee08b-b92e-4ba6-8722-c058e18114fe")
-	)
-	(wire
-		(pts
-			(xy 69.85 120.65) (xy 68.58 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9186dae5-6dc3-4744-9f90-e697559c6ac8")
 	)
 	(wire
 		(pts
@@ -3444,6 +3424,26 @@
 			(type default)
 		)
 		(uuid "92035a88-6c95-4a61-bd8a-cb8dd9e5018a")
+	)
+	(wire
+		(pts
+			(xy 63.5 120.65) (xy 59.69 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "96749e8d-5aae-4fa1-ab3b-46b16a41945c")
+	)
+	(wire
+		(pts
+			(xy 69.85 124.46) (xy 62.23 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "97e6d374-7b8c-4664-b6ee-a6b9b74319f6")
 	)
 	(wire
 		(pts
@@ -3627,16 +3627,6 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 121.92) (xy 38.1 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bd793ae5-cde5-43f6-8def-1f95f35b1be6")
-	)
-	(wire
-		(pts
 			(xy 82.55 147.32) (xy 82.55 148.59)
 		)
 		(stroke
@@ -3664,6 +3654,16 @@
 			(type default)
 		)
 		(uuid "c088f712-1abe-4cac-9a8b-d564931395aa")
+	)
+	(wire
+		(pts
+			(xy 38.1 129.54) (xy 38.1 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c1deb32b-d8e1-41dd-9a6a-a9dd808de328")
 	)
 	(wire
 		(pts
@@ -3717,16 +3717,6 @@
 	)
 	(wire
 		(pts
-			(xy 41.91 120.65) (xy 63.5 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cb083d38-4f11-4a80-8b19-ab751c405e4a")
-	)
-	(wire
-		(pts
 			(xy 120.65 53.34) (xy 120.65 52.07)
 		)
 		(stroke
@@ -3764,6 +3754,16 @@
 			(type default)
 		)
 		(uuid "cf815d51-c956-4c5a-adde-c373cb025b07")
+	)
+	(wire
+		(pts
+			(xy 41.91 130.81) (xy 38.1 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d3ba1e73-0875-4822-ba8f-34a520566d98")
 	)
 	(wire
 		(pts
@@ -3837,6 +3837,16 @@
 	)
 	(wire
 		(pts
+			(xy 69.85 134.62) (xy 69.85 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d72a9335-e36e-46ec-90d5-45790c0d7c4e")
+	)
+	(wire
+		(pts
 			(xy 209.55 149.86) (xy 209.55 152.4)
 		)
 		(stroke
@@ -3877,6 +3887,16 @@
 	)
 	(wire
 		(pts
+			(xy 57.15 116.84) (xy 53.34 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dec2f7ce-6fd9-46e8-89e0-12ff08331553")
+	)
+	(wire
+		(pts
 			(xy 148.59 120.65) (xy 151.13 120.65)
 		)
 		(stroke
@@ -3894,16 +3914,6 @@
 			(type default)
 		)
 		(uuid "e17e6c0e-7e5b-43f0-ad48-0a2760b45b04")
-	)
-	(wire
-		(pts
-			(xy 59.69 128.27) (xy 59.69 133.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e300709f-6c72-488d-a598-efcbd6d3af54")
 	)
 	(wire
 		(pts
@@ -3987,16 +3997,6 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 124.46) (xy 62.23 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f1a9fb80-4cc4-410f-9616-e19c969dcab5")
-	)
-	(wire
-		(pts
 			(xy 219.71 149.86) (xy 219.71 133.35)
 		)
 		(stroke
@@ -4004,6 +4004,16 @@
 			(type default)
 		)
 		(uuid "f357ddb5-3f44-43b0-b00d-d64f5c62ba4a")
+	)
+	(wire
+		(pts
+			(xy 43.18 124.46) (xy 57.15 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f37aca9b-aaa4-4f98-8257-f953307fc00b")
 	)
 	(wire
 		(pts
@@ -4074,16 +4084,6 @@
 			(type default)
 		)
 		(uuid "fe20c584-9c23-492b-8af4-2432e14f4a2a")
-	)
-	(wire
-		(pts
-			(xy 69.85 128.27) (xy 68.58 128.27)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fea7c5d1-76d6-41a0-b5e3-29889dbb8ce0")
 	)
 	(table
 		(column_count 3)
@@ -4447,6 +4447,30 @@
 			)
 		)
 	)
+	(global_label "Div_out"
+		(shape input)
+		(at 53.34 116.84 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.524 1.524)
+			)
+			(justify right)
+		)
+		(uuid "1e50d31f-00d7-42f2-b9f3-2ea053ad3a75")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 42.3426 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "-5V"
 		(shape input)
 		(at 223.52 101.6 0)
@@ -4468,30 +4492,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-	)
-	(global_label "Div_out"
-		(shape input)
-		(at 53.34 124.46 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.524 1.524)
-			)
-			(justify right)
-		)
-		(uuid "71f8d568-0f23-4ff2-8e60-1600ce517a48")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 42.3426 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 	)
@@ -4875,521 +4875,6 @@
 			(project "phase-frequency_detector"
 				(path "/cdfb07af-801b-44ba-8c30-d021a6ad3039"
 					(reference "#PWR02")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_Coaxial")
-		(at 38.1 116.84 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005c6b146b")
-		(property "Reference" "J1"
-			(at 38.1 113.03 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "REF"
-			(at 35.56 116.84 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_Coaxial:SMA_Amphenol_132289_EdgeMount"
-			(at 38.1 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.mouser.de/datasheet/2/238/conrevsma006.062-g-1544686.pdf"
-			(at 38.1 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
-			(at 38.1 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MFN" "Amphenol RF"
-			(at 38.1 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PN" "132289"
-			(at 38.1 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b705c6c8-85cc-4a80-b06f-2ccf9689982f")
-		)
-		(pin "2"
-			(uuid "bfff00a5-b788-4df7-99f6-6eaccafac78f")
-		)
-		(instances
-			(project "phase-frequency_detector"
-				(path "/cdfb07af-801b-44ba-8c30-d021a6ad3039"
-					(reference "J1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 59.69 116.84 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005c6b15ac")
-		(property "Reference" "C1"
-			(at 61.468 116.586 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100p"
-			(at 57.658 116.586 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 59.69 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 59.69 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 59.69 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MFN" "Murata"
-			(at 59.69 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PN" "GCM1885C1H101JA16D"
-			(at 59.69 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b89b6d43-23a4-4aa3-8016-489eef644d7a")
-		)
-		(pin "2"
-			(uuid "f471fbcf-54de-461d-a8bf-ddf09b995109")
-		)
-		(instances
-			(project "phase-frequency_detector"
-				(path "/cdfb07af-801b-44ba-8c30-d021a6ad3039"
-					(reference "C1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 66.04 120.65 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005c6b1629")
-		(property "Reference" "C5"
-			(at 67.818 120.904 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1n"
-			(at 64.008 120.904 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 66.04 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 66.04 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 66.04 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MFN" "Murata"
-			(at 66.04 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PN" "GCM1885C1H102JA16D"
-			(at 66.04 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d7a3538d-20e8-441d-a5e9-5b822e4f4836")
-		)
-		(pin "2"
-			(uuid "f00249a0-f3ae-40d6-8991-f786cf98b3d4")
-		)
-		(instances
-			(project "phase-frequency_detector"
-				(path "/cdfb07af-801b-44ba-8c30-d021a6ad3039"
-					(reference "C5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 59.69 124.46 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005c6b19b9")
-		(property "Reference" "C2"
-			(at 61.468 124.714 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100p"
-			(at 57.658 124.714 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 59.69 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 59.69 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 59.69 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MFN" "Murata"
-			(at 59.69 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PN" "GCM1885C1H101JA16D"
-			(at 59.69 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b7e1158c-174f-4fca-97b1-63e10623202d")
-		)
-		(pin "2"
-			(uuid "531dbde0-c665-45c7-a87c-356765fdb61b")
-		)
-		(instances
-			(project "phase-frequency_detector"
-				(path "/cdfb07af-801b-44ba-8c30-d021a6ad3039"
-					(reference "C2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 66.04 128.27 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005c6b1adb")
-		(property "Reference" "C6"
-			(at 67.818 128.524 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1n"
-			(at 64.008 128.524 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 66.04 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 66.04 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 66.04 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MFN" "Murata"
-			(at 66.04 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PN" "GCM1885C1H102JA16D"
-			(at 66.04 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "91ea04d1-fdbd-4ceb-9da7-c989c3e4e916")
-		)
-		(pin "2"
-			(uuid "a883e621-b1dd-458a-81a9-aa39c913ae7b")
-		)
-		(instances
-			(project "phase-frequency_detector"
-				(path "/cdfb07af-801b-44ba-8c30-d021a6ad3039"
-					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -6214,83 +5699,6 @@
 			(project "phase-frequency_detector"
 				(path "/cdfb07af-801b-44ba-8c30-d021a6ad3039"
 					(reference "J2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 38.1 124.46 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005c6b31af")
-		(property "Reference" "#PWR03"
-			(at 38.1 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 38.1 128.27 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 38.1 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 38.1 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 38.1 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e82c6728-328a-4fb4-b819-3d2b4377817e")
-		)
-		(instances
-			(project "phase-frequency_detector"
-				(path "/cdfb07af-801b-44ba-8c30-d021a6ad3039"
-					(reference "#PWR03")
 					(unit 1)
 				)
 			)
@@ -9725,83 +9133,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 59.69 133.35 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-0000606e5ee9")
-		(property "Reference" "#PWR0112"
-			(at 59.69 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 59.69 137.16 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 59.69 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 59.69 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 59.69 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7b084592-fba5-4ea6-a9fc-752acbc9a8ab")
-		)
-		(instances
-			(project "phase-frequency_detector"
-				(path "/cdfb07af-801b-44ba-8c30-d021a6ad3039"
-					(reference "#PWR0112")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 91.44 68.58 0)
 		(unit 1)
 		(body_style 1)
@@ -10084,6 +9415,108 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Conn_Coaxial")
+		(at 38.1 124.46 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "08e38879-20e4-4b83-89e2-773b20390e73")
+		(property "Reference" "J1"
+			(at 38.1 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "REF"
+			(at 35.56 124.46 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_Coaxial:SMA_Amphenol_132289_EdgeMount"
+			(at 38.1 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.de/datasheet/2/238/conrevsma006.062-g-1544686.pdf"
+			(at 38.1 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
+			(at 38.1 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFN" "Amphenol RF"
+			(at 38.1 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "132289"
+			(at 38.1 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b605a287-899c-411e-bc31-0178063620d8")
+		)
+		(pin "2"
+			(uuid "7a21042e-c950-44fc-a830-0523392895c6")
+		)
+		(instances
+			(project "phase-frequency_detector"
+				(path "/cdfb07af-801b-44ba-8c30-d021a6ad3039"
+					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Small")
 		(at 167.64 63.5 0)
 		(unit 1)
@@ -10335,6 +9768,83 @@
 			(project "phase-frequency_detector"
 				(path "/cdfb07af-801b-44ba-8c30-d021a6ad3039"
 					(reference "#PWR0129")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 59.69 125.73 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "13d35eaf-f8e2-476b-a23b-161ea2ec590e")
+		(property "Reference" "#PWR0112"
+			(at 59.69 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 59.69 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 59.69 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 59.69 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 59.69 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f0523c21-07d5-4880-b26f-af1d718a4dc0")
+		)
+		(instances
+			(project "phase-frequency_detector"
+				(path "/cdfb07af-801b-44ba-8c30-d021a6ad3039"
+					(reference "#PWR0112")
 					(unit 1)
 				)
 			)
@@ -10938,6 +10448,111 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
+		(at 66.04 128.27 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "69f3fd22-2c2a-442c-8a75-435146054355")
+		(property "Reference" "C5"
+			(at 67.818 128.524 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1n"
+			(at 64.008 128.524 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 66.04 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 66.04 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 66.04 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFN" "Murata"
+			(at 66.04 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "GCM1885C1H102JA16D"
+			(at 66.04 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cd2dd274-b29d-48c1-a80a-525e001da8a5")
+		)
+		(pin "2"
+			(uuid "0451bfe7-146c-4b57-8c7b-6ff54ed5fe07")
+		)
+		(instances
+			(project "phase-frequency_detector"
+				(path "/cdfb07af-801b-44ba-8c30-d021a6ad3039"
+					(reference "C5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
 		(at 100.33 139.7 90)
 		(unit 1)
 		(body_style 1)
@@ -11034,6 +10649,110 @@
 			(project "phase-frequency_detector"
 				(path "/cdfb07af-801b-44ba-8c30-d021a6ad3039"
 					(reference "C45")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 59.69 124.46 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7dd71e02-04dd-41f3-8eda-8b56361d8a20")
+		(property "Reference" "C1"
+			(at 61.468 124.206 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100p"
+			(at 57.658 124.206 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 59.69 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 59.69 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 59.69 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFN" "Murata"
+			(at 59.69 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "GCM1885C1H101JA16D"
+			(at 59.69 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b78b2c88-e993-486d-b74b-d7fc8c07902d")
+		)
+		(pin "2"
+			(uuid "6bd1b488-2ce4-4e7b-bfd4-1e3e70b820f7")
+		)
+		(instances
+			(project "phase-frequency_detector"
+				(path "/cdfb07af-801b-44ba-8c30-d021a6ad3039"
+					(reference "C1")
 					(unit 1)
 				)
 			)
@@ -11620,6 +11339,109 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C_Small")
+		(at 59.69 116.84 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d1ab8dc2-7a4f-4d19-8404-b04cfa0ccd39")
+		(property "Reference" "C2"
+			(at 61.468 117.094 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100p"
+			(at 57.658 117.094 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 59.69 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 59.69 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 59.69 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFN" "Murata"
+			(at 59.69 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "GCM1885C1H101JA16D"
+			(at 59.69 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "76a8886a-c008-4bcc-b824-070c6c78f403")
+		)
+		(pin "2"
+			(uuid "ab99d564-4e6d-47b5-88e0-be88d0fb0603")
+		)
+		(instances
+			(project "phase-frequency_detector"
+				(path "/cdfb07af-801b-44ba-8c30-d021a6ad3039"
+					(reference "C2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 167.64 68.58 0)
 		(unit 1)
@@ -11691,6 +11513,83 @@
 			(project "phase-frequency_detector"
 				(path "/cdfb07af-801b-44ba-8c30-d021a6ad3039"
 					(reference "#PWR0128")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 38.1 132.08 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e32137c3-78ee-4bdc-b9dc-d9dfb1f4ddd8")
+		(property "Reference" "#PWR03"
+			(at 38.1 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 38.1 135.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 38.1 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 38.1 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "468144a5-51e3-491d-8975-760fb55dcf51")
+		)
+		(instances
+			(project "phase-frequency_detector"
+				(path "/cdfb07af-801b-44ba-8c30-d021a6ad3039"
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
@@ -11976,6 +11875,109 @@
 			(project "phase-frequency_detector"
 				(path "/cdfb07af-801b-44ba-8c30-d021a6ad3039"
 					(reference "C40")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 66.04 120.65 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fb18ed46-d68c-4336-8474-780be23c2899")
+		(property "Reference" "C6"
+			(at 67.818 120.904 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1n"
+			(at 64.008 120.904 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 66.04 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 66.04 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 66.04 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFN" "Murata"
+			(at 66.04 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "GCM1885C1H102JA16D"
+			(at 66.04 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "be7cf0df-13dd-41db-afeb-3c310dd030fb")
+		)
+		(pin "2"
+			(uuid "6203b87f-f90c-48f2-8eed-b1eb8637801f")
+		)
+		(instances
+			(project "phase-frequency_detector"
+				(path "/cdfb07af-801b-44ba-8c30-d021a6ad3039"
+					(reference "C6")
 					(unit 1)
 				)
 			)
