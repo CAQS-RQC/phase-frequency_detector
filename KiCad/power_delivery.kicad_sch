@@ -2832,7 +2832,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Package_SO:Texas_DGN0008D_VSSOP-8-1EP_3x3mm_P0.65mm_EP2x2.94mm_Mask1.57x1.89mm_ThermalVias"
+			(property "Footprint" "RQC:Texas_DGN0008D_VSSOP-8-1EP_3x3mm_P0.65mm_EP2x2.94mm_Mask1.57x1.89mm_ThermalVias"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3083,7 +3083,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-223-6"
+			(property "Footprint" "RQC:SOT-223-6"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -7305,7 +7305,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "20567750-5dda-47ce-8e10-2a598fd5068f")
 		(property "Reference" "D3"
 			(at 264.0076 37.5666 90)
@@ -8231,7 +8231,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-223-6"
+		(property "Footprint" "RQC:SOT-223-6"
 			(at 227.33 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -10187,7 +10187,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:Texas_DGN0008D_VSSOP-8-1EP_3x3mm_P0.65mm_EP2x2.94mm_Mask1.57x1.89mm_ThermalVias"
+		(property "Footprint" "RQC:Texas_DGN0008D_VSSOP-8-1EP_3x3mm_P0.65mm_EP2x2.94mm_Mask1.57x1.89mm_ThermalVias"
 			(at 227.33 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -10880,7 +10880,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "d880a5fa-70ac-49d4-af13-3c3ded9d49ce")
 		(property "Reference" "D4"
 			(at 259.2324 71.8566 90)
@@ -11858,7 +11858,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1225_3264Metric"
+		(property "Footprint" "RQC:R_1225_3264Metric"
 			(at 195.58 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -11880,7 +11880,7 @@
 				)
 			)
 		)
-		(property "Description" "27R 3W wide-terminal 1225, input dropper for U12"
+		(property "Description" "Resistor, small symbol"
 			(at 195.58 139.7 0)
 			(hide yes)
 			(show_name no)

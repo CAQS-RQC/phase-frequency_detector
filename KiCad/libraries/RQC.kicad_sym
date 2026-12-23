@@ -2375,7 +2375,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:Texas_DGN0008D_VSSOP-8-1EP_3x3mm_P0.65mm_EP2x2.94mm_Mask1.57x1.89mm_ThermalVias"
+		(property "Footprint" "RQC:Texas_DGN0008D_VSSOP-8-1EP_3x3mm_P0.65mm_EP2x2.94mm_Mask1.57x1.89mm_ThermalVias"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2626,7 +2626,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-223-6"
+		(property "Footprint" "RQC:SOT-223-6"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

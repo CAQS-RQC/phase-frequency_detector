@@ -1967,7 +1967,7 @@
 					)
 				)
 				(pin output line
-					(at 12.7 31.75 180)
+					(at 12.7 27.94 180)
 					(length 5.08)
 					(name "~{U}"
 						(effects
@@ -1985,7 +1985,7 @@
 					)
 				)
 				(pin output line
-					(at 12.7 24.13 180)
+					(at 12.7 20.32 180)
 					(length 5.08)
 					(name "U"
 						(effects
@@ -2003,7 +2003,7 @@
 					)
 				)
 				(pin output line
-					(at 12.7 27.94 180)
+					(at 12.7 31.75 180)
 					(length 5.08)
 					(name "~{D}"
 						(effects
@@ -2021,7 +2021,7 @@
 					)
 				)
 				(pin output line
-					(at 12.7 20.32 180)
+					(at 12.7 24.13 180)
 					(length 5.08)
 					(name "D"
 						(effects
@@ -8072,6 +8072,17 @@
 				)
 			)
 		)
+		(property "Sim.Enable" "0"
+			(at 226.06 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(instances
 			(project "phase-frequency_detector"
 				(path "/cdfb07af-801b-44ba-8c30-d021a6ad3039"
@@ -8169,6 +8180,17 @@
 				)
 			)
 		)
+		(property "Sim.Enable" "0"
+			(at 276.86 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(instances
 			(project "phase-frequency_detector"
 				(path "/cdfb07af-801b-44ba-8c30-d021a6ad3039"
@@ -8256,6 +8278,17 @@
 			)
 		)
 		(property "PN" ""
+			(at 247.65 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Enable" "0"
 			(at 247.65 177.8 0)
 			(hide yes)
 			(show_name no)
