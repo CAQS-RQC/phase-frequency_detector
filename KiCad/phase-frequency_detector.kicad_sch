@@ -2265,28 +2265,6 @@
 		)
 		(uuid "9df19b39-5ce2-4260-9cef-48300de0a292")
 	)
-	(text "TODO: change RF power input specs"
-		(exclude_from_sim no)
-		(at 80.645 183.515 0)
-		(effects
-			(font
-				(size 1.524 1.524)
-			)
-			(justify left)
-		)
-		(uuid "08c54ab8-e76b-4fb0-b9f1-681d3c891b47")
-	)
-	(text "Unsure about the capacitors at the input of MC100. \nCheck behaviour at different frequencies to confirm if they should change. \n0402 may help. Removing capas on complementary inputs may also help."
-		(exclude_from_sim no)
-		(at 80.645 191.77 0)
-		(effects
-			(font
-				(size 1.524 1.524)
-			)
-			(justify left)
-		)
-		(uuid "27d3fe5e-dadd-47c7-b960-1236e6aa50e9")
-	)
 	(text "Decouple Vbb at pins?"
 		(exclude_from_sim no)
 		(at 45.085 147.32 0)
@@ -2297,6 +2275,17 @@
 			(justify left)
 		)
 		(uuid "3c21f7dc-bbc9-434b-b726-b4168c6ac33e")
+	)
+	(text "<80ps phase diff."
+		(exclude_from_sim no)
+		(at 118.11 153.035 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+			)
+			(justify left)
+		)
+		(uuid "3cfc631e-0880-4d7c-8d6f-9047224aadd9")
 	)
 	(text "Phase Frequency Detector, Voltage conversion and filtering\n"
 		(exclude_from_sim no)
@@ -2347,18 +2336,6 @@
 			(justify bottom)
 		)
 		(uuid "79628304-2a2e-4676-8859-05a38a9f8c00")
-	)
-	(text "Connector to easily supply a minicircuit preamp?"
-		(exclude_from_sim no)
-		(at 22.86 6.35 0)
-		(effects
-			(font
-				(size 1.524 1.524)
-				(italic yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "b8bacd09-8a21-4ee3-a18a-8af91c267f58")
 	)
 	(junction
 		(at 38.1 40.64)
@@ -2427,7 +2404,7 @@
 		(uuid "508c10fd-608c-4b4c-aa2d-490d20274d1f")
 	)
 	(junction
-		(at 111.76 109.22)
+		(at 110.49 109.22)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "54212c01-b363-47b8-a145-45c40df316f4")
@@ -2445,7 +2422,7 @@
 		(uuid "6287869b-4436-427c-8b5c-5b7c43095b51")
 	)
 	(junction
-		(at 119.38 109.22)
+		(at 116.84 109.22)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7bfba61b-6752-4a45-9ee6-5984dcb15041")
@@ -2481,7 +2458,7 @@
 		(uuid "aee80b86-386e-46be-96c9-8904d19a7123")
 	)
 	(junction
-		(at 111.76 124.46)
+		(at 110.49 124.46)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b0271cdd-de22-4bf4-8f55-fc137cfbd4ec")
@@ -2620,7 +2597,7 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 116.84) (xy 119.38 128.27)
+			(xy 116.84 116.84) (xy 116.84 128.27)
 		)
 		(stroke
 			(width 0)
@@ -2680,7 +2657,7 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 128.27) (xy 95.25 128.27)
+			(xy 116.84 128.27) (xy 95.25 128.27)
 		)
 		(stroke
 			(width 0)
@@ -2730,7 +2707,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 116.84) (xy 111.76 124.46)
+			(xy 110.49 116.84) (xy 110.49 124.46)
 		)
 		(stroke
 			(width 0)
@@ -2790,7 +2767,7 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 109.22) (xy 119.38 111.76)
+			(xy 116.84 109.22) (xy 116.84 111.76)
 		)
 		(stroke
 			(width 0)
@@ -2980,16 +2957,6 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 109.22) (xy 127 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3e0392c0-affc-4114-9de5-1f1cfe79418a")
-	)
-	(wire
-		(pts
 			(xy 193.04 119.38) (xy 193.04 123.19)
 		)
 		(stroke
@@ -3040,7 +3007,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 132.08) (xy 95.25 132.08)
+			(xy 123.19 132.08) (xy 95.25 132.08)
 		)
 		(stroke
 			(width 0)
@@ -3217,16 +3184,6 @@
 			(type default)
 		)
 		(uuid "6466c69f-f00d-4eed-af29-61a78dd054d0")
-	)
-	(wire
-		(pts
-			(xy 111.76 109.22) (xy 119.38 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6513181c-0a6a-4560-9a18-17450c36ae2a")
 	)
 	(wire
 		(pts
@@ -3520,7 +3477,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 109.22) (xy 111.76 111.76)
+			(xy 110.49 109.22) (xy 110.49 111.76)
 		)
 		(stroke
 			(width 0)
@@ -3620,7 +3577,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 124.46) (xy 111.76 124.46)
+			(xy 95.25 124.46) (xy 138.43 124.46)
 		)
 		(stroke
 			(width 0)
@@ -3800,7 +3757,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 109.22) (xy 127 111.76)
+			(xy 123.19 109.22) (xy 123.19 111.76)
 		)
 		(stroke
 			(width 0)
@@ -3830,7 +3787,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 116.84) (xy 127 132.08)
+			(xy 123.19 116.84) (xy 123.19 132.08)
 		)
 		(stroke
 			(width 0)
@@ -3887,16 +3844,6 @@
 			(type default)
 		)
 		(uuid "dae72997-44fc-4275-b36f-cd70bf46cfba")
-	)
-	(wire
-		(pts
-			(xy 111.76 124.46) (xy 138.43 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dca1d7db-c913-4d73-a2cc-fdc9651eda69")
 	)
 	(wire
 		(pts
@@ -3970,7 +3917,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 109.22) (xy 111.76 109.22)
+			(xy 104.14 109.22) (xy 123.19 109.22)
 		)
 		(stroke
 			(width 0)
@@ -5863,7 +5810,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 111.76 114.3 0)
+		(at 110.49 114.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5873,7 +5820,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005c6b1de4")
 		(property "Reference" "R5"
-			(at 112.522 113.792 0)
+			(at 111.252 113.792 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5884,7 +5831,7 @@
 			)
 		)
 		(property "Value" "270"
-			(at 112.522 115.316 0)
+			(at 111.252 115.316 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5895,7 +5842,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 111.76 114.3 0)
+			(at 110.49 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5906,7 +5853,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 111.76 114.3 0)
+			(at 110.49 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5917,7 +5864,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 111.76 114.3 0)
+			(at 110.49 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5928,7 +5875,7 @@
 			)
 		)
 		(property "MFN" "Yageo"
-			(at 111.76 114.3 0)
+			(at 110.49 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5939,7 +5886,7 @@
 			)
 		)
 		(property "PN" "RC0603FR-07270RL"
-			(at 111.76 114.3 0)
+			(at 110.49 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5966,7 +5913,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 119.38 114.3 0)
+		(at 116.84 114.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5976,7 +5923,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005c6b1e25")
 		(property "Reference" "R6"
-			(at 120.142 113.792 0)
+			(at 117.602 113.792 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5987,7 +5934,7 @@
 			)
 		)
 		(property "Value" "270"
-			(at 120.142 115.316 0)
+			(at 117.602 115.316 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5998,7 +5945,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 119.38 114.3 0)
+			(at 116.84 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6009,7 +5956,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 119.38 114.3 0)
+			(at 116.84 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6020,7 +5967,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 119.38 114.3 0)
+			(at 116.84 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6031,7 +5978,7 @@
 			)
 		)
 		(property "MFN" "Yageo"
-			(at 119.38 114.3 0)
+			(at 116.84 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6042,7 +5989,7 @@
 			)
 		)
 		(property "PN" "RC0603FR-07270RL"
-			(at 119.38 114.3 0)
+			(at 116.84 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6069,7 +6016,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 127 114.3 0)
+		(at 123.19 114.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6079,7 +6026,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005c6b1ebd")
 		(property "Reference" "R7"
-			(at 127.762 113.792 0)
+			(at 123.952 113.792 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6090,7 +6037,7 @@
 			)
 		)
 		(property "Value" "270"
-			(at 127.762 115.316 0)
+			(at 123.952 115.316 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6101,7 +6048,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 127 114.3 0)
+			(at 123.19 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6112,7 +6059,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 127 114.3 0)
+			(at 123.19 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6123,7 +6070,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 127 114.3 0)
+			(at 123.19 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6134,7 +6081,7 @@
 			)
 		)
 		(property "MFN" "Yageo"
-			(at 127 114.3 0)
+			(at 123.19 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6145,7 +6092,7 @@
 			)
 		)
 		(property "PN" "RC0603FR-07270RL"
-			(at 127 114.3 0)
+			(at 123.19 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11433,7 +11380,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 125.73 146.05 0)
 			(hide yes)
 			(show_name no)
