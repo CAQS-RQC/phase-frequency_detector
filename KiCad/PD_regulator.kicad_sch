@@ -6629,7 +6629,7 @@
 				)
 			)
 		)
-		(property "Description" "Dual 2nV/rtHz, 240MHz GBW, unity-gain stable VFB op amp, VSSOP-8 (DGK)"
+		(property "Description" "1 nV/√Hz, Low Power,Rail-to-Rail Output Amplifier"
 			(at 100.33 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -6854,7 +6854,7 @@
 				)
 			)
 		)
-		(property "Description" "Dual 2nV/rtHz, 240MHz GBW, unity-gain stable VFB op amp, VSSOP-8 (DGK)"
+		(property "Description" "1 nV/√Hz, Low Power,Rail-to-Rail Output Amplifier"
 			(at 60.96 67.31 0)
 			(hide yes)
 			(show_name no)

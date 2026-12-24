@@ -10,7 +10,7 @@ This repository contains the [KiCad](https://www.kicad.org/) design files of a p
 
 - Input frequency range
   - 10 MHz to 1.3 GHz without divider
-  - 500 MHz to 5.2 GHz with divider (HMC365)
+  - 500 MHz to 8 GHz with divider (NB7V33M, max. +5.5 dBm input)
 - Input signal level: -10 dBm to +10 dBm
 - Error signal output:
   - Bandwidth 4 MHz (2. order filter)
