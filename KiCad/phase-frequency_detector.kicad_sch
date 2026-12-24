@@ -7658,7 +7658,7 @@
 				)
 			)
 		)
-		(property "PN" "OPA2822IDGKR"
+		(property "PN" "OPA2822E/250"
 			(at 167.64 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -7780,7 +7780,7 @@
 				)
 			)
 		)
-		(property "PN" "OPA2822IDGKR"
+		(property "PN" "OPA2822E/250"
 			(at 222.25 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -7912,6 +7912,17 @@
 				)
 			)
 		)
+		(property "Sim.Enable" "0"
+			(at 226.06 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(instances
 			(project "phase-frequency_detector"
 				(path "/cdfb07af-801b-44ba-8c30-d021a6ad3039"
@@ -8009,6 +8020,17 @@
 				)
 			)
 		)
+		(property "Sim.Enable" "0"
+			(at 276.86 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(instances
 			(project "phase-frequency_detector"
 				(path "/cdfb07af-801b-44ba-8c30-d021a6ad3039"
@@ -8096,6 +8118,17 @@
 			)
 		)
 		(property "PN" ""
+			(at 247.65 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Enable" "0"
 			(at 247.65 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -8412,7 +8445,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 105.41 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -8456,7 +8489,7 @@
 				)
 			)
 		)
-		(property "PN" "GCM1885C1H101JA16D"
+		(property "PN" "GCM1555C1H101JA16D"
 			(at 105.41 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -8747,7 +8780,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 119.38 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -8791,7 +8824,7 @@
 				)
 			)
 		)
-		(property "PN" "GCM1885C1H101JA16D"
+		(property "PN" "GCM1555C1H101JA16D"
 			(at 119.38 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -9004,7 +9037,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 157.48 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -9048,7 +9081,7 @@
 				)
 			)
 		)
-		(property "PN" "GCM1885C1H102JA16D"
+		(property "PN" "GCM1555C1H102JA16D"
 			(at 157.48 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -9107,7 +9140,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 157.48 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -9151,7 +9184,7 @@
 				)
 			)
 		)
-		(property "PN" "RC0603FR-0749R9L"
+		(property "PN" "RC0402FR-0749R9L"
 			(at 157.48 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -9493,7 +9526,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 59.69 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -9537,7 +9570,7 @@
 				)
 			)
 		)
-		(property "PN" "GCM1885C1H102JA16D"
+		(property "PN" "GCM1555C1H102JA16D"
 			(at 59.69 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -10162,7 +10195,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 66.04 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -10206,7 +10239,7 @@
 				)
 			)
 		)
-		(property "PN" "GCM1885C1H102JA16D"
+		(property "PN" "GCM1555C1H102JA16D"
 			(at 66.04 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -10548,7 +10581,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 120.65 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -10592,7 +10625,7 @@
 				)
 			)
 		)
-		(property "PN" "RC0603JR-070RL"
+		(property "PN" "RC0402JR-070RL"
 			(at 120.65 31.75 90)
 			(hide yes)
 			(show_name no)
@@ -10922,7 +10955,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 59.69 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -10966,7 +10999,7 @@
 				)
 			)
 		)
-		(property "PN" "GCM1885C1H102JA16D"
+		(property "PN" "GCM1555C1H102JA16D"
 			(at 59.69 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -11362,7 +11395,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 111.76 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -11406,7 +11439,7 @@
 				)
 			)
 		)
-		(property "PN" "GCM188R71H104KA57J"
+		(property "PN" "GCM155R71H104KE02D"
 			(at 111.76 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -11465,7 +11498,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 66.04 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -11509,7 +11542,7 @@
 				)
 			)
 		)
-		(property "PN" "GCM1885C1H102JA16D"
+		(property "PN" "GCM1555C1H102JA16D"
 			(at 66.04 120.65 0)
 			(hide yes)
 			(show_name no)

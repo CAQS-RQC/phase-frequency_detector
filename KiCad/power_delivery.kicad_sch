@@ -7585,7 +7585,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 105.41 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -7629,7 +7629,7 @@
 				)
 			)
 		)
-		(property "PN" "GCM188R71H104KA57J"
+		(property "PN" "GCM155R71H104KE02D"
 			(at 105.41 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -9054,7 +9054,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 113.03 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -9098,7 +9098,7 @@
 				)
 			)
 		)
-		(property "PN" "GCM1885C1H101JA16D"
+		(property "PN" "GCM1555C1H101JA16D"
 			(at 113.03 166.37 0)
 			(hide yes)
 			(show_name no)
