@@ -3067,7 +3067,7 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 110.49) (xy 151.13 99.06)
+			(xy 151.13 110.49) (xy 151.13 104.14)
 		)
 		(stroke
 			(width 0)
@@ -3177,7 +3177,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 120.65) (xy 138.43 120.65)
+			(xy 104.14 120.65) (xy 128.27 120.65)
 		)
 		(stroke
 			(width 0)
@@ -3567,7 +3567,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 124.46) (xy 138.43 124.46)
+			(xy 95.25 124.46) (xy 128.27 124.46)
 		)
 		(stroke
 			(width 0)
@@ -4996,7 +4996,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "15p"
+		(property "Value" "47p"
 			(at 138.684 117.602 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5051,7 +5051,7 @@
 				)
 			)
 		)
-		(property "PN" "GCM1885C1H150JA16D"
+		(property "PN" "GCM1885C1H470JA16D"
 			(at 138.43 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -5099,7 +5099,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "15p"
+		(property "Value" "47p"
 			(at 138.684 130.302 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5154,7 +5154,7 @@
 				)
 			)
 		)
-		(property "PN" "GCM1885C1H150JA16D"
+		(property "PN" "GCM1885C1H470JA16D"
 			(at 138.43 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -5202,7 +5202,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "270"
+		(property "Value" "274"
 			(at 104.902 115.316 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5257,7 +5257,7 @@
 				)
 			)
 		)
-		(property "PN" "RC0603FR-07270RL"
+		(property "PN" "RC0603FR-07274RL"
 			(at 104.14 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -5305,7 +5305,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "270"
+		(property "Value" "274"
 			(at 111.252 115.316 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5360,7 +5360,7 @@
 				)
 			)
 		)
-		(property "PN" "RC0603FR-07270RL"
+		(property "PN" "RC0603FR-07274RL"
 			(at 110.49 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -5408,7 +5408,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "270"
+		(property "Value" "274"
 			(at 117.602 115.316 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5463,7 +5463,7 @@
 				)
 			)
 		)
-		(property "PN" "RC0603FR-07270RL"
+		(property "PN" "RC0603FR-07274RL"
 			(at 116.84 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -5511,7 +5511,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "270"
+		(property "Value" "274"
 			(at 123.952 115.316 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5566,7 +5566,7 @@
 				)
 			)
 		)
-		(property "PN" "RC0603FR-07270RL"
+		(property "PN" "RC0603FR-07274RL"
 			(at 123.19 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -6309,7 +6309,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "200"
+		(property "Value" "100"
 			(at 145.034 119.888 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6364,7 +6364,7 @@
 				)
 			)
 		)
-		(property "PN" "RC0603FR-07200RL"
+		(property "PN" "RT0603BRD07100RL"
 			(at 146.05 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -6412,7 +6412,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "200"
+		(property "Value" "100"
 			(at 145.034 126.492 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6467,7 +6467,7 @@
 				)
 			)
 		)
-		(property "PN" "RC0603FR-07200RL"
+		(property "PN" "RT0603BRD07100RL"
 			(at 146.05 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -6515,7 +6515,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "777"
+		(property "Value" "750"
 			(at 151.892 131.826 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6570,7 +6570,7 @@
 				)
 			)
 		)
-		(property "PN" "RC0603FR-07390RL"
+		(property "PN" "RT0603BRD07750RL"
 			(at 151.13 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -6619,7 +6619,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "777"
+		(property "Value" "750"
 			(at 160.274 109.728 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6674,7 +6674,7 @@
 				)
 			)
 		)
-		(property "PN" "RC0603FR-07390RL"
+		(property "PN" "RT0603BRD07750RL"
 			(at 161.29 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -7753,7 +7753,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "ADA4896-2ARMZ"
+		(property "Value" "OPA2822"
 			(at 160.02 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7775,7 +7775,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/opa2822.pdf"
 			(at 160.02 127 0)
 			(hide yes)
 			(show_name no)
@@ -7786,7 +7786,7 @@
 				)
 			)
 		)
-		(property "Description" "1 nV/√Hz, Low Power,Rail-to-Rail Output Amplifier"
+		(property "Description" "Dual 2nV/rtHz, 240MHz GBW, unity-gain stable VFB op amp, VSSOP-8 (DGK)"
 			(at 160.02 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -7797,7 +7797,7 @@
 				)
 			)
 		)
-		(property "MFN" "Analog Devices"
+		(property "MFN" "Texas Instruments"
 			(at 160.02 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -7808,7 +7808,7 @@
 				)
 			)
 		)
-		(property "PN" "ADA4896-2ARMZ"
+		(property "PN" "OPA2822IDGKR"
 			(at 160.02 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -7875,7 +7875,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "ADA4896-2ARMZ"
+		(property "Value" "OPA2822"
 			(at 222.25 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7897,7 +7897,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/opa2822.pdf"
 			(at 222.25 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -7908,7 +7908,7 @@
 				)
 			)
 		)
-		(property "Description" "1 nV/√Hz, Low Power,Rail-to-Rail Output Amplifier"
+		(property "Description" "Dual 2nV/rtHz, 240MHz GBW, unity-gain stable VFB op amp, VSSOP-8 (DGK)"
 			(at 222.25 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -7919,7 +7919,7 @@
 				)
 			)
 		)
-		(property "MFN" "Analog Devices"
+		(property "MFN" "Texas Instruments"
 			(at 222.25 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -7930,7 +7930,7 @@
 				)
 			)
 		)
-		(property "PN" "ADA4896-2ARMZ"
+		(property "PN" "OPA2822IDGKR"
 			(at 222.25 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -8062,17 +8062,6 @@
 				)
 			)
 		)
-		(property "Sim.Enable" "0"
-			(at 226.06 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(instances
 			(project "phase-frequency_detector"
 				(path "/cdfb07af-801b-44ba-8c30-d021a6ad3039"
@@ -8160,17 +8149,6 @@
 			)
 		)
 		(property "PN" ""
-			(at 276.86 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Enable" "0"
 			(at 276.86 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -8278,17 +8256,6 @@
 				)
 			)
 		)
-		(property "Sim.Enable" "0"
-			(at 247.65 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(instances
 			(project "phase-frequency_detector"
 				(path "/cdfb07af-801b-44ba-8c30-d021a6ad3039"
@@ -8320,7 +8287,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "7.5p"
+		(property "Value" "15p"
 			(at 159.258 99.314 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10443,7 +10410,7 @@
 				)
 			)
 		)
-		(property "PN" "RC0603FR-07270RL"
+		(property "PN" "RC0603FR-07100RL"
 			(at 118.11 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -12116,4 +12083,840 @@
 		)
 	)
 	(embedded_fonts no)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 156.21 130.81 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "10de5517-65c7-456d-a836-bcd116cf7885")
+		(property "Reference" "C52"
+			(at 158.75 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "15p"
+			(at 158.75 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 156.21 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 156.21 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 156.21 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFN" "Murata"
+			(at 156.21 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "GCM1885C1H150JA16D"
+			(at 156.21 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0fae440a-897a-4e1d-bbce-c995b7d1c21e")
+		)
+		(pin "2"
+			(uuid "91e48ebd-09fd-4d0c-8ed3-3084e031d896")
+		)
+		(instances
+			(project "phase-frequency_detector"
+				(path "/cdfb07af-801b-44ba-8c30-d021a6ad3039"
+					(reference "C52")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 130.81 120.65 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "674b3173-028d-4966-9a37-4590eab10db9")
+		(property "Reference" "R36"
+			(at 131.318 119.888 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100"
+			(at 129.794 119.888 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 130.81 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 130.81 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 130.81 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFN" "Yageo"
+			(at 130.81 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "RT0603BRD07100RL"
+			(at 130.81 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f1535d77-f480-4919-8fce-58bd75f80263")
+		)
+		(pin "2"
+			(uuid "6082fe45-000a-4886-81fe-6220a2a361b6")
+		)
+		(instances
+			(project "phase-frequency_detector"
+				(path "/cdfb07af-801b-44ba-8c30-d021a6ad3039"
+					(reference "R36")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 130.81 124.46 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1df8a455-9a0d-4428-93b6-398ca774db9d")
+		(property "Reference" "R37"
+			(at 131.318 125.222 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100"
+			(at 129.794 125.222 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 130.81 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 130.81 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 130.81 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFN" "Yageo"
+			(at 130.81 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "RT0603BRD07100RL"
+			(at 130.81 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "251c4aec-c2e9-42b0-81ec-21bac32fa730")
+		)
+		(pin "2"
+			(uuid "b1cefdf6-e46e-4d1a-b698-c892b5f9e3ae")
+		)
+		(instances
+			(project "phase-frequency_detector"
+				(path "/cdfb07af-801b-44ba-8c30-d021a6ad3039"
+					(reference "R37")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 146.05 104.14 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a6fc3a8f-1e2d-471b-b91d-450b6ecb9b4f")
+		(property "Reference" "R38"
+			(at 146.558 103.378 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1k"
+			(at 145.034 103.378 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 146.05 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 146.05 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 146.05 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFN" "Yageo"
+			(at 146.05 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "RT0603BRD071KL"
+			(at 146.05 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "945f3b51-6bd2-4563-8f96-3023a59a731d")
+		)
+		(pin "2"
+			(uuid "466eb8e5-810b-4a06-b3c2-fae4dc29619d")
+		)
+		(instances
+			(project "phase-frequency_detector"
+				(path "/cdfb07af-801b-44ba-8c30-d021a6ad3039"
+					(reference "R38")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 163.83 130.81 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "aeb3b1e3-798a-49f8-8531-7fccb6c9fa1a")
+		(property "Reference" "R39"
+			(at 164.592 130.302 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1k"
+			(at 164.592 131.826 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 163.83 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 163.83 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 163.83 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFN" "Yageo"
+			(at 163.83 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "RT0603BRD071KL"
+			(at 163.83 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "101c3011-c7e8-42b3-a369-4649d614276f")
+		)
+		(pin "2"
+			(uuid "c3e1f359-ed66-4412-91ee-faca42b0ef8c")
+		)
+		(instances
+			(project "phase-frequency_detector"
+				(path "/cdfb07af-801b-44ba-8c30-d021a6ad3039"
+					(reference "R39")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 163.83 133.35 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "50abb280-9d48-4251-b404-f6163ac78e39")
+		(property "Reference" "#PWR0152"
+			(at 163.83 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 163.83 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 163.83 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 163.83 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 163.83 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "30e8ddc0-d89c-496c-b496-8194c631805b")
+		)
+		(instances
+			(project "phase-frequency_detector"
+				(path "/cdfb07af-801b-44ba-8c30-d021a6ad3039"
+					(reference "#PWR0152")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 143.51 106.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8188dcdf-6936-42da-b12b-b9da27bfa21b")
+		(property "Reference" "#PWR0153"
+			(at 143.51 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 143.51 110.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 143.51 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 143.51 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 143.51 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e5ed67fe-8ad2-4090-b692-0ff57d27e750")
+		)
+		(instances
+			(project "phase-frequency_detector"
+				(path "/cdfb07af-801b-44ba-8c30-d021a6ad3039"
+					(reference "#PWR0153")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 133.35 120.65) (xy 138.43 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8badf4fb-1a8f-41be-a93c-c72419dcf780")
+	)
+	(wire
+		(pts
+			(xy 133.35 124.46) (xy 138.43 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1746bc5-d2bc-42ca-a9ed-599515b54a8a")
+	)
+	(wire
+		(pts
+			(xy 151.13 104.14) (xy 151.13 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8383181e-c69d-4231-bb5f-ff33fa5a3549")
+	)
+	(wire
+		(pts
+			(xy 148.59 104.14) (xy 151.13 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "508d5d40-e8ba-44a2-ab75-fed0541b32b0")
+	)
+	(wire
+		(pts
+			(xy 143.51 104.14) (xy 143.51 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d1a67ad0-b140-4eff-9450-09fed503ccd4")
+	)
+	(wire
+		(pts
+			(xy 156.21 128.27) (xy 163.83 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "65e5613b-8506-45ef-82e0-53869ad40782")
+	)
+	(junction
+		(at 151.13 104.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4cdd9c3d-29ef-46d5-ad01-0ea3dc867f7e")
+	)
+	(junction
+		(at 156.21 128.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f9071554-83f2-49c0-844a-2945e5ea2f8d")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 156.21 133.35 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9edb091e-6d5a-4ed5-aebc-6e1848990469")
+		(property "Reference" "#PWR0151"
+			(at 156.21 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 156.21 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 156.21 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 156.21 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 156.21 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0e0c2174-cb69-4d95-b770-1990356cafa8")
+		)
+		(instances
+			(project "phase-frequency_detector"
+				(path "/cdfb07af-801b-44ba-8c30-d021a6ad3039"
+					(reference "#PWR0151")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 151.13 128.27) (xy 156.21 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f849a3e3-f49e-4674-9099-f0389b531a85")
+	)
+	(junction
+		(at 151.13 128.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ac758fec-e508-40b9-b4e9-23bbef64fbb3")
+	)
 )
