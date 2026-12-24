@@ -7330,7 +7330,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_Coaxial:BNC_Amphenol_B6252HB-NPP3G-50_Horizontal"
+		(property "Footprint" "RQC:BNC_Amphenol_031-5540_Horizontal"
 			(at 254 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -7374,7 +7374,7 @@
 				)
 			)
 		)
-		(property "PN" "B6252HB-NPP3G-50"
+		(property "PN" "031-5540"
 			(at 254 125.73 0)
 			(hide yes)
 			(show_name no)
