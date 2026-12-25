@@ -40,3 +40,7 @@ footprints_project_specific.3dshapes
 *.raw
 *.db
 *.net
+
+
+# Manufacturing folder, data should be in Releases
+\FabOutputs
