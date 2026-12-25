@@ -33,7 +33,7 @@
 				(justify left top)
 			)
 		)
-		(property "Footprint" "RQC:TE_650947-5_Slave"
+		(property "Footprint" "Connector_DIN:DIN41612_C_3x32_Male_Horizontal_THT"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -89,7 +89,7 @@
 						)
 					)
 				)
-				(number "1"
+				(number "a1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -108,7 +108,7 @@
 						)
 					)
 				)
-				(number "2"
+				(number "a2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -127,7 +127,7 @@
 						)
 					)
 				)
-				(number "3"
+				(number "a3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -146,7 +146,7 @@
 						)
 					)
 				)
-				(number "6"
+				(number "a6"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -165,7 +165,7 @@
 						)
 					)
 				)
-				(number "7"
+				(number "a7"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -184,7 +184,7 @@
 						)
 					)
 				)
-				(number "10"
+				(number "a10"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -203,7 +203,7 @@
 						)
 					)
 				)
-				(number "11"
+				(number "a11"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -222,7 +222,7 @@
 						)
 					)
 				)
-				(number "24"
+				(number "a24"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -241,7 +241,7 @@
 						)
 					)
 				)
-				(number "27"
+				(number "a27"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -260,7 +260,7 @@
 						)
 					)
 				)
-				(number "28"
+				(number "a28"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -279,7 +279,7 @@
 						)
 					)
 				)
-				(number "31"
+				(number "a31"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -298,7 +298,7 @@
 						)
 					)
 				)
-				(number "32"
+				(number "a32"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -317,7 +317,7 @@
 						)
 					)
 				)
-				(number "34"
+				(number "b2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -336,7 +336,7 @@
 						)
 					)
 				)
-				(number "35"
+				(number "b3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -355,7 +355,7 @@
 						)
 					)
 				)
-				(number "38"
+				(number "b6"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -374,7 +374,7 @@
 						)
 					)
 				)
-				(number "39"
+				(number "b7"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -393,7 +393,7 @@
 						)
 					)
 				)
-				(number "42"
+				(number "b10"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -412,7 +412,7 @@
 						)
 					)
 				)
-				(number "43"
+				(number "b11"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -431,7 +431,7 @@
 						)
 					)
 				)
-				(number "56"
+				(number "b24"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -450,7 +450,7 @@
 						)
 					)
 				)
-				(number "59"
+				(number "b27"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -469,7 +469,7 @@
 						)
 					)
 				)
-				(number "60"
+				(number "b28"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -488,7 +488,7 @@
 						)
 					)
 				)
-				(number "63"
+				(number "b31"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -507,7 +507,7 @@
 						)
 					)
 				)
-				(number "64"
+				(number "b32"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -525,7 +525,7 @@
 						)
 					)
 				)
-				(number "66"
+				(number "c2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -543,7 +543,7 @@
 						)
 					)
 				)
-				(number "67"
+				(number "c3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -561,7 +561,7 @@
 						)
 					)
 				)
-				(number "70"
+				(number "c6"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -580,7 +580,7 @@
 						)
 					)
 				)
-				(number "71"
+				(number "c7"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -598,7 +598,7 @@
 						)
 					)
 				)
-				(number "74"
+				(number "c10"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -617,7 +617,7 @@
 						)
 					)
 				)
-				(number "75"
+				(number "c11"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -635,7 +635,7 @@
 						)
 					)
 				)
-				(number "88"
+				(number "c24"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -653,7 +653,7 @@
 						)
 					)
 				)
-				(number "91"
+				(number "c27"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -672,7 +672,7 @@
 						)
 					)
 				)
-				(number "92"
+				(number "c28"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -690,7 +690,7 @@
 						)
 					)
 				)
-				(number "95"
+				(number "c31"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -709,7 +709,7 @@
 						)
 					)
 				)
-				(number "96"
+				(number "c32"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -742,7 +742,7 @@
 						)
 					)
 				)
-				(number "5"
+				(number "a5"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -761,7 +761,7 @@
 						)
 					)
 				)
-				(number "8"
+				(number "a8"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -780,7 +780,7 @@
 						)
 					)
 				)
-				(number "12"
+				(number "a12"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -799,7 +799,7 @@
 						)
 					)
 				)
-				(number "13"
+				(number "a13"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -818,7 +818,7 @@
 						)
 					)
 				)
-				(number "15"
+				(number "a15"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -837,7 +837,7 @@
 						)
 					)
 				)
-				(number "25"
+				(number "a25"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -856,7 +856,7 @@
 						)
 					)
 				)
-				(number "26"
+				(number "a26"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -875,7 +875,7 @@
 						)
 					)
 				)
-				(number "30"
+				(number "a30"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -894,7 +894,7 @@
 						)
 					)
 				)
-				(number "37"
+				(number "b5"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -913,7 +913,7 @@
 						)
 					)
 				)
-				(number "40"
+				(number "b8"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -932,7 +932,7 @@
 						)
 					)
 				)
-				(number "44"
+				(number "b12"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -951,7 +951,7 @@
 						)
 					)
 				)
-				(number "45"
+				(number "b13"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -970,7 +970,7 @@
 						)
 					)
 				)
-				(number "47"
+				(number "b15"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -989,7 +989,7 @@
 						)
 					)
 				)
-				(number "57"
+				(number "b25"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1008,7 +1008,7 @@
 						)
 					)
 				)
-				(number "58"
+				(number "b26"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1027,7 +1027,7 @@
 						)
 					)
 				)
-				(number "62"
+				(number "b30"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1045,7 +1045,7 @@
 						)
 					)
 				)
-				(number "69"
+				(number "c5"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1063,7 +1063,7 @@
 						)
 					)
 				)
-				(number "72"
+				(number "c8"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1081,7 +1081,7 @@
 						)
 					)
 				)
-				(number "76"
+				(number "c12"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1099,7 +1099,7 @@
 						)
 					)
 				)
-				(number "77"
+				(number "c13"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1117,7 +1117,7 @@
 						)
 					)
 				)
-				(number "79"
+				(number "c15"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1135,7 +1135,7 @@
 						)
 					)
 				)
-				(number "89"
+				(number "c25"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1153,7 +1153,7 @@
 						)
 					)
 				)
-				(number "90"
+				(number "c26"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1171,7 +1171,7 @@
 						)
 					)
 				)
-				(number "94"
+				(number "c30"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1203,7 +1203,7 @@
 						)
 					)
 				)
-				(number "4"
+				(number "a4"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1221,7 +1221,7 @@
 						)
 					)
 				)
-				(number "9"
+				(number "a9"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1239,7 +1239,7 @@
 						)
 					)
 				)
-				(number "14"
+				(number "a14"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1257,7 +1257,7 @@
 						)
 					)
 				)
-				(number "16"
+				(number "a16"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1275,7 +1275,7 @@
 						)
 					)
 				)
-				(number "17"
+				(number "a17"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1293,7 +1293,7 @@
 						)
 					)
 				)
-				(number "18"
+				(number "a18"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1311,7 +1311,7 @@
 						)
 					)
 				)
-				(number "19"
+				(number "a19"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1329,7 +1329,7 @@
 						)
 					)
 				)
-				(number "20"
+				(number "a20"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1347,7 +1347,7 @@
 						)
 					)
 				)
-				(number "21"
+				(number "a21"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1365,7 +1365,7 @@
 						)
 					)
 				)
-				(number "22"
+				(number "a22"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1383,7 +1383,7 @@
 						)
 					)
 				)
-				(number "23"
+				(number "a23"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1401,7 +1401,7 @@
 						)
 					)
 				)
-				(number "33"
+				(number "b1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1419,7 +1419,7 @@
 						)
 					)
 				)
-				(number "36"
+				(number "b4"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1437,7 +1437,7 @@
 						)
 					)
 				)
-				(number "41"
+				(number "b9"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1455,7 +1455,7 @@
 						)
 					)
 				)
-				(number "46"
+				(number "b14"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1473,7 +1473,7 @@
 						)
 					)
 				)
-				(number "48"
+				(number "b16"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1491,7 +1491,7 @@
 						)
 					)
 				)
-				(number "49"
+				(number "b17"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1509,7 +1509,7 @@
 						)
 					)
 				)
-				(number "50"
+				(number "b18"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1527,7 +1527,7 @@
 						)
 					)
 				)
-				(number "51"
+				(number "b19"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1545,7 +1545,7 @@
 						)
 					)
 				)
-				(number "52"
+				(number "b20"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1563,7 +1563,7 @@
 						)
 					)
 				)
-				(number "53"
+				(number "b21"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1581,7 +1581,7 @@
 						)
 					)
 				)
-				(number "54"
+				(number "b22"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1599,7 +1599,7 @@
 						)
 					)
 				)
-				(number "55"
+				(number "b23"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1617,7 +1617,7 @@
 						)
 					)
 				)
-				(number "65"
+				(number "c1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1635,7 +1635,7 @@
 						)
 					)
 				)
-				(number "68"
+				(number "c4"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1653,7 +1653,7 @@
 						)
 					)
 				)
-				(number "73"
+				(number "c9"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1671,7 +1671,7 @@
 						)
 					)
 				)
-				(number "78"
+				(number "c14"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1689,7 +1689,7 @@
 						)
 					)
 				)
-				(number "80"
+				(number "c16"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1707,7 +1707,7 @@
 						)
 					)
 				)
-				(number "81"
+				(number "c17"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1725,7 +1725,7 @@
 						)
 					)
 				)
-				(number "82"
+				(number "c18"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1743,7 +1743,7 @@
 						)
 					)
 				)
-				(number "83"
+				(number "c19"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1761,7 +1761,7 @@
 						)
 					)
 				)
-				(number "84"
+				(number "c20"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1779,7 +1779,7 @@
 						)
 					)
 				)
-				(number "85"
+				(number "c21"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1797,7 +1797,7 @@
 						)
 					)
 				)
-				(number "86"
+				(number "c22"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1815,7 +1815,7 @@
 						)
 					)
 				)
-				(number "87"
+				(number "c23"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1847,7 +1847,7 @@
 						)
 					)
 				)
-				(number "29"
+				(number "a29"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1865,7 +1865,7 @@
 						)
 					)
 				)
-				(number "61"
+				(number "b29"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1883,7 +1883,7 @@
 						)
 					)
 				)
-				(number "93"
+				(number "c29"
 					(effects
 						(font
 							(size 1.27 1.27)
