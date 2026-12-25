@@ -22,7 +22,7 @@
 # Rest of the taper, just outside the courtyard of U1 (EP40) and U6 (NB7V33M).
 # Limited to a box around their input/output pins: update it if they move.
 (rule "RF 50R taper near U1 and U6"
-    (condition "A.Type == 'Track' && (A.NetName == 'Div_out' || A.NetName == 'Net-(U1-FB)' || A.NetName == 'Net-(U6-CLK)' || A.NetName == 'Net-(U6-Q)') && ((A.Start_X > 205mm && A.Start_X < 208.3mm && A.End_X > 205mm && A.End_X < 208.3mm && A.Start_Y > 71mm && A.Start_Y < 75.5mm) || (A.Start_X > 214.5mm && A.Start_X < 222mm && A.End_X > 214.5mm && A.End_X < 222mm && A.Start_Y > 64.5mm && A.Start_Y < 65.6mm))")
+    (condition "A.Type == 'Track' && (A.NetName == 'Div_out' || A.NetName == 'Net-(U1-FB)' || A.NetName == 'Net-(U6-CLK)' || A.NetName == 'Net-(U6-Q)') && ((A.Start_X > 190.3mm && A.Start_X < 193.6mm && A.End_X > 190.3mm && A.End_X < 193.6mm && A.Start_Y > 83.5mm && A.Start_Y < 88mm) || (A.Start_X > 199.8mm && A.Start_X < 207.3mm && A.End_X > 199.8mm && A.End_X < 207.3mm && A.Start_Y > 77mm && A.Start_Y < 78.1mm))")
     (constraint track_width (min 0.25mm) (opt 1.1mm) (max 1.1mm))
 )
 
@@ -49,4 +49,10 @@
 (rule "RF connectors solid to pours"
     (condition "A.Type == 'Pad' && (A.memberOfFootprint('J1') || A.memberOfFootprint('J2') || A.memberOfFootprint('J3') || A.memberOfFootprint('J6'))")
     (constraint zone_connection solid)
+)
+
+# Copper to board edge: P-ban.com asks for 0.5 mm to pours and 0.3 mm to tracks,
+# so routing the outline does not cut the copper (burrs, shorts).
+(rule "Copper to board edge"
+    (constraint edge_clearance (min 0.5mm))
 )
