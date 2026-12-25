@@ -3007,6 +3007,26 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "TMUX6213PWR to replace?"
+		(exclude_from_sim no)
+		(at 142.875 108.585 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+			)
+		)
+		(uuid "2fdd33c0-6854-4da3-b0ef-53071dcb9e9f")
+	)
+	(text "OPA820IDR to replace?"
+		(exclude_from_sim no)
+		(at 193.04 85.09 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+			)
+		)
+		(uuid "4713e8ef-f6ec-4480-aa5e-9ef420ec7a71")
+	)
 	(text "Use a SPDT toggle switch. Connect \nthe switch as depicted below.\nUp/Down position will change \nthe gain sign. Middle position \nwill disconnect the fast out. "
 		(exclude_from_sim no)
 		(at 34.29 146.05 0)
@@ -3065,6 +3085,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5576cd03-3bad-40c5-9316-1d286895d52a")
+	)
+	(junction
+		(at 204.47 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5705f105-6d8c-47b0-8f32-0c46b93aac0b")
 	)
 	(junction
 		(at 240.03 60.96)
@@ -4014,6 +4040,16 @@
 	)
 	(wire
 		(pts
+			(xy 204.47 60.96) (xy 208.28 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "af3ff68f-5a93-4111-9f22-45b472f10dc8")
+	)
+	(wire
+		(pts
 			(xy 240.03 60.96) (xy 240.03 63.5)
 		)
 		(stroke
@@ -4094,7 +4130,7 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 60.96) (xy 201.93 60.96)
+			(xy 201.93 60.96) (xy 204.47 60.96)
 		)
 		(stroke
 			(width 0)
@@ -4254,6 +4290,16 @@
 	)
 	(wire
 		(pts
+			(xy 204.47 26.67) (xy 204.47 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e9f18ee6-de97-4d39-8a14-975f6c154d3d")
+	)
+	(wire
+		(pts
 			(xy 80.01 105.41) (xy 80.01 110.49)
 		)
 		(stroke
@@ -4324,16 +4370,6 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 63.5) (xy 204.47 26.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f4117d3e-819d-4d33-bf85-69e28ba32fe5")
-	)
-	(wire
-		(pts
 			(xy 147.32 66.04) (xy 151.13 66.04)
 		)
 		(stroke
@@ -4391,6 +4427,16 @@
 			(type default)
 		)
 		(uuid "fd29cce5-2d5d-4676-956a-df49a3c13d23")
+	)
+	(wire
+		(pts
+			(xy 204.47 60.96) (xy 204.47 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff036889-4c2e-40a8-8ef1-19961c5aebe9")
 	)
 	(image
 		(at 52.07 166.37)

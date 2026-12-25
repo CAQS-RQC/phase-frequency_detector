@@ -43,4 +43,4 @@ footprints_project_specific.3dshapes
 
 
 # Manufacturing folder, data should be in Releases
-\FabOutputs
+FabOutputs/
